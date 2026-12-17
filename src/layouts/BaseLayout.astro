@@ -1,0 +1,202 @@
+---
+import '@/styles/global.css';
+import Container from '@/components/ui/Container.astro';
+import IconOrb from '@/components/ui/IconOrb.astro';
+import Button from '@/components/ui/Button.astro';
+import { CATEGORY_LIST } from '@/lib/categories';
+import { SITE } from '@/lib/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = `${SITE.name} | ${SITE.tagline}`,
+  description = SITE.description,
+} = Astro.props;
+
+const pathname = Astro.url.pathname;
+const canonicalUrl = new URL(pathname, Astro.site ?? 'https://hubungi.net').href;
+
+const NAV_ITEMS = [
+  { label: 'Beranda', href: '/', active: pathname === '/' },
+  { label: 'Kategori', href: '/kategori/perbankan', active: pathname.startsWith('/kategori') },
+] as const;
+
+const INFO_LINKS = [
+  { label: 'Tentang', href: '/tentang' },
+  { label: 'Disclaimer', href: '/disclaimer' },
+  { label: 'Syarat & Ketentuan', href: '/syarat-ketentuan' },
+  { label: 'Kebijakan Privasi', href: '/kebijakan-privasi' },
+] as const;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content={SITE.themeColor} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen bg-footer font-sans text-ink-900 flex flex-col">
+    <header class="sticky top-0 z-40 border-b border-border bg-surface/95 backdrop-blur-sm">
+      <Container class="grid h-[72px] grid-cols-[1fr_auto_1fr] items-center">
+        <nav
+          class="inline-flex items-center gap-1 justify-self-start rounded-pill bg-tint p-1 text-sm font-semibold"
+          aria-label="Navigasi utama"
+        >
+          {NAV_ITEMS.map((item) => (
+            <a
+              href={item.href}
+              class:list={[
+                'rounded-pill px-3 py-1.5 transition-colors',
+                item.active
+                  ? 'bg-ink-700 text-surface'
+                  : 'text-ink-700 hover:text-brand',
+              ]}
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <a
+          href="/"
+          class="inline-flex items-center gap-2 text-base font-bold text-ink-900"
+          aria-label="hubungi.net Beranda"
+        >
+          <IconOrb tone="brand" size="md" class="font-bold">h.</IconOrb>
+          <span class="hidden sm:inline">hubungi.net</span>
+        </a>
+
+        <div class="justify-self-end">
+          <Button href={SITE.repoUrl} variant="outline" size="sm" external>
+            <span>Kontribusi</span>
+          </Button>
+        </div>
+      </Container>
+    </header>
+
+    <main class="w-full flex-1 overflow-hidden rounded-b-card bg-surface sm:rounded-b-sheet">
+      <slot />
+    </main>
+
+    <footer class="bg-footer text-footer-muted">
+      <Container class="py-14 sm:py-16">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-12">
+          <!-- Brand & Note -->
+          <div class="space-y-3 lg:col-span-4">
+            <div class="inline-flex items-center gap-2.5 text-lg font-bold leading-[1.78] text-surface">
+              <IconOrb tone="brand" size="sm" class="font-bold">h.</IconOrb>
+              <span>hubungi.net</span>
+            </div>
+            <p class="text-sm leading-relaxed text-footer-muted">
+              Direktori terbuka nomor call center dan kontak layanan pelanggan di Indonesia.
+              Data dirujuk dari laman kontak masing-masing perusahaan. Tetap cek tautan sumber sebelum menghubungi.
+            </p>
+          </div>
+
+          <!-- Kategori -->
+          <div class="flex flex-col lg:col-span-3">
+            <p class="text-lg font-bold leading-[1.78] text-surface">Kategori</p>
+            {CATEGORY_LIST.map((cat) => (
+              <a
+                href={`/kategori/${cat.slug}`}
+                class="text-base font-normal leading-loose transition-colors hover:text-brand-soft"
+              >
+                {cat.shortLabel}
+              </a>
+            ))}
+            <a
+              href="/semua"
+              class="text-base font-normal leading-loose transition-colors hover:text-brand-soft"
+            >
+              Semua Layanan
+            </a>
+          </div>
+
+          <!-- Informasi -->
+          <div class="flex flex-col lg:col-span-3">
+            <p class="text-lg font-bold leading-[1.78] text-surface">Informasi</p>
+            {INFO_LINKS.map((item) => (
+              <a
+                href={item.href}
+                class="text-base font-normal leading-loose transition-colors hover:text-brand-soft"
+              >
+                {item.label}
+              </a>
+            ))}
+          </div>
+
+          <!-- Tautan -->
+          <div class="flex flex-col lg:col-span-2">
+            <p class="text-lg font-bold leading-[1.78] text-surface">Tautan</p>
+            <a
+              href={SITE.repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-base font-normal leading-loose transition-colors hover:text-brand-soft"
+            >
+              Kontribusi
+            </a>
+            <a
+              href={SITE.donateUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-base font-normal leading-loose transition-colors hover:text-brand-soft"
+            >
+              Dukung Kami
+            </a>
+            <a
+              href={`${SITE.repoUrl}/issues/new`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-base font-normal leading-loose transition-colors hover:text-brand-soft"
+            >
+              Lapor Masalah
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-10 text-sm text-footer-subtle">
+          <span>© 2026 hubungi.net</span>
+        </div>
+      </Container>
+    </footer>
+
+    <script is:inline>
+      if ('serviceWorker' in navigator) {
+        const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+        if (isLocal) {
+          navigator.serviceWorker.getRegistrations().then((regs) => {
+            regs.forEach((r) => r.unregister());
+          });
+          if ('caches' in window) {
+            caches.keys().then((keys) => keys.forEach((k) => caches.delete(k)));
+          }
+        } else {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+          });
+        }
+      }
+    </script>
+  </body>
+</html>

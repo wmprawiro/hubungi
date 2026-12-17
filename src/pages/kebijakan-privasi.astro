@@ -1,0 +1,32 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import Breadcrumb from '@/components/ui/Breadcrumb.astro';
+import { SITE } from '@/lib/site';
+---
+
+<BaseLayout
+  title={`Kebijakan Privasi | ${SITE.name}`}
+  description="Kebijakan privasi hubungi.net."
+>
+  <section class="bg-hero-radial py-12 md:py-16">
+    <Container class="space-y-6">
+      <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Kebijakan Privasi' }]} />
+      <h1 class="text-4xl font-bold leading-tight text-ink-900 md:text-5xl">Kebijakan Privasi</h1>
+    </Container>
+  </section>
+
+  <section class="py-14">
+    <Container class="max-w-3xl space-y-5 text-base leading-relaxed text-ink-500">
+      <p>
+        <strong class="text-ink-900">hubungi.net</strong> tidak menampilkan iklan, tidak memerlukan pendaftaran akun, dan tidak menyimpan data pribadi pengunjung saat mencari kontak layanan.
+      </p>
+      <p>
+        Pencarian dilakukan langsung di perangkat pengguna (client-side). Jika pengguna mengirimkan laporan nomor salah melalui formulir, hanya isi laporan dan tautan bukti yang dikirim ke pengelola untuk keperluan verifikasi data.
+      </p>
+      <p>
+        Situs ini tidak pernah meminta nomor rekening, PIN, password, atau kode OTP pengguna.
+      </p>
+    </Container>
+  </section>
+</BaseLayout>

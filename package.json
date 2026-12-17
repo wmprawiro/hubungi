@@ -1,0 +1,30 @@
+{
+  "name": "hubungi-net",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "check:style": "node scripts/check-no-hex.mjs",
+    "audit:urls": "node scripts/audit-urls.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.2.1",
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^5.7.0",
+    "lucide-react": "^0.511.0",
+    "minisearch": "^7.1.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "typescript": "^5.8.3"
+  }
+}

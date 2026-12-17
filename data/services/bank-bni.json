@@ -1,0 +1,54 @@
+{
+  "id": "bank-bni",
+  "name": "Bank Negara Indonesia (BNI)",
+  "aliases": [
+    "bni",
+    "bni call",
+    "wondr",
+    "bni mobile",
+    "bank bni"
+  ],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500046",
+        "label": "BNI Call",
+        "cost_type": "local",
+        "notes": "Layanan dalam negeri"
+      },
+      {
+        "number": "+622130500046",
+        "label": "BNI Call (Luar Negeri)",
+        "cost_type": "international",
+        "notes": "Akses dari luar negeri"
+      }
+    ],
+    "whatsapp": {
+      "number": "628115881946",
+      "label": "WhatsApp Business BNI",
+      "verified_official": true
+    },
+    "email": "bnicall@bni.co.id",
+    "web_help_url": "https://www.bni.co.id/id-id/bantuan",
+    "app_help_note": "Tersedia menu Pusat Bantuan di aplikasi wondr by BNI."
+  },
+  "scam_warnings": [
+    "WhatsApp BNI hanya 0811-588-1946 bercentang terverifikasi.",
+    "BNI tidak pernah meminta PIN, password, User ID, atau kode OTP."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": {
+    "steps": [
+      "Hubungi 1500046",
+      "Tekan 1 untuk Bahasa Indonesia",
+      "Pilih menu layanan perbankan atau blokir kartu",
+      "Tekan 0 untuk berbicara dengan BNI Call Officer"
+    ],
+    "source": "community",
+    "last_verified": "2026-12-17"
+  },
+  "source_url": "https://www.bni.co.id/id-id/bantuan",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/bank-bni.png"
+}

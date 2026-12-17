@@ -1,0 +1,40 @@
+{
+  "id": "cimb-niaga",
+  "name": "CIMB Niaga",
+  "aliases": [
+    "cimb",
+    "cimb niaga",
+    "octo",
+    "octo mobile",
+    "ask octo",
+    "14041"
+  ],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "14041",
+        "label": "Layanan CIMB Niaga",
+        "cost_type": "local",
+        "notes": "Layanan utama dialihkan ke Ask OCTO di OCTO App dan WhatsApp terverifikasi"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281197814041",
+      "label": "Ask OCTO WhatsApp",
+      "verified_official": true
+    },
+    "email": "14041@cimbniaga.co.id",
+    "web_help_url": "https://www.cimbniaga.co.id/id/personal/bantuan",
+    "app_help_note": "Akses layanan tercepat melalui fitur Ask OCTO langsung di dalam OCTO App."
+  },
+  "scam_warnings": [
+    "WhatsApp CIMB Niaga hanya 0811-9781-4041 bercentang terverifikasi.",
+    "CIMB Niaga tidak pernah meminta PIN, passcode, atau kode OTP."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.cimbniaga.co.id/id/personal/bantuan",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/cimb-niaga.png"
+}

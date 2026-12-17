@@ -1,0 +1,44 @@
+{
+  "id": "bank-bri",
+  "name": "Bank Rakyat Indonesia (BRI)",
+  "aliases": ["bri", "brimo", "bank bri", "sabrina", "contact bri"],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500017",
+        "label": "Contact BRI",
+        "cost_type": "local",
+        "notes": "Tanpa awalan kode negara; tersedia juga panggilan bebas pulsa di aplikasi BRImo"
+      }
+    ],
+    "whatsapp": {
+      "number": "628121214017",
+      "label": "Sabrina WhatsApp BRI",
+      "verified_official": true
+    },
+    "email": "callbri@bri.co.id",
+    "web_help_url": "https://bri.co.id/contact-us",
+    "app_help_note": "Tersedia fitur Pusat Bantuan dan panggilan bebas pulsa langsung di aplikasi BRImo."
+  },
+  "scam_warnings": [
+    "Nomor telepon Contact BRI hanya 1500017 tanpa awalan +62 atau 021.",
+    "WhatsApp Sabrina hanya 0812-1214-017 bercentang terverifikasi.",
+    "BRI tidak pernah meminta PIN, password BRImo, atau kode OTP."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": {
+    "steps": [
+      "Hubungi 1500017",
+      "Tekan 1 untuk Bahasa Indonesia",
+      "Pilih menu kendala transaksi atau blokir kartu",
+      "Ikuti petunjuk untuk terhubung ke petugas Contact BRI"
+    ],
+    "source": "community",
+    "last_verified": "2026-12-17"
+  },
+  "source_url": "https://bri.co.id/contact-us",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/bank-bri.png"
+}

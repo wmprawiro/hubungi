@@ -1,0 +1,27 @@
+{
+  "id": "tiktok-shop",
+  "name": "TikTok Shop (ShopTokopedia)",
+  "aliases": [
+    "tiktok",
+    "tiktok shop",
+    "shoptokopedia",
+    "tiktok seller"
+  ],
+  "category": "ecommerce",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://seller-id.tiktok.com/",
+    "app_help_note": "Pembeli dapat menghubungi CS lewat menu Pesanan > Pusat Bantuan di aplikasi TikTok; penjual melalui Live Chat di Seller Center (ketik 'Mengobrol dengan live agen')."
+  },
+  "scam_warnings": [
+    "TikTok Shop tidak menyediakan nomor telepon call center maupun CS lewat WhatsApp.",
+    "Pastikan hanya login melalui aplikasi TikTok atau domain seller-id.tiktok.com."
+  ],
+  "operating_hours": "24 Jam / 7 Hari (via Aplikasi & Seller Center)",
+  "ivr": null,
+  "source_url": "https://seller-id.tiktok.com/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/tiktok-shop.png"
+}

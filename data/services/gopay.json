@@ -1,0 +1,30 @@
+{
+  "id": "gopay",
+  "name": "GoPay",
+  "aliases": ["gopay", "go pay", "gopay later", "gopay pinjam"],
+  "category": "ewallet",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500729",
+        "label": "Call Center GoPay",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customerservice@gopay.co.id",
+    "web_help_url": "https://gopay.co.id/bantuan",
+    "app_help_note": "Akses menu Bantuan langsung di aplikasi GoPay untuk pelaporan kendala transaksi tercepat."
+  },
+  "scam_warnings": [
+    "GoPay tidak melayani pengaduan CS melalui chat WhatsApp.",
+    "Jangan pernah membagikan PIN GoPay, kode OTP, atau password kepada siapa pun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://gopay.co.id/bantuan",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/gopay.png"
+}

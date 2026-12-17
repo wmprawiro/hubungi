@@ -1,0 +1,40 @@
+name: Audit Source URLs
+
+on:
+  schedule:
+    - cron: '0 2 1 * *' # Setiap tanggal 1 pukul 02:00 UTC (09:00 WIB)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run WAF-aware URL audit
+        id: run-audit
+        continue-on-error: true
+        env:
+          AUDIT_REPORT_PATH: audit-report.md
+        run: node scripts/audit-urls.mjs
+      - name: Open GitHub Issue if broken URLs found
+        if: steps.run-audit.outcome == 'failure'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs');
+            const body = fs.readFileSync('audit-report.md', 'utf8');
+            const date = new Date().toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Audit URL] Tautan sumber putus ditemukan (${date})`,
+              body,
+              labels: ['audit-url'],
+            });

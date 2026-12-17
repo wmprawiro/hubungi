@@ -1,0 +1,39 @@
+{
+  "id": "ovo",
+  "name": "OVO",
+  "aliases": [
+    "ovo",
+    "ovo cash",
+    "ovo points",
+    "ovo merchant"
+  ],
+  "category": "ewallet",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500696",
+        "label": "Call Center OVO (Pengguna)",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      },
+      {
+        "number": "1500167",
+        "label": "Call Center OVO (Merchant)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@ovo.id",
+    "web_help_url": "https://www.ovo.id/helpcenter",
+    "app_help_note": "Gunakan Pusat Bantuan di dalam aplikasi OVO untuk pelaporan transaksi atau akun terkunci."
+  },
+  "scam_warnings": [
+    "OVO tidak menyediakan layanan CS interaktif melalui WhatsApp; akun WA OVO hanya mengirim OTP satu arah.",
+    "Jangan pernah membagikan security code (PIN) atau kode OTP kepada siapa pun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.ovo.id/helpcenter",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/ovo.png"
+}

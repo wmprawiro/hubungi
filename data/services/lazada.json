@@ -1,0 +1,34 @@
+{
+  "id": "lazada",
+  "name": "Lazada Indonesia",
+  "aliases": [
+    "lazada",
+    "lazada care",
+    "cleo",
+    "cs lazada"
+  ],
+  "category": "ecommerce",
+  "channels": {
+    "phones": [
+      {
+        "number": "+622180640090",
+        "label": "Hotline Lazada Indonesia",
+        "cost_type": "local",
+        "notes": "Senin–Minggu, 09.00–18.00 WIB"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.lazada.co.id/helpcenter/",
+    "app_help_note": "Live Chat CLEO tersedia 24 jam di aplikasi Lazada dan lazada.co.id/helpcenter untuk terhubung ke agen CS."
+  },
+  "scam_warnings": [
+    "Lazada Indonesia tidak menyediakan layanan CS melalui nomor WhatsApp pribadi.",
+    "Jangan pernah membagikan kode OTP atau kata sandi akun Lazada."
+  ],
+  "operating_hours": "Hotline 09.00–18.00 WIB / Live Chat 24 Jam",
+  "ivr": null,
+  "source_url": "https://www.lazada.co.id/helpcenter/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/lazada.png"
+}

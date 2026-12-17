@@ -1,0 +1,92 @@
+---
+import { getCollection } from 'astro:content';
+import { Clock, ArrowUpRight } from 'lucide-react';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import Breadcrumb from '@/components/ui/Breadcrumb.astro';
+import Monogram from '@/components/ui/Monogram.astro';
+import ContactActions from '@/components/domain/ContactActions.astro';
+import IvrGuideBox from '@/components/domain/IvrGuideBox.astro';
+import ScamWarningBox from '@/components/domain/ScamWarningBox.astro';
+import { CATEGORIES } from '@/lib/categories';
+import { formatDateId } from '@/lib/format';
+import { SITE } from '@/lib/site';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('services');
+  return entries.map((entry) => ({
+    params: { id: entry.data.id },
+    props: { service: entry.data },
+  }));
+}
+
+const { service } = Astro.props;
+const categoryMeta = CATEGORIES[service.category];
+const primaryPhone = service.channels.phones[0]?.number ?? '';
+const pageTitle = primaryPhone
+  ? `${service.name} (${primaryPhone}) | ${SITE.name}`
+  : `${service.name} | ${SITE.name}`;
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={`Nomor call center dan kontak layanan pelanggan ${service.name}.`}
+>
+  <section class="bg-hero-radial py-12 md:py-16">
+    <Container as="article" class="space-y-8">
+      <Breadcrumb
+        items={[
+          { label: 'Beranda', href: '/' },
+          { label: categoryMeta.shortLabel, href: `/kategori/${service.category}` },
+          { label: service.name },
+        ]}
+      />
+
+      <header class="flex items-start gap-4 sm:items-center">
+        <Monogram
+          name={service.name}
+          logo={service.logo}
+          verifiedDate={service.last_verified}
+          size="lg"
+        />
+        <div class="space-y-2">
+          <h1 class="text-3xl font-bold leading-tight text-ink-900">
+            {service.name}
+          </h1>
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-base text-ink-500">
+            <span class="inline-flex items-center gap-1.5">
+              <Clock className="h-4 w-4 text-ink-500" />
+              {service.operating_hours}
+            </span>
+            <span>Dicek {formatDateId(service.last_verified)}</span>
+          </div>
+        </div>
+      </header>
+
+      <ContactActions service={service} />
+    </Container>
+  </section>
+
+  {service.ivr && <IvrGuideBox ivr={service.ivr} />}
+
+  <ScamWarningBox
+    serviceId={service.id}
+    serviceName={service.name}
+    warnings={service.scam_warnings}
+  />
+
+  <section class="py-12">
+    <Container class="text-sm text-ink-500">
+      <span class="font-semibold text-ink-700">Sumber:</span>{' '}
+      <a
+        href={service.source_url}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1 break-all font-bold text-brand hover:underline"
+      >
+        <span>{service.source_url}</span>
+        <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
+      </a>
+    </Container>
+  </section>
+</BaseLayout>

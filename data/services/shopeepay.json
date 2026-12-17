@@ -1,0 +1,34 @@
+{
+  "id": "shopeepay",
+  "name": "ShopeePay",
+  "aliases": [
+    "shopeepay",
+    "spay",
+    "spaylater",
+    "shopee pay"
+  ],
+  "category": "ewallet",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500702",
+        "label": "Call Center ShopeePay",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": null,
+    "email": "support@shopeepay.co.id",
+    "web_help_url": "https://help.shopee.co.id/",
+    "app_help_note": "Gunakan menu Pusat Bantuan atau Chat dengan Shopee langsung di aplikasi ShopeePay / Shopee."
+  },
+  "scam_warnings": [
+    "ShopeePay tidak melayani pengaduan CS melalui WhatsApp.",
+    "Waspadai pemalsuan nomor pemanggil (caller ID spoofing) dan jangan pernah bagikan PIN atau OTP."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://help.shopee.co.id/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/shopeepay.png"
+}

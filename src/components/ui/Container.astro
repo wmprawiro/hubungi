@@ -1,0 +1,13 @@
+---
+interface Props {
+  as?: 'div' | 'section' | 'article';
+  class?: string;
+}
+
+const { as = 'div', class: className = '' } = Astro.props;
+const Tag = as;
+---
+
+<Tag class:list={['mx-auto w-full max-w-[1200px] px-5', className]}>
+  <slot />
+</Tag>

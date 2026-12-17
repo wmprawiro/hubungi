@@ -1,0 +1,39 @@
+{
+  "id": "linkaja",
+  "name": "LinkAja",
+  "aliases": [
+    "linkaja",
+    "link aja",
+    "tcash",
+    "linkaja syariah"
+  ],
+  "category": "ewallet",
+  "channels": {
+    "phones": [
+      {
+        "number": "150911",
+        "label": "Call Center LinkAja",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      },
+      {
+        "number": "02180602109",
+        "label": "Alternatif LinkAja",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "info@linkaja.id",
+    "web_help_url": "https://www.linkaja.id/",
+    "app_help_note": "Tersedia Live Chat di aplikasi LinkAja lewat menu Akun > Pusat Bantuan > Hubungi Kami."
+  },
+  "scam_warnings": [
+    "LinkAja tidak memiliki layanan Customer Service melalui WhatsApp.",
+    "Jangan pernah membagikan PIN LinkAja atau kode OTP kepada siapa pun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.linkaja.id/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/linkaja.png"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "anteraja",
+  "name": "Anteraja",
+  "aliases": [
+    "anteraja",
+    "anter aja",
+    "cs anteraja",
+    "anterajacare"
+  ],
+  "category": "ekspedisi",
+  "channels": {
+    "phones": [
+      {
+        "number": "02150663333",
+        "label": "Call Center Anteraja",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@anteraja.id",
+    "web_help_url": "https://anteraja.id/",
+    "app_help_note": "Tersedia fitur Live Chat di dalam aplikasi Anteraja untuk pelaporan kendala paket."
+  },
+  "scam_warnings": [
+    "Anteraja tidak melayani CS melalui nomor WhatsApp pribadi.",
+    "Jangan pernah mengunduh file APK cek resi palsu atau membagikan OTP."
+  ],
+  "operating_hours": "Senin–Minggu, 08.00–21.00 WIB",
+  "ivr": null,
+  "source_url": "https://anteraja.id/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/anteraja.png"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "hubungi.net",
+  "short_name": "hubungi.net",
+  "description": "Nomor telepon, WhatsApp, dan pintasan IVR layanan pelanggan di Indonesia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F6F8",
+  "theme_color": "#2563EB",
+  "lang": "id"
+}

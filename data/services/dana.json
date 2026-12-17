@@ -1,0 +1,30 @@
+{
+  "id": "dana",
+  "name": "DANA",
+  "aliases": ["dana", "diana", "dana indonesia", "dompet dana"],
+  "category": "ewallet",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500445",
+        "label": "Customer Care DANA",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": null,
+    "email": "help@dana.id",
+    "web_help_url": "https://www.dana.id/",
+    "app_help_note": "Gunakan asisten digital DIANA langsung di aplikasi DANA lewat menu Saya > Pusat Resolusi."
+  },
+  "scam_warnings": [
+    "DANA tidak memiliki layanan CS atau pengaduan lewat WhatsApp. Waspadai nomor 08xx yang mengaku admin DANA.",
+    "DANA tidak pernah meminta PIN, kode OTP, atau tautan login akun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.dana.id/",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/dana.png"
+}

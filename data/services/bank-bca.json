@@ -1,0 +1,43 @@
+{
+  "id": "bank-bca",
+  "name": "Bank Central Asia (BCA)",
+  "aliases": ["bca", "halo bca", "bank bca", "bca mobile", "mybca"],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500888",
+        "label": "Halo BCA (Umum & Blokir Kartu)",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler, atau gratis via VoIP aplikasi haloBCA"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111500998",
+      "label": "WhatsApp Resmi Bank BCA",
+      "verified_official": true
+    },
+    "email": "halobca@bca.co.id",
+    "web_help_url": "https://www.bca.co.id/id/tentang-bca/hubungi-bca",
+    "app_help_note": "Tersedia fitur panggilan VoIP gratis tanpa pulsa seluler lewat aplikasi haloBCA."
+  },
+  "scam_warnings": [
+    "Nomor WhatsApp resmi BCA hanya 0811-1500-998 dengan centang biru.",
+    "BCA tidak pernah meminta PIN, kode OTP, password, atau kode CVV/CVC."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": {
+    "steps": [
+      "Hubungi 1500888",
+      "Tekan 1 untuk Bahasa Indonesia",
+      "Tekan 1 untuk Perbankan Individu",
+      "Tekan 0 untuk tersambung langsung dengan Customer Service"
+    ],
+    "source": "community",
+    "last_verified": "2026-12-17"
+  },
+  "source_url": "https://www.bca.co.id/id/tentang-bca/hubungi-bca",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/bank-bca.png"
+}

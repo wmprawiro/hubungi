@@ -1,0 +1,68 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import Breadcrumb from '@/components/ui/Breadcrumb.astro';
+import SearchBar from '@/components/domain/SearchBar';
+import CategoryPills from '@/components/domain/CategoryPills.astro';
+import ServiceList from '@/components/domain/ServiceList.astro';
+import { CATEGORY_LIST } from '@/lib/categories';
+import { getAllServicesWithCounts, toSearchDocuments } from '@/lib/services';
+import { SITE } from '@/lib/site';
+
+const { services, counts } = await getAllServicesWithCounts();
+const searchDocs = toSearchDocuments(services);
+
+const grouped = CATEGORY_LIST.map((category) => ({
+  category,
+  items: services.filter((item) => item.category === category.slug),
+}));
+---
+
+<BaseLayout
+  title={`Semua Layanan (${services.length}) | ${SITE.name}`}
+  description={`Daftar lengkap ${services.length} nomor call center dan kontak layanan pelanggan di Indonesia.`}
+>
+  <section class="bg-hero-radial py-12 md:py-16">
+    <Container class="space-y-6">
+      <Breadcrumb
+        items={[
+          { label: 'Beranda', href: '/' },
+          { label: 'Semua Layanan' },
+        ]}
+      />
+
+      <header class="max-w-2xl space-y-3">
+        <h1 class="text-4xl font-bold leading-tight text-ink-900 md:text-5xl">
+          Semua layanan
+        </h1>
+        <p class="text-lg text-ink-500">
+          {services.length} layanan terdata lintas perbankan, e-wallet, e-commerce, ekspedisi, dan publik.
+        </p>
+      </header>
+
+      <div class="max-w-2xl">
+        <SearchBar client:load documents={searchDocs} />
+      </div>
+
+      <CategoryPills counts={counts} />
+    </Container>
+  </section>
+
+  <section class="py-14">
+    <Container class="space-y-12">
+      {grouped.map(({ category, items }) => (
+        <div id={category.slug} class="scroll-mt-24">
+          <div class="mb-6 flex items-baseline justify-between gap-4">
+            <h2 class="text-2xl font-bold text-ink-900 sm:text-3xl">
+              {category.label}
+            </h2>
+            <span class="text-sm font-medium text-ink-500 tabular-phone">
+              {items.length} layanan
+            </span>
+          </div>
+          <ServiceList services={items} />
+        </div>
+      ))}
+    </Container>
+  </section>
+</BaseLayout>

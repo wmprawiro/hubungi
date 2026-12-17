@@ -1,0 +1,48 @@
+{
+  "id": "bank-mandiri",
+  "name": "Bank Mandiri",
+  "aliases": ["mandiri", "livin", "livin by mandiri", "mandiri call", "mita"],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "14000",
+        "label": "Mandiri Call",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      },
+      {
+        "number": "+622152997777",
+        "label": "Mandiri Call (Luar Negeri)",
+        "cost_type": "international",
+        "notes": "Akses dari luar negeri"
+      }
+    ],
+    "whatsapp": {
+      "number": "628118414000",
+      "label": "MITA WhatsApp Bank Mandiri",
+      "verified_official": true
+    },
+    "email": "mandiricare@bankmandiri.co.id",
+    "web_help_url": "https://www.bankmandiri.co.id/hubungi-kami",
+    "app_help_note": "Tersedia fitur Livin' Care di aplikasi Livin' by Mandiri untuk pengaduan transaksi."
+  },
+  "scam_warnings": [
+    "WhatsApp MITA Bank Mandiri hanya 0811-84-14000 bercentang terverifikasi.",
+    "Bank Mandiri tidak pernah meminta PIN, MPIN, password, atau kode OTP."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": {
+    "steps": [
+      "Hubungi 14000",
+      "Tekan 1 untuk Bahasa Indonesia",
+      "Tekan 0 untuk langsung tersambung ke Mandiri Call Officer"
+    ],
+    "source": "community",
+    "last_verified": "2026-12-17"
+  },
+  "source_url": "https://www.bankmandiri.co.id/hubungi-kami",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/bank-mandiri.png"
+}

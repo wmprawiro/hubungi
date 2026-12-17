@@ -1,0 +1,38 @@
+{
+  "id": "sicepat",
+  "name": "SiCepat Ekspres",
+  "aliases": [
+    "sicepat",
+    "si cepat",
+    "sicepat ekspres",
+    "cs sicepat"
+  ],
+  "category": "ekspedisi",
+  "channels": {
+    "phones": [
+      {
+        "number": "02130205050",
+        "label": "Call Center SiCepat Ekspres",
+        "cost_type": "local",
+        "notes": "Nomor terbaru menggantikan 021-5020-0050"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281299666088",
+      "label": "WhatsApp SiCepat Ekspres",
+      "verified_official": true
+    },
+    "email": "customer.care@sicepat.com",
+    "web_help_url": "https://www.sicepat.com/contact",
+    "app_help_note": "Cek resi dan status kiriman langsung di situs sicepat.com atau aplikasi SiCepat Ekspres."
+  },
+  "scam_warnings": [
+    "WhatsApp SiCepat Ekspres hanya 0812-9966-6088.",
+    "Waspadai pesan WhatsApp berisi file APK cek resi palsu mengatasnamakan kurir."
+  ],
+  "operating_hours": "Senin–Minggu, 07.00–22.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.sicepat.com/contact",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/sicepat.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "darurat-112",
+  "name": "Layanan Darurat Nasional 112",
+  "aliases": [
+    "112",
+    "darurat",
+    "ambulans",
+    "damkar",
+    "kebakaran",
+    "kecelakaan",
+    "emergency"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "112",
+        "label": "Panggilan Darurat Nasional 112",
+        "cost_type": "toll_free",
+        "notes": "Bebas pulsa 100%, dapat dihubungi meski tanpa pulsa atau dalam kondisi darurat"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://layanan.komdigi.go.id/",
+    "app_help_note": "Gunakan hanya untuk kondisi gawat darurat: kebakaran, kecelakaan, medis/ambulans, kriminalitas, atau bencana."
+  },
+  "scam_warnings": [
+    "Layanan 112 hanya melalui panggilan telepon dan tidak memungut biaya apa pun.",
+    "Hindari panggilan iseng (prank call) karena dapat menghambat penanganan warga yang membutuhkan pertolongan."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://layanan.komdigi.go.id/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/darurat-112.png"
+}

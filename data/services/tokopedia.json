@@ -1,0 +1,27 @@
+{
+  "id": "tokopedia",
+  "name": "Tokopedia Care",
+  "aliases": [
+    "tokopedia",
+    "tokped",
+    "tokopedia care",
+    "pusat resolusi"
+  ],
+  "category": "ecommerce",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.tokopedia.com/help",
+    "app_help_note": "Semua pengaduan ditangani lewat Live Chat dan Pusat Resolusi di aplikasi Tokopedia atau tokopedia.com/help."
+  },
+  "scam_warnings": [
+    "Tokopedia tidak memiliki nomor telepon call center maupun nomor WhatsApp CS. Waspadai nomor 08xx atau 1500xxx yang mengaku Tokopedia Care.",
+    "Jangan pernah membagikan kode OTP atau password akun Tokopedia kepada siapa pun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari (via Aplikasi & Web)",
+  "ivr": null,
+  "source_url": "https://www.tokopedia.com/help",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/tokopedia.png"
+}

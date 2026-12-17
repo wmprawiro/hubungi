@@ -1,0 +1,35 @@
+{
+  "id": "shopee",
+  "name": "Shopee Indonesia",
+  "aliases": ["shopee", "shopee care", "cs shopee", "1500702"],
+  "category": "ecommerce",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500702",
+        "label": "Call Center Shopee",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      },
+      {
+        "number": "+622139500300",
+        "label": "Telepon Alternatif Shopee",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "help@support.shopee.co.id",
+    "web_help_url": "https://help.shopee.co.id/",
+    "app_help_note": "Gunakan Live Chat 24 jam di aplikasi Shopee melalui menu Saya > Pusat Bantuan."
+  },
+  "scam_warnings": [
+    "Shopee tidak meminta kode OTP, PIN ShopeePay, atau password lewat saluran apa pun.",
+    "Konfirmasikan nomor atau tautan mencurigakan lewat fitur Cek Fakta di aplikasi Shopee."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://help.shopee.co.id/",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/shopee.png"
+}

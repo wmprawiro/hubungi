@@ -1,0 +1,35 @@
+{
+  "id": "jenius",
+  "name": "Jenius (Bank SMBC Indonesia)",
+  "aliases": [
+    "jenius",
+    "btpn",
+    "smbci",
+    "jenius help",
+    "smbc indonesia"
+  ],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500365",
+        "label": "SMBCI Care / Jenius Help",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": null,
+    "email": "jenius-help@smbci.com",
+    "web_help_url": "https://www.jenius.com/",
+    "app_help_note": "Gunakan fitur chat NIX langsung di dalam aplikasi Jenius untuk bantuan cepat."
+  },
+  "scam_warnings": [
+    "Jenius tidak melayani pengaduan CS melalui WhatsApp perorangan.",
+    "Jenius tidak pernah meminta password, PIN, OTP, atau passphrase akun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.jenius.com/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/jenius.png"
+}

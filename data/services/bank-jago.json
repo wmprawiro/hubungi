@@ -1,0 +1,43 @@
+{
+  "id": "bank-jago",
+  "name": "Bank Jago",
+  "aliases": [
+    "jago",
+    "bank jago",
+    "tanya jago",
+    "jago syariah"
+  ],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500746",
+        "label": "Tanya Jago",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      },
+      {
+        "number": "+622130000746",
+        "label": "Tanya Jago (Alternatif / Luar Negeri)",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": {
+      "number": "628170007460",
+      "label": "WhatsApp Tanya Jago",
+      "verified_official": true
+    },
+    "email": "tanya@jago.com",
+    "web_help_url": "https://www.jago.com/id/support",
+    "app_help_note": "Tersedia fitur Tanya Jago dan panggilan bantuan langsung di dalam aplikasi Jago."
+  },
+  "scam_warnings": [
+    "WhatsApp Tanya Jago hanya 0817-000-7460 bercentang terverifikasi.",
+    "Bank Jago tidak pernah meminta PIN, password, atau kode OTP."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.jago.com/id/support",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/bank-jago.png"
+}

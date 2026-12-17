@@ -1,0 +1,36 @@
+{
+  "id": "grab",
+  "name": "Grab Indonesia",
+  "aliases": [
+    "grab",
+    "grabcar",
+    "grabbike",
+    "grabfood",
+    "grabexpress",
+    "cs grab"
+  ],
+  "category": "ecommerce",
+  "channels": {
+    "phones": [
+      {
+        "number": "+622123507042",
+        "label": "Hotline Grab Indonesia",
+        "cost_type": "local",
+        "notes": "Hotline pendukung; pelaporan utama diarahkan melalui Pusat Bantuan di aplikasi Grab"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://help.grab.com/",
+    "app_help_note": "Gunakan Pusat Bantuan (Help Center) di dalam aplikasi Grab atau help.grab.com untuk pelaporan kendala perjalanan dan pesanan."
+  },
+  "scam_warnings": [
+    "Grab tidak menyediakan CS melalui nomor WhatsApp pribadi.",
+    "Jangan pernah membagikan kode OTP atau PIN akun Grab kepada siapa pun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari (via Aplikasi & Help Center)",
+  "ivr": null,
+  "source_url": "https://help.grab.com/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/grab.png"
+}

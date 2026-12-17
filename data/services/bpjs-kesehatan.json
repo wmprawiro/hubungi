@@ -1,0 +1,34 @@
+{
+  "id": "bpjs-kesehatan",
+  "name": "BPJS Kesehatan",
+  "aliases": ["bpjs", "bpjs kesehatan", "jkn", "mobile jkn", "pandawa", "care center 165"],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "165",
+        "label": "BPJS Kesehatan Care Center 165",
+        "cost_type": "local",
+        "notes": "Layanan informasi, permintaan, dan pengaduan 24 jam"
+      }
+    ],
+    "whatsapp": {
+      "number": "628118165165",
+      "label": "PANDAWA BPJS Kesehatan",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.bpjs-kesehatan.go.id/",
+    "app_help_note": "Layanan administrasi kepesertaan, pindah faskes, dan cek iuran juga tersedia di aplikasi Mobile JKN."
+  },
+  "scam_warnings": [
+    "Nomor PANDAWA BPJS Kesehatan hanya 0811-8165-165.",
+    "BPJS Kesehatan tidak pernah memungut biaya tambahan ke rekening pribadi untuk aktivasi atau perubahan data kepesertaan."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.bpjs-kesehatan.go.id/",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/bpjs-kesehatan.png"
+}

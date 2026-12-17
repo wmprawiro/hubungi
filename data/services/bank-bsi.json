@@ -1,0 +1,48 @@
+{
+  "id": "bank-bsi",
+  "name": "Bank Syariah Indonesia (BSI)",
+  "aliases": [
+    "bsi",
+    "bsi call",
+    "byond",
+    "bsi mobile",
+    "bank syariah indonesia"
+  ],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "14040",
+        "label": "BSI Call",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281584114040",
+      "label": "WhatsApp BSI",
+      "verified_official": true
+    },
+    "email": "contactus@bankbsi.co.id",
+    "web_help_url": "https://www.bankbsi.co.id/hubungi-kami",
+    "app_help_note": "Layanan pengaduan dan blokir kartu juga tersedia melalui aplikasi BYOND by BSI."
+  },
+  "scam_warnings": [
+    "WhatsApp BSI hanya 0815-8411-4040 bercentang terverifikasi.",
+    "BSI tidak pernah meminta PIN, kata sandi, atau kode OTP melalui media apa pun."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": {
+    "steps": [
+      "Hubungi 14040",
+      "Tekan 1 untuk Bahasa Indonesia",
+      "Pilih menu pengaduan atau blokir kartu",
+      "Tekan 0 untuk terhubung dengan petugas BSI Call"
+    ],
+    "source": "community",
+    "last_verified": "2026-12-17"
+  },
+  "source_url": "https://www.bankbsi.co.id/hubungi-kami",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/bank-bsi.png"
+}

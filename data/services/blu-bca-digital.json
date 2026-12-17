@@ -1,0 +1,38 @@
+{
+  "id": "blu-bca-digital",
+  "name": "blu by BCA Digital",
+  "aliases": [
+    "blu",
+    "haloblu",
+    "bca digital",
+    "blu bca"
+  ],
+  "category": "perbankan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500668",
+        "label": "haloblu",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": {
+      "number": "628116500668",
+      "label": "WhatsApp haloblu",
+      "verified_official": true
+    },
+    "email": "haloblu@bcadigital.co.id",
+    "web_help_url": "https://blubybcadigital.id/",
+    "app_help_note": "Saat menghubungi WhatsApp haloblu, awali pesan dengan #haloblu untuk masuk antrean CS."
+  },
+  "scam_warnings": [
+    "WhatsApp haloblu hanya 0811-6500-668 bercentang terverifikasi atas nama blu by BCA Digital.",
+    "BCA Digital tidak pernah meminta PIN, password, atau kode OTP."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://blubybcadigital.id/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/blu-bca-digital.png"
+}

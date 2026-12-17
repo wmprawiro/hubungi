@@ -1,0 +1,38 @@
+{
+  "id": "pln",
+  "name": "PLN (Perusahaan Listrik Negara)",
+  "aliases": ["pln", "listrik", "pln 123", "pln mobile", "mati lampu"],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "123",
+        "label": "Contact Center PLN 123",
+        "cost_type": "local",
+        "notes": "Tambahkan kode area jika menelepon dari ponsel, atau gunakan menu panggilan di aplikasi PLN Mobile"
+      }
+    ],
+    "whatsapp": null,
+    "email": "pln123@pln.co.id",
+    "web_help_url": "https://www.pln.co.id/",
+    "app_help_note": "Pengaduan gangguan listrik dan pasang baru tercepat tersedia di aplikasi PLN Mobile."
+  },
+  "scam_warnings": [
+    "PLN tidak melayani pengaduan resmi melalui nomor WhatsApp pribadi.",
+    "Jangan transfer biaya layanan listrik ke rekening pribadi yang mengaku petugas PLN."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": {
+    "steps": [
+      "Hubungi (kode area) 123",
+      "Pilih menu 1 untuk Pengaduan Gangguan Listrik",
+      "Siapkan ID Pelanggan atau nomor meter untuk mempercepat proses"
+    ],
+    "source": "community",
+    "last_verified": "2026-12-17"
+  },
+  "source_url": "https://www.pln.co.id/",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/pln.png"
+}

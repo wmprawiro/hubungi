@@ -1,0 +1,39 @@
+{
+  "id": "spx-express",
+  "name": "SPX Express (Shopee Xpress)",
+  "aliases": [
+    "spx",
+    "shopee xpress",
+    "spx express",
+    "kurir shopee"
+  ],
+  "category": "ekspedisi",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500702",
+        "label": "Call Center Shopee / SPX Express",
+        "cost_type": "local",
+        "notes": "Layanan pelanggan SPX Express terpusat di saluran Shopee Indonesia"
+      },
+      {
+        "number": "+622139500300",
+        "label": "Alternatif Shopee / SPX Express",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://spx.co.id/",
+    "app_help_note": "Pelaporan kendala pengiriman SPX Express dapat diakses lewat menu Saya > Pusat Bantuan / Chat dengan Shopee di aplikasi Shopee."
+  },
+  "scam_warnings": [
+    "SPX Express tidak meminta kode OTP, PIN, atau transfer ke rekening pribadi untuk penerimaan paket.",
+    "Jangan mengunduh file APK cek resi yang dikirim melalui WhatsApp."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://spx.co.id/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/spx-express.png"
+}

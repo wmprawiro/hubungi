@@ -1,0 +1,39 @@
+{
+  "id": "iasc-ojk",
+  "name": "IASC (Indonesia Anti-Scam Centre)",
+  "aliases": [
+    "iasc",
+    "anti scam",
+    "lapor penipuan",
+    "blokir rekening penipu",
+    "satgas pasti"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "157",
+        "label": "Kontak OJK 157",
+        "cost_type": "local",
+        "notes": "Pelaporan utama dilakukan lewat portal iasc.ojk.go.id agar penundaan dana lebih cepat"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281157157157",
+      "label": "WhatsApp Kontak OJK",
+      "verified_official": true
+    },
+    "email": "konsumen@ojk.go.id",
+    "web_help_url": "https://iasc.ojk.go.id/",
+    "app_help_note": "Siapkan KTP, kronologi, nomor rekening pelaku, bukti transfer, dan tangkapan layar chat saat melapor di iasc.ojk.go.id."
+  },
+  "scam_warnings": [
+    "Portal pelaporan IASC hanya iasc.ojk.go.id — waspadai situs tiruan yang mengatasnamakan IASC.",
+    "Pelaporan penipuan transaksi keuangan di IASC tidak dipungut biaya apa pun."
+  ],
+  "operating_hours": "Portal 24 Jam / Kontak 157 Senin–Jumat 08.00–17.00 WIB",
+  "ivr": null,
+  "source_url": "https://iasc.ojk.go.id/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/iasc-ojk.png"
+}

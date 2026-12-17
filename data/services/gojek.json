@@ -1,0 +1,36 @@
+{
+  "id": "gojek",
+  "name": "Gojek Indonesia",
+  "aliases": [
+    "gojek",
+    "goride",
+    "gocar",
+    "gofood",
+    "gosend",
+    "cs gojek"
+  ],
+  "category": "ecommerce",
+  "channels": {
+    "phones": [
+      {
+        "number": "02150849000",
+        "label": "Call Center Gojek",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customerservice@gojek.com",
+    "web_help_url": "https://www.gojek.com/id-id/help/",
+    "app_help_note": "Gunakan menu Bantuan di halaman profil aplikasi Gojek untuk laporan perjalanan, pesanan, atau akun tercepat."
+  },
+  "scam_warnings": [
+    "Gojek tidak melayani pengaduan CS melalui chat WhatsApp pribadi.",
+    "Gojek tidak pernah meminta kode OTP atau password akun Anda."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.gojek.com/id-id/help/",
+  "last_verified": "2026-12-17",
+  "logo": "/logos/gojek.png"
+}

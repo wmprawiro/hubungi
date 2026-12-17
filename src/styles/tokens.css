@@ -1,0 +1,55 @@
+/* Single Source of Truth — Design Tokens hubungi.net
+ * Terjemahan 1-to-1 palet harmonis flip.id/id/flip-deals ke keluarga biru (#2563EB),
+ * dengan tipografi full Geist.
+ * Dilarang menulis kode hex mentah di src/components/**, src/pages/**, atau src/layouts/**.
+ */
+@theme {
+  /* Surfaces & Tinted Bands */
+  --color-surface: #FFFFFF;
+  --color-tint: #F2F7FF;          /* setara --flip-cream (#FCF1EF) */
+  --color-border: #E2EBF8;        /* setara --border (#F1E4E0) */
+
+  /* Blue-Family Ink Hierarchy (bukan hitam/abu dingin) */
+  --color-ink-900: #0F244D;       /* setara --flip-brown-900 (#5E1E0F) */
+  --color-ink-700: #1D3B78;       /* setara --flip-brown-700 (#7E3221) */
+  --color-ink-500: #4E5D78;       /* setara --flip-brown-500 (#6C5650) */
+
+  /* Primary Brand Accent */
+  --color-brand: #2563EB;         /* setara --flip-orange (#FD6542) */
+  --color-brand-hover: #1D4ED8;
+  --color-brand-soft: #DBEAFE;    /* setara --flip-orange-soft (#FFE3DA) */
+
+  /* Secondary Accent (WhatsApp / Keamanan — emerald-teal Flip) */
+  --color-success: #006F5F;       /* setara --flip-green (#006F5F) */
+  --color-success-hover: #005A4D;
+  --color-success-soft: #E4F4F1;
+  --color-success-border: #B5DFD7;
+  --color-success-ink: #005246;
+
+  /* Semantic: Danger / Tanpa WA */
+  --color-danger: #C83E32;
+  --color-danger-soft: #FCECEB;
+  --color-danger-border: #F2C4C0;
+  --color-danger-ink: #8E251D;
+
+  /* Matte Charcoal Footer (identik Flip) */
+  --color-footer: #212121;
+  --color-footer-muted: #E5E7EB;
+  --color-footer-subtle: #747474;
+
+  /* Typography — Full Geist */
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Radii (exact flip-deals) */
+  --radius-sheet: 2.5rem;         /* 40px — lengkungan bawah main di atas footer */
+  --radius-card: 1.5rem;          /* 24px */
+  --radius-pill: 9999px;
+
+  /* Tinted Shadow (6% opacity dari ink-900, persis --shadow-flip) */
+  --shadow-flip: 0 8px 24px 0 rgb(15 36 77 / 0.06);
+}
+
+:root {
+  --hero-gradient: radial-gradient(120% 120% at 0% 0%, var(--color-tint) 0%, var(--color-surface) 70%);
+}

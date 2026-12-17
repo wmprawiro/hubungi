@@ -1,0 +1,30 @@
+{
+  "id": "jne",
+  "name": "JNE Express",
+  "aliases": ["jne", "jne express", "tiki jne", "cek resi jne", "cs jne"],
+  "category": "ekspedisi",
+  "channels": {
+    "phones": [
+      {
+        "number": "02129278888",
+        "label": "Customer Care JNE",
+        "cost_type": "local",
+        "notes": "Tarif lokal PSTN / seluler"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customercare@jne.co.id",
+    "web_help_url": "https://www.jne.co.id/",
+    "app_help_note": "Pelacakan paket dan pengaduan kiriman juga tersedia melalui aplikasi MyJNE dan jne.co.id."
+  },
+  "scam_warnings": [
+    "Waspadai file APK kurir palsu yang dikirim lewat WhatsApp mengatasnamakan JNE.",
+    "JNE tidak meminta transfer biaya administrasi ke rekening pribadi untuk pengiriman paket."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://www.jne.co.id/",
+  "last_verified": "2026-12-17",
+  "featured": true,
+  "logo": "/logos/jne.png"
+}
