@@ -24,6 +24,8 @@ export function toSearchDocuments(services: ServiceData[]): SearchDocument[] {
       numbers: [...new Set(numbers)],
       hasWhatsapp: Boolean(whatsapp),
       featured: service.featured,
+      ...(service.logo ? { logo: service.logo } : {}),
+      lastVerified: service.last_verified,
     };
   });
 }

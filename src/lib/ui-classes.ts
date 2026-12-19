@@ -48,6 +48,28 @@ export function cardClasses(padding: CardPadding = 'md', extra = ''): string {
   return [CARD_BASE, CARD_PADDING[padding], extra].filter(Boolean).join(' ');
 }
 
+export type MonogramSize = 'md' | 'lg';
+
+const MONOGRAM_BASE = 'inline-flex items-center justify-center overflow-hidden rounded-pill';
+
+const MONOGRAM_SIZES: Record<MonogramSize, string> = {
+  md: 'h-12 w-12 text-sm',
+  lg: 'h-14 w-14 text-base',
+};
+
+export const MONOGRAM_SEAL_SIZES: Record<MonogramSize, string> = {
+  md: 'h-5 w-5',
+  lg: 'h-6 w-6',
+};
+
+export function monogramClasses(hasLogo: boolean, size: MonogramSize = 'md'): string {
+  return [
+    MONOGRAM_BASE,
+    MONOGRAM_SIZES[size],
+    hasLogo ? 'border border-border bg-surface p-1.5' : 'bg-accent-soft font-bold text-ink-700',
+  ].join(' ');
+}
+
 /** Baris layanan di daftar dan di hasil pencarian (dipakai .astro dan .tsx). */
 export const SERVICE_ROW = {
   link: 'group flex items-center justify-between gap-4 py-5',

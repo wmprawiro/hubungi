@@ -1,39 +1,21 @@
 ---
 import { formatDateId, getMonogram } from '@/lib/format';
+import { MONOGRAM_SEAL_SIZES, monogramClasses, type MonogramSize } from '@/lib/ui-classes';
 
 interface Props {
   name: string;
   logo?: string;
   verifiedDate?: string;
-  size?: 'md' | 'lg';
+  size?: MonogramSize;
 }
 
 const { name, logo, verifiedDate, size = 'md' } = Astro.props;
-
-const SIZE_CLASSES = {
-  md: 'h-12 w-12 text-sm',
-  lg: 'h-14 w-14 text-base',
-};
-
-const SEAL_SIZES = {
-  md: 'h-5 w-5',
-  lg: 'h-6 w-6',
-};
 
 const tooltipText = verifiedDate && `Dicek ${formatDateId(verifiedDate)}`;
 ---
 
 <div class="relative inline-flex shrink-0 select-none">
-  <div
-    class:list={[
-      'inline-flex items-center justify-center overflow-hidden rounded-pill',
-      SIZE_CLASSES[size],
-      logo
-        ? 'border border-border bg-surface p-1.5'
-        : 'bg-accent-soft font-bold text-ink-700',
-    ]}
-    aria-hidden="true"
-  >
+  <div class={monogramClasses(Boolean(logo), size)} aria-hidden="true">
     {logo ? (
       <img
         src={logo}
@@ -54,7 +36,7 @@ const tooltipText = verifiedDate && `Dicek ${formatDateId(verifiedDate)}`;
       class="absolute -bottom-1 -right-1 inline-flex items-center justify-center"
     >
       <svg
-        class:list={[SEAL_SIZES[size], 'fill-brand text-surface']}
+        class:list={[MONOGRAM_SEAL_SIZES[size], 'fill-brand text-surface']}
         stroke="currentColor"
         stroke-width="2.25"
         stroke-linecap="round"

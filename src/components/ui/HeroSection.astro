@@ -13,16 +13,16 @@ interface Props {
 const { size, containerAs = 'div', containerClass = 'space-y-6', glow = true } = Astro.props;
 ---
 
-<section class:list={['relative overflow-clip', HERO_SIZES[size]]}>
+<section class:list={['relative overflow-x-clip', HERO_SIZES[size]]}>
   {/* Cahaya biru di kanan bawah (gradient, lebih ringan daripada blur besar). Mask memudarkannya
       sebelum tepi bawah supaya tidak meninggalkan garis di sambungan. */}
   {glow && (
-    <div class="pointer-events-none absolute inset-0 mask-b-from-70%" aria-hidden="true">
+    <div class="pointer-events-none absolute inset-0 overflow-clip mask-b-from-70%" aria-hidden="true">
       <div class="hero-glow absolute -bottom-66 -right-66 h-140 w-140 lg:-bottom-92 lg:-right-94 lg:h-240 lg:w-275"></div>
     </div>
   )}
   <div class="h-header-top lg:h-header-lg" aria-hidden="true"></div>
-  <Container as={containerAs} class={`relative isolate ${containerClass}`}>
+  <Container as={containerAs} class={`relative z-10 isolate ${containerClass}`}>
     <slot />
   </Container>
 </section>

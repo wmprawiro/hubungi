@@ -11,6 +11,8 @@ export interface SearchDocument {
   numbers: string[];
   hasWhatsapp: boolean;
   featured: boolean;
+  logo?: string;
+  lastVerified?: string;
 }
 
 /** Hanya angka; nomor 62... juga disimpan dalam bentuk 0... */

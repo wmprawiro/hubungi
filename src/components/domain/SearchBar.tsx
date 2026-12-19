@@ -1,10 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Search, X, ArrowUpRight } from 'lucide-react';
+import { Search, X, ArrowUpRight, BadgeCheck } from 'lucide-react';
 import { ICON_BOLD_STROKE } from '@/lib/icons';
 import { createServiceSearch, type SearchDocument } from '@/lib/search';
 import { CATEGORIES } from '@/lib/categories';
+import { formatDateId, getMonogram } from '@/lib/format';
 import { servicePath } from '@/lib/links';
-import { SERVICE_ROW, cardClasses, orbClasses } from '@/lib/ui-classes';
+import {
+  MONOGRAM_SEAL_SIZES,
+  SERVICE_ROW,
+  cardClasses,
+  monogramClasses,
+  orbClasses,
+} from '@/lib/ui-classes';
 
 export default function SearchBar() {
   const [query, setQuery] = useState('');
@@ -82,23 +89,53 @@ export default function SearchBar() {
           role="region"
           aria-label="Hasil pencarian"
           aria-live="polite"
-          className={cardClasses('x', 'mt-3 overflow-hidden')}
+          className={cardClasses('x', 'absolute inset-x-0 top-full z-40 mt-3 overflow-hidden')}
         >
           {results.length > 0 ? (
             <ul className="divide-y divide-border">
               {results.map((item) => (
                 <li key={item.id}>
                   <a href={servicePath(item.id)} className={SERVICE_ROW.link}>
-                    <div className="min-w-0">
-                      <p className={SERVICE_ROW.title}>{item.name}</p>
-                      <div className={SERVICE_ROW.meta}>
-                        <span>{CATEGORIES[item.category].shortLabel}</span>
-                        {item.primaryPhone && (
-                          <span className={SERVICE_ROW.phone}>{item.primaryPhone}</span>
+                    <div className="flex min-w-0 items-center gap-4">
+                      <div className="relative inline-flex shrink-0 select-none">
+                        <div className={monogramClasses(Boolean(item.logo), 'md')} aria-hidden="true">
+                          {item.logo ? (
+                            <img
+                              src={item.logo}
+                              alt=""
+                              loading="lazy"
+                              decoding="async"
+                              className="h-full w-full object-contain"
+                            />
+                          ) : (
+                            getMonogram(item.name)
+                          )}
+                        </div>
+                        {item.lastVerified && (
+                          <span
+                            title={`Dicek ${formatDateId(item.lastVerified)}`}
+                            aria-label={`Dicek ${formatDateId(item.lastVerified)}`}
+                            className="absolute -bottom-1 -right-1 inline-flex items-center justify-center"
+                          >
+                            <BadgeCheck
+                              className={`${MONOGRAM_SEAL_SIZES.md} fill-brand text-surface`}
+                              strokeWidth={2.25}
+                              aria-hidden="true"
+                            />
+                          </span>
                         )}
-                        {item.hasWhatsapp && (
-                          <span className={SERVICE_ROW.whatsapp}>WhatsApp</span>
-                        )}
+                      </div>
+                      <div className="min-w-0">
+                        <p className={SERVICE_ROW.title}>{item.name}</p>
+                        <div className={SERVICE_ROW.meta}>
+                          <span>{CATEGORIES[item.category].shortLabel}</span>
+                          {item.primaryPhone && (
+                            <span className={SERVICE_ROW.phone}>{item.primaryPhone}</span>
+                          )}
+                          {item.hasWhatsapp && (
+                            <span className={SERVICE_ROW.whatsapp}>WhatsApp</span>
+                          )}
+                        </div>
                       </div>
                     </div>
                     <span aria-hidden="true" className={orbClasses('surface', 'sm')}>
