@@ -1,0 +1,26 @@
+{
+  "id": "kemenlh",
+  "name": "Kementerian Lingkungan Hidup",
+  "aliases": [
+    "klh",
+    "kemenlh",
+    "lingkungan hidup"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "layanan@kemenlh.go.id",
+    "web_help_url": "https://www.kemenlh.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.kemenlh.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kemenlh.webp"
+}

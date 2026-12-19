@@ -1,0 +1,31 @@
+{
+  "id": "indodana",
+  "name": "Indodana",
+  "aliases": [
+    "indodana",
+    "indodana paylater"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02140595888",
+        "label": "Layanan Pelanggan Indodana",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@indodanafinance.com",
+    "web_help_url": "https://www.indodana.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Setiap hari, 08.00–20.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.indodana.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/indodana.webp"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "suzuki-indonesia",
+  "name": "Suzuki Indonesia (Halo Suzuki)",
+  "aliases": [
+    "suzuki",
+    "halo suzuki"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08001100800",
+        "label": "Halo Suzuki (bebas pulsa, 24 jam)",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.suzuki.co.id/contact",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.suzuki.co.id/contact",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/suzuki-indonesia.webp"
+}

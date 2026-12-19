@@ -1,0 +1,32 @@
+{
+  "id": "bkkbn",
+  "name": "Kemendukbangga/BKKBN",
+  "aliases": [
+    "bkkbn",
+    "kemendukbangga",
+    "kb"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "0218098018",
+        "label": "Telepon Kemendukbangga/BKKBN",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.kemendukbangga.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Senin–Jumat, 08.00–15.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.kemendukbangga.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bkkbn.webp"
+}

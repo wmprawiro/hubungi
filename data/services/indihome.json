@@ -1,0 +1,36 @@
+{
+  "id": "indihome",
+  "name": "IndiHome (Telkom)",
+  "aliases": [
+    "indihome",
+    "telkom",
+    "contact center 147",
+    "147",
+    "indihomecare"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [
+      {
+        "number": "147",
+        "label": "Contact Center IndiHome",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.indihome.co.id/pusat-bantuan",
+    "app_help_note": "Kanal lain: akun media sosial indihomecare dan GraPARI TelkomGroup terdekat."
+  },
+  "scam_warnings": [
+    "Penipu mengaku sebagai CS Telkom atau IndiHome dan meminta transfer ke rekening pribadi untuk membuka blokir layanan atau melunasi tagihan.",
+    "Panggilan penipu dapat memakai mesin penelepon otomatis yang meminta Anda menekan angka tertentu untuk tersambung ke agen palsu.",
+    "Jangan bagikan KTP, kode OTP, atau nomor rekening tabungan. Bayar tagihan hanya lewat kanal pembayaran yang dicantumkan IndiHome."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.telkom.co.id/sites/berita/id_ID/news/telkom-imbau-pelanggan-indihome-untuk-tetap-waspada-modus-penipuan-1889",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/indihome.webp"
+}

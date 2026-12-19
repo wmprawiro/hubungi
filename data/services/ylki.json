@@ -1,0 +1,31 @@
+{
+  "id": "ylki",
+  "name": "YLKI (Yayasan Lembaga Konsumen Indonesia)",
+  "aliases": [
+    "ylki",
+    "pengaduan konsumen"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "0217981858",
+        "label": "Call Center YLKI",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "konsumen@ylki.or.id",
+    "web_help_url": "https://ylki.or.id/kontak/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://ylki.or.id/kontak/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/ylki.webp"
+}

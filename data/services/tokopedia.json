@@ -7,7 +7,7 @@
     "tokopedia care",
     "pusat resolusi"
   ],
-  "category": "ecommerce",
+  "category": "belanja",
   "channels": {
     "phones": [],
     "whatsapp": null,
@@ -23,5 +23,5 @@
   "ivr": null,
   "source_url": "https://www.tokopedia.com/help",
   "last_verified": "2026-12-17",
-  "logo": "/logos/tokopedia.png"
+  "logo": "/logos/tokopedia.webp"
 }

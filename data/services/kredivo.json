@@ -1,0 +1,31 @@
+{
+  "id": "kredivo",
+  "name": "Kredivo",
+  "aliases": [
+    "kredivo",
+    "paylater",
+    "kredivo care",
+    "kredivo cs"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041573348",
+        "label": "Customer Service Kredivo",
+        "notes": "Senin-Minggu 08.00-21.00 WIB"
+      }
+    ],
+    "whatsapp": null,
+    "email": "support@kredivo.com",
+    "web_help_url": "https://www.kredivo.com/contact-us.html",
+    "app_help_note": "Live chat tersedia di aplikasi Kredivo."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Senin–Minggu, 08.00–21.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.kredivo.com/contact-us.html",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kredivo.webp"
+}

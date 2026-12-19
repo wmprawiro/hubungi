@@ -1,0 +1,27 @@
+{
+  "id": "pgn",
+  "name": "PGN (Perusahaan Gas Negara)",
+  "aliases": [
+    "pgn",
+    "gas negara",
+    "jargas",
+    "gas rumah tangga"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "pgn.contact.center@pertamina.com",
+    "web_help_url": "https://www.pgn.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.pgn.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pgn.webp"
+}

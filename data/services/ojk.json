@@ -20,20 +20,20 @@
     ],
     "whatsapp": {
       "number": "6281157157157",
-      "label": "WhatsApp Resmi Kontak OJK",
+      "label": "WhatsApp Kontak OJK",
       "verified_official": true
     },
     "email": "konsumen@ojk.go.id",
     "web_help_url": "https://kontak157.ojk.go.id/",
-    "app_help_note": "Pengaduan tertulis dan pelacakan status dapat dilakukan melalui portal resmi APP OJK (kontak157.ojk.go.id)."
+    "app_help_note": "Pengaduan tertulis dan pelacakan status dapat dilakukan melalui portal APP OJK (kontak157.ojk.go.id)."
   },
   "scam_warnings": [
-    "WhatsApp resmi OJK hanya 081-157-157-157 dan tidak memungut biaya pengaduan.",
-    "Untuk pelaporan penipuan transaksi keuangan/rekening, gunakan kanal resmi IASC OJK."
+    "WhatsApp OJK hanya 081-157-157-157 dan tidak memungut biaya pengaduan.",
+    "Untuk pelaporan penipuan transaksi keuangan/rekening, gunakan kanal IASC OJK."
   ],
   "operating_hours": "Senin–Jumat, 08.00–17.00 WIB",
   "ivr": null,
   "source_url": "https://kontak157.ojk.go.id/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/ojk.png"
+  "logo": "/logos/ojk.webp"
 }

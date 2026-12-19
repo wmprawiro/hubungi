@@ -7,7 +7,7 @@
     "cleo",
     "cs lazada"
   ],
-  "category": "ecommerce",
+  "category": "belanja",
   "channels": {
     "phones": [
       {
@@ -30,5 +30,5 @@
   "ivr": null,
   "source_url": "https://www.lazada.co.id/helpcenter/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/lazada.png"
+  "logo": "/logos/lazada.webp"
 }

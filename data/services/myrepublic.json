@@ -1,0 +1,35 @@
+{
+  "id": "myrepublic",
+  "name": "MyRepublic",
+  "aliases": [
+    "myrepublic",
+    "my republic"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500818",
+        "label": "Telepon MyRepublic",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6288981500818",
+      "label": "WhatsApp MyRepublic",
+      "verified_official": true
+    },
+    "email": "cs@myrepublic.net.id",
+    "web_help_url": "https://myrepublic.co.id/hubungi-kami/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bagikan kode OTP atau PIN kepada pihak yang mengaku petugas, termasuk lewat telepon atau chat."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://myrepublic.co.id/hubungi-kami/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/myrepublic.webp"
+}

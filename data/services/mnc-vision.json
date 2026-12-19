@@ -1,0 +1,31 @@
+{
+  "id": "mnc-vision",
+  "name": "MNC Vision",
+  "aliases": [
+    "mnc vision",
+    "indovision"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [
+      {
+        "number": "02121500900",
+        "label": "Telepon/WhatsApp MNC Vision (24 jam)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.mncvision.id/contact-us",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bagikan kode OTP atau PIN kepada pihak yang mengaku petugas, termasuk lewat telepon atau chat."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.mncvision.id/contact-us",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/mnc-vision.webp"
+}

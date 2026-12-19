@@ -1,0 +1,38 @@
+{
+  "id": "pam-jaya",
+  "name": "PAM JAYA",
+  "aliases": [
+    "pam jaya",
+    "pdam jakarta",
+    "air bersih jakarta",
+    "palyja",
+    "aetra"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500223",
+        "label": "Call Center PAM JAYA",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281212222423",
+      "label": "WhatsApp PAM JAYA",
+      "verified_official": true
+    },
+    "email": "customercare@pamjaya.co.id",
+    "web_help_url": "https://pamjaya.co.id/hubungi-kami",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://pamjaya.co.id/hubungi-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pam-jaya.webp"
+}

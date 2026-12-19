@@ -1,0 +1,25 @@
+{
+  "id": "qwords",
+  "name": "Qwords",
+  "aliases": [
+    "qwords",
+    "hosting"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "info@qwords.com",
+    "web_help_url": "https://www.qwords.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bagikan kode OTP atau PIN kepada pihak yang mengaku petugas, termasuk lewat telepon atau chat."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.qwords.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/qwords.webp"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "asuransi-simas-jiwa",
+  "name": "Asuransi Simas Jiwa",
+  "aliases": [
+    "simas jiwa",
+    "asuransi simas jiwa"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "cs@simasjiwa.co.id",
+    "web_help_url": "https://www.simasjiwa.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.simasjiwa.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/asuransi-simas-jiwa.webp"
+}

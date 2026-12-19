@@ -1,0 +1,34 @@
+name: Lapor nomor salah
+description: Laporkan nomor telepon, WhatsApp, atau menu IVR yang salah atau berubah.
+title: "Lapor nomor salah: "
+labels: ["laporan-data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih sudah membantu menjaga data Hubungi tetap akurat. Issue ini publik dan bisa dibaca siapa pun, jadi jangan menulis data pribadi atau kode OTP di sini.
+  - type: dropdown
+    id: bagian
+    attributes:
+      label: Bagian yang berubah
+      options:
+        - Nomor telepon salah atau tidak aktif
+        - WhatsApp salah atau berubah
+        - Menu IVR berubah
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: keterangan
+    attributes:
+      label: Keterangan
+      description: Jelaskan apa yang salah dan data yang benar menurut Anda.
+      placeholder: "Contoh: Nomor telepon baru yang tertera di situs penyedia adalah ..."
+    validations:
+      required: true
+  - type: input
+    id: bukti
+    attributes:
+      label: Tautan bukti (opsional)
+      description: Tautan https:// ke laman milik penyedia layanan.
+      placeholder: https://...

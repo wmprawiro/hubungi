@@ -1,0 +1,37 @@
+{
+  "id": "asuransi-astra",
+  "name": "Asuransi Astra (Garda Oto)",
+  "aliases": [
+    "asuransi astra",
+    "garda oto",
+    "garda me",
+    "1500112"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500112",
+        "label": "Asuransi Astra",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6289501500112",
+      "label": "WhatsApp Asuransi Astra",
+      "verified_official": true
+    },
+    "email": "cs@asuransiastra.com",
+    "web_help_url": "https://www.asuransiastra.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.asuransiastra.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/asuransi-astra.webp"
+}

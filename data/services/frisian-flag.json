@@ -1,0 +1,31 @@
+{
+  "id": "frisian-flag",
+  "name": "Frisian Flag Indonesia",
+  "aliases": [
+    "frisian flag",
+    "susu bendera"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08001821406",
+        "label": "Layanan Bebas Pulsa Frisian Flag",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.frisianflag.com/hubungi-kami",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Senin–Jumat, 08.00–16.30 WIB",
+  "ivr": null,
+  "source_url": "https://www.frisianflag.com/hubungi-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/frisian-flag.webp"
+}

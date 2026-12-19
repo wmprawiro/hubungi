@@ -1,0 +1,38 @@
+{
+  "id": "bluebird",
+  "name": "Bluebird",
+  "aliases": [
+    "bluebird",
+    "blue bird",
+    "mybluebird",
+    "taksi",
+    "bebi"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "0217971245",
+        "label": "Customer Care Bluebird (24 jam)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281117941234",
+      "label": "WhatsApp Tanya Bebi",
+      "verified_official": true
+    },
+    "email": "customercare@bluebirdgroup.com",
+    "web_help_url": "https://www.bluebirdgroup.com/contact-us",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.bluebirdgroup.com/contact-us",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bluebird.webp"
+}

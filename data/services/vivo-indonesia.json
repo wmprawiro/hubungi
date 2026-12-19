@@ -1,0 +1,35 @@
+{
+  "id": "vivo-indonesia",
+  "name": "vivo Indonesia",
+  "aliases": [
+    "vivo",
+    "service center vivo"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08001401891",
+        "label": "Hotline vivo (bebas pulsa)",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281197601111",
+      "label": "WhatsApp vivo",
+      "verified_official": true
+    },
+    "email": "service.id@vivo.com",
+    "web_help_url": "https://www.vivo.com/id/support",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Hotline Senin–Minggu 09.00–18.00; WhatsApp 09.00–21.00",
+  "ivr": null,
+  "source_url": "https://www.vivo.com/id/support",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/vivo-indonesia.webp"
+}

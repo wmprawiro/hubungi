@@ -1,0 +1,24 @@
+{
+  "id": "susi-air",
+  "name": "Susi Air",
+  "aliases": [
+    "susi air"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "callcenter@susiair.com",
+    "web_help_url": "https://www.susiair.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.susiair.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/susi-air.webp"
+}

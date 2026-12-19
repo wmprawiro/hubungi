@@ -8,7 +8,7 @@
     "jenius help",
     "smbc indonesia"
   ],
-  "category": "perbankan",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -31,5 +31,5 @@
   "ivr": null,
   "source_url": "https://www.jenius.com/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/jenius.png"
+  "logo": "/logos/jenius.webp"
 }

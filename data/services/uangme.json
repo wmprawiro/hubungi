@@ -1,0 +1,31 @@
+{
+  "id": "uangme",
+  "name": "UangMe",
+  "aliases": [
+    "uangme",
+    "uang me"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02150975085",
+        "label": "Layanan Pelanggan UangMe",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@uangme.com",
+    "web_help_url": "https://www.uangme.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Senin–Jumat 08.00–18.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.uangme.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/uangme.webp"
+}

@@ -1,4 +1,5 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 
 const isoDate = z
@@ -6,19 +7,18 @@ const isoDate = z
   .regex(/^\d{4}-\d{2}-\d{2}$/, 'Tanggal wajib format YYYY-MM-DD');
 
 const httpsUrl = z
-  .string()
   .url('URL tidak valid')
   .refine((val) => val.startsWith('https://'), 'URL sumber wajib menggunakan https://');
 
 export const CATEGORY_SLUGS = [
-  'perbankan',
-  'ewallet',
-  'ecommerce',
-  'ekspedisi',
   'publik',
+  'keuangan',
+  'belanja',
+  'perjalanan',
+  'telekomunikasi',
 ] as const;
 
-export const COST_TYPES = [
+const COST_TYPES = [
   'toll_free',
   'local',
   'voip_free',
@@ -28,7 +28,8 @@ export const COST_TYPES = [
 const phoneChannelSchema = z.object({
   number: z.string().min(3, 'Nomor telepon minimal 3 karakter'),
   label: z.string().min(2),
-  cost_type: z.enum(COST_TYPES),
+  // Kosongkan bila tarifnya tidak diketahui; jangan menebak.
+  cost_type: z.enum(COST_TYPES).optional(),
   notes: z.string().optional(),
 });
 
@@ -46,7 +47,7 @@ const ivrSchema = z.object({
   last_verified: isoDate,
 });
 
-export const serviceSchema = z.object({
+const serviceSchema = z.object({
   id: z
     .string()
     .regex(/^[a-z0-9-]+$/, 'ID wajib huruf kecil, angka, dan tanda hubung'),
@@ -56,7 +57,7 @@ export const serviceSchema = z.object({
   channels: z.object({
     phones: z.array(phoneChannelSchema).default([]),
     whatsapp: whatsappChannelSchema.nullable(),
-    email: z.string().email().nullable().optional(),
+    email: z.email().nullable().optional(),
     web_help_url: httpsUrl.nullable().optional(),
     app_help_note: z.string().nullable().optional(),
   }),
@@ -71,7 +72,6 @@ export const serviceSchema = z.object({
 
 export type ServiceData = z.infer<typeof serviceSchema>;
 export type CategorySlug = (typeof CATEGORY_SLUGS)[number];
-export type CostType = (typeof COST_TYPES)[number];
 
 const services = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './data/services' }),

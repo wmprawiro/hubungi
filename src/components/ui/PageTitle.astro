@@ -1,0 +1,13 @@
+---
+import { PAGE_TITLE_SIZES, type PageTitleSize } from '@/lib/ui-classes';
+
+interface Props {
+  size?: PageTitleSize;
+}
+
+const { size = 'lg' } = Astro.props;
+---
+
+<h1 class:list={['font-bold leading-tight text-ink-900', PAGE_TITLE_SIZES[size]]}>
+  <slot />
+</h1>

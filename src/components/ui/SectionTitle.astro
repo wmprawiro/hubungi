@@ -1,0 +1,12 @@
+---
+interface Props {
+  size?: 'md' | 'lg';
+}
+
+const { size = 'lg' } = Astro.props;
+const SIZES = { md: 'text-2xl sm:text-3xl lg:text-4xl lg:leading-tight', lg: 'text-3xl lg:text-5xl lg:leading-[1.1]' } as const;
+---
+
+<h2 class:list={['font-bold text-ink-900', SIZES[size]]}>
+  <slot />
+</h2>

@@ -1,0 +1,31 @@
+{
+  "id": "fitness-first",
+  "name": "Fitness First Indonesia",
+  "aliases": [
+    "fitness first",
+    "gym"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "02130215222",
+        "label": "Layanan pengaduan konsumen Fitness First",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "callcenter.admin@evolutionwellness.co.id",
+    "web_help_url": "https://www.fitnessfirst.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.fitnessfirst.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/fitness-first.webp"
+}

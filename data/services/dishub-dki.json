@@ -1,0 +1,31 @@
+{
+  "id": "dishub-dki",
+  "name": "Dinas Perhubungan DKI Jakarta",
+  "aliases": [
+    "dishub dki",
+    "dishub jakarta"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "0213501349",
+        "label": "Hubungi Dishub DKI",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://dishub.jakarta.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://dishub.jakarta.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/dishub-dki.webp"
+}

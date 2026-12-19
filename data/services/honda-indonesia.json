@@ -1,0 +1,36 @@
+{
+  "id": "honda-indonesia",
+  "name": "Honda Mobil Indonesia (HPM)",
+  "aliases": [
+    "honda",
+    "honda mobil",
+    "honda customer care"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08001446632",
+        "label": "Honda Customer Care (bebas pulsa)",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281110676332",
+      "label": "WhatsApp Hani (asisten virtual Honda)",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.honda-indonesia.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Honda Customer Care hanya akan menghubungi Anda dari 021-29558800 atau 0267-8467400 (sesuai laman Honda)."
+  ],
+  "operating_hours": "Senin–Jumat, 08.30–17.30",
+  "ivr": null,
+  "source_url": "https://www.honda-indonesia.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/honda-indonesia.webp"
+}

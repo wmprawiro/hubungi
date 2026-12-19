@@ -1,6 +1,7 @@
 ---
 import type { ServiceData } from '@/content.config';
 import ServiceListItem from '@/components/domain/ServiceListItem.astro';
+import Card from '@/components/ui/Card.astro';
 
 interface Props {
   services: ServiceData[];
@@ -11,13 +12,13 @@ const { services, emptyMessage = 'Belum ada data layanan.' } = Astro.props;
 ---
 
 {services.length > 0 ? (
-  <div class="rounded-card border border-border bg-surface px-6 shadow-[var(--shadow-flip)] divide-y divide-border">
+  <Card padding="x" class="divide-y divide-border">
     {services.map((service) => (
       <ServiceListItem service={service} />
     ))}
-  </div>
+  </Card>
 ) : (
-  <div class="rounded-card border border-border bg-surface p-6 text-base text-ink-500 shadow-[var(--shadow-flip)]">
+  <Card class="text-base text-ink-500">
     {emptyMessage}
-  </div>
+  </Card>
 )}

@@ -1,0 +1,36 @@
+{
+  "id": "bank-sumut",
+  "name": "Bank Sumut",
+  "aliases": [
+    "bank sumut",
+    "bpd sumut",
+    "14002"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "14002",
+        "label": "Contact Center Bank Sumut",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628116314002",
+      "label": "WhatsApp Bank Sumut",
+      "verified_official": true
+    },
+    "email": "lina@banksumut.co.id",
+    "web_help_url": "https://www.banksumut.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Senin–Jumat 08.00–16.30, Sabtu 08.00–13.00",
+  "ivr": null,
+  "source_url": "https://www.banksumut.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-sumut.webp"
+}

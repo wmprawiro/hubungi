@@ -1,0 +1,30 @@
+{
+  "id": "lion-parcel",
+  "name": "Lion Parcel",
+  "aliases": [
+    "lion parcel"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "+622180820072",
+        "label": "Customer Service Lion Parcel",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "help@thelionparcel.com",
+    "web_help_url": "https://lionparcel.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://lionparcel.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/lion-parcel.webp"
+}

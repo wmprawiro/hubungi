@@ -1,0 +1,31 @@
+{
+  "id": "halodoc",
+  "name": "Halodoc",
+  "aliases": [
+    "halodoc",
+    "dokter online"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "02150959900",
+        "label": "Hubungi Halodoc",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "help@halodoc.com",
+    "web_help_url": "https://www.halodoc.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.halodoc.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/halodoc.webp"
+}

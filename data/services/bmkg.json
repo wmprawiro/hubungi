@@ -1,0 +1,34 @@
+{
+  "id": "bmkg",
+  "name": "BMKG",
+  "aliases": [
+    "bmkg",
+    "cuaca",
+    "gempa",
+    "tsunami",
+    "196"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "021196",
+        "label": "Contact Center BMKG 196",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cc196@bmkg.go.id",
+    "web_help_url": "https://www.bmkg.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.bmkg.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bmkg.webp"
+}

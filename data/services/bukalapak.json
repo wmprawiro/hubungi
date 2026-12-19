@@ -1,0 +1,25 @@
+{
+  "id": "bukalapak",
+  "name": "Bukalapak",
+  "aliases": [
+    "bukalapak",
+    "bl"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "bukabantuan@bukalapak.com",
+    "web_help_url": "https://www.bukalapak.com/",
+    "app_help_note": "Bantuan utama melalui menu Bantuan di aplikasi/situs Bukalapak."
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.bukalapak.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bukalapak.webp"
+}

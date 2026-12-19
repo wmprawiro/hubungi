@@ -1,0 +1,42 @@
+{
+  "id": "pegadaian",
+  "name": "Pegadaian",
+  "aliases": [
+    "pegadaian",
+    "gadai",
+    "tabungan emas",
+    "1500569"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500569",
+        "label": "Call Center Pegadaian",
+        "cost_type": "local"
+      },
+      {
+        "number": "02180635162",
+        "label": "Layanan Pelanggan Pegadaian",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281111500569",
+      "label": "WhatsApp Chat Pegadaian",
+      "verified_official": true
+    },
+    "email": "customer.care@pegadaian.co.id",
+    "web_help_url": "https://www.pegadaian.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.pegadaian.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pegadaian.webp"
+}

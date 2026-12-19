@@ -1,0 +1,42 @@
+{
+  "id": "ocbc",
+  "name": "OCBC Indonesia",
+  "aliases": [
+    "ocbc",
+    "ocbc nisp",
+    "tanya ocbc",
+    "onemobile",
+    "ocbc mobile"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500999",
+        "label": "Phone Banking (dalam negeri)",
+        "cost_type": "local",
+        "notes": "Nasabah individu 24 jam setiap hari"
+      },
+      {
+        "number": "+622126506300",
+        "label": "Dari luar negeri",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": {
+      "number": "628121500999",
+      "label": "WhatsApp OCBC",
+      "verified_official": true
+    },
+    "email": "tanya@ocbc.id",
+    "web_help_url": "https://www.ocbc.id/en/hubungi-kami",
+    "app_help_note": "Tanya Call dan Tanya Chat lewat aplikasi OCBC. Direct message X: @Tanya_OCBC."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Telepon nasabah individu 24 jam; WhatsApp 08.00–20.00 WIB; email 08.00–21.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.ocbc.id/en/hubungi-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/ocbc.webp"
+}

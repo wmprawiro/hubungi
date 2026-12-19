@@ -7,7 +7,7 @@
     "ovo points",
     "ovo merchant"
   ],
-  "category": "ewallet",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -35,5 +35,5 @@
   "ivr": null,
   "source_url": "https://www.ovo.id/helpcenter",
   "last_verified": "2026-12-17",
-  "logo": "/logos/ovo.png"
+  "logo": "/logos/ovo.webp"
 }

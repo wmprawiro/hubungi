@@ -1,0 +1,25 @@
+{
+  "id": "qoala",
+  "name": "Qoala",
+  "aliases": [
+    "qoala",
+    "asuransi gadget"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "claimdept@qoala.id",
+    "web_help_url": "https://www.qoala.app/id",
+    "app_help_note": "Email tim klaim Qoala."
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.qoala.app/id",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/qoala.webp"
+}

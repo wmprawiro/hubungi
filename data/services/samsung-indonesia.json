@@ -1,0 +1,42 @@
+{
+  "id": "samsung-indonesia",
+  "name": "Samsung Indonesia",
+  "aliases": [
+    "samsung",
+    "samsung service",
+    "galaxy"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041127777",
+        "label": "Panggilan Samsung (dikenakan biaya)",
+        "cost_type": "local"
+      },
+      {
+        "number": "08041128888",
+        "label": "Panggilan Samsung (dikenakan biaya)",
+        "cost_type": "local"
+      },
+      {
+        "number": "+622156997777",
+        "label": "Panggilan Samsung (dari luar negeri)",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.samsung.com/id/info/contactus/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Panggilan: Senin–Jumat, 07.00–18.00; Live Chat: 06.00–00.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.samsung.com/id/info/contactus/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/samsung-indonesia.webp"
+}

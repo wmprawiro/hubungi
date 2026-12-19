@@ -1,0 +1,25 @@
+{
+  "id": "atome",
+  "name": "Atome Indonesia",
+  "aliases": [
+    "atome",
+    "paylater"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "support@atome.id",
+    "web_help_url": "https://www.atome.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.atome.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/atome.webp"
+}

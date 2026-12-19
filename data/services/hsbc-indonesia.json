@@ -1,0 +1,35 @@
+{
+  "id": "hsbc-indonesia",
+  "name": "HSBC Indonesia",
+  "aliases": [
+    "hsbc"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500808",
+        "label": "Contact Centre (dalam Indonesia)",
+        "cost_type": "local"
+      },
+      {
+        "number": "+622125526603",
+        "label": "Contact Centre (dari luar Indonesia)",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.hsbc.co.id/contact/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.hsbc.co.id/contact/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/hsbc-indonesia.webp"
+}

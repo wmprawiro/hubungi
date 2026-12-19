@@ -1,13 +1,16 @@
 ---
 interface Props {
   as?: 'div' | 'section' | 'article';
+  /** Tepi kiri-kanan di bawah lg; di desktop semuanya memakai gutter. */
+  gutter?: 'page' | 'header' | 'footer';
   class?: string;
 }
 
-const { as = 'div', class: className = '' } = Astro.props;
+const GUTTERS = { page: 'px-5', header: 'px-4.5', footer: 'px-7.5' } as const;
+const { as = 'div', gutter = 'page', class: className = '' } = Astro.props;
 const Tag = as;
 ---
 
-<Tag class:list={['mx-auto w-full max-w-[1200px] px-5', className]}>
+<Tag class:list={['mx-auto w-full max-w-page lg:px-gutter', GUTTERS[gutter], className]}>
   <slot />
 </Tag>

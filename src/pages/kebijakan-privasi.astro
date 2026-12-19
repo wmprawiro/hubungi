@@ -1,32 +1,21 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import Container from '@/components/ui/Container.astro';
-import Breadcrumb from '@/components/ui/Breadcrumb.astro';
-import { SITE } from '@/lib/site';
+import InfoPageLayout from '@/layouts/InfoPageLayout.astro';
 ---
 
-<BaseLayout
-  title={`Kebijakan Privasi | ${SITE.name}`}
-  description="Kebijakan privasi hubungi.net."
+<InfoPageLayout
+  title="Kebijakan Privasi"
+  description="Kebijakan privasi Hubungi."
 >
-  <section class="bg-hero-radial py-12 md:py-16">
-    <Container class="space-y-6">
-      <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Kebijakan Privasi' }]} />
-      <h1 class="text-4xl font-bold leading-tight text-ink-900 md:text-5xl">Kebijakan Privasi</h1>
-    </Container>
-  </section>
-
-  <section class="py-14">
-    <Container class="max-w-3xl space-y-5 text-base leading-relaxed text-ink-500">
-      <p>
-        <strong class="text-ink-900">hubungi.net</strong> tidak menampilkan iklan, tidak memerlukan pendaftaran akun, dan tidak menyimpan data pribadi pengunjung saat mencari kontak layanan.
-      </p>
-      <p>
-        Pencarian dilakukan langsung di perangkat pengguna (client-side). Jika pengguna mengirimkan laporan nomor salah melalui formulir, hanya isi laporan dan tautan bukti yang dikirim ke pengelola untuk keperluan verifikasi data.
-      </p>
-      <p>
-        Situs ini tidak pernah meminta nomor rekening, PIN, password, atau kode OTP pengguna.
-      </p>
-    </Container>
-  </section>
-</BaseLayout>
+  <p>
+    <strong class="text-ink-900">Hubungi</strong> adalah situs statis tanpa iklan, tanpa akun, tanpa analitik, dan tanpa cookie. Pencarian berjalan langsung di perangkat kamu, jadi kata kunci tidak dikirim ke mana pun.
+  </p>
+  <p>
+    Situs ini di-hosting di Cloudflare Pages dan memuat font dari Google Fonts. Seperti situs lain, kedua layanan itu menerima data teknis standar seperti alamat IP saat halaman dibuka.
+  </p>
+  <p>
+    Hubungi tidak punya formulir atau server untuk menerima laporan. Tombol Lapor Nomor Salah membuka issue di GitHub yang bisa dibaca siapa pun dan memerlukan akun GitHub. Laporan itu diproses GitHub sesuai kebijakan privasinya, jadi jangan tulis data pribadi di dalamnya.
+  </p>
+  <p>
+    Situs ini tidak pernah meminta nomor rekening, PIN, password, atau kode OTP.
+  </p>
+</InfoPageLayout>

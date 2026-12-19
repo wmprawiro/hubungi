@@ -2,7 +2,7 @@
   "id": "bank-mandiri",
   "name": "Bank Mandiri",
   "aliases": ["mandiri", "livin", "livin by mandiri", "mandiri call", "mita"],
-  "category": "perbankan",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -44,5 +44,5 @@
   "source_url": "https://www.bankmandiri.co.id/hubungi-kami",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/bank-mandiri.png"
+  "logo": "/logos/bank-mandiri.webp"
 }

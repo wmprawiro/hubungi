@@ -1,0 +1,14 @@
+---
+import { cardClasses, type CardPadding } from '@/lib/ui-classes';
+
+interface Props {
+  padding?: CardPadding;
+  class?: string;
+}
+
+const { padding = 'md', class: className = '' } = Astro.props;
+---
+
+<div class={cardClasses(padding, className)}>
+  <slot />
+</div>

@@ -1,0 +1,30 @@
+{
+  "id": "pcp-express",
+  "name": "PCP Express",
+  "aliases": [
+    "pcp express"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "02150888585",
+        "label": "Hotline PCP Express",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.pcpexpress.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.pcpexpress.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pcp-express.webp"
+}

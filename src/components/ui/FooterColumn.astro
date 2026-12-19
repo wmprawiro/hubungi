@@ -1,0 +1,15 @@
+---
+import { FOOTER_TITLE_CLASSES } from '@/lib/ui-classes';
+
+interface Props {
+  title: string;
+  class?: string;
+}
+
+const { title, class: className = '' } = Astro.props;
+---
+
+<div class:list={['flex flex-col', className]}>
+  <p class={FOOTER_TITLE_CLASSES}>{title}</p>
+  <slot />
+</div>

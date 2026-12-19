@@ -1,0 +1,38 @@
+{
+  "id": "bank-uob",
+  "name": "UOB Indonesia",
+  "aliases": [
+    "uob",
+    "tmrw",
+    "uob indonesia",
+    "14008"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "14008",
+        "label": "UOB Contact Centre",
+        "cost_type": "local"
+      },
+      {
+        "number": "02123359000",
+        "label": "UOB Contact Centre (telepon reguler)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "uobcare@uob.co.id",
+    "web_help_url": "https://www.uob.co.id/personal/hubungi-kami.page",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.uob.co.id/personal/hubungi-kami.page",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-uob.webp"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "telkomsel",
+  "name": "Telkomsel",
+  "aliases": [
+    "telkomsel",
+    "halo telkomsel",
+    "simpati",
+    "kartuhalo",
+    "mytelkomsel",
+    "veronika",
+    "188"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [
+      {
+        "number": "188",
+        "label": "Call Center Telkomsel (dalam negeri)",
+        "cost_type": "local",
+        "notes": "Gratis untuk pelanggan Halo dan Diamond, Rp300 untuk Prabayar (menurut laman sumber)"
+      },
+      {
+        "number": "+628110000333",
+        "label": "Dari luar negeri",
+        "cost_type": "international",
+        "notes": "Tidak dikenakan biaya bagi pelanggan di luar negeri (menurut laman sumber)"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281111111111",
+      "label": "WhatsApp Telkomsel (Veronika)",
+      "verified_official": true
+    },
+    "email": "cs@telkomsel.com",
+    "web_help_url": "https://www.telkomsel.com/jelajah/jelajah-lifestyle/nomor-wa-telkomsel-untuk-layanan-dan-pengaduan-pelanggan",
+    "app_help_note": "Chat dengan Veronika (asisten virtual 24 jam) lewat aplikasi MyTelkomsel, tsel.me/chatva, Messenger, atau Telegram."
+  },
+  "scam_warnings": [
+    "Banyak akun palsu mengaku sebagai CS Telkomsel di media sosial. Pastikan akun itu milik Telkomsel sebelum menghubungi."
+  ],
+  "operating_hours": "Veronika dan WhatsApp 24 jam; jam telepon tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.telkomsel.com/jelajah/jelajah-lifestyle/5-cara-mudah-menghubungi-customer-service-telkomsel",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/telkomsel.webp"
+}

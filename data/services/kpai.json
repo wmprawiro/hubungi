@@ -1,0 +1,36 @@
+{
+  "id": "kpai",
+  "name": "KPAI (Komisi Perlindungan Anak Indonesia)",
+  "aliases": [
+    "kpai",
+    "perlindungan anak"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "02131901556",
+        "label": "Pengaduan KPAI",
+        "cost_type": "local"
+      },
+      {
+        "number": "02131901446",
+        "label": "Telepon KPAI",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.kpai.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.kpai.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kpai.webp"
+}

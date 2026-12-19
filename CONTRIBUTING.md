@@ -1,6 +1,6 @@
 # Panduan Kontribusi
 
-Terima kasih sudah ikut menjaga data **hubungi.net** tetap akurat dan bermanfaat.
+Terima kasih sudah ikut menjaga data **Hubungi** tetap akurat dan bermanfaat.
 
 ## Cara Menambah atau Memperbarui Layanan
 
@@ -11,11 +11,13 @@ Terima kasih sudah ikut menjaga data **hubungi.net** tetap akurat dan bermanfaat
    - `channels.whatsapp`: gunakan format internasional `62...` tanpa spasi atau tanda `+` (misal `"628111500998"`), atau `null` jika penyedia tidak melayani CS interaktif lewat WhatsApp.
    - `channels.phones`: boleh kosong (`[]`) jika penyedia memang tidak memiliki nomor telepon call center.
    - `last_verified` dan `ivr.last_verified`: wajib format tanggal `YYYY-MM-DD`.
-   - `logo` (opsional): simpan aset lokal ringan di `public/logos/<id>.png` atau `.svg` dengan path `/logos/<id>.png`.
+   - `logo` (opsional): simpan aset lokal ringan di `public/logos/<id>.webp` (maksimal 128×128 px) atau `.svg` dengan path `/logos/<id>.webp`.
+     Jika belum ada logo, kosongkan field `logo` agar tampil monogram. Jangan menulis path yang berkasnya belum ada.
 4. Jalankan pengecekan sebelum membuka Pull Request:
 
 ```bash
 npm run check:style
+npm run check:logos
 npm run build
 ```
 

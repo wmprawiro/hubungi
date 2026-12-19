@@ -1,0 +1,38 @@
+{
+  "aliases": [
+    "115",
+    "basarnas",
+    "sar",
+    "tim sar",
+    "search and rescue",
+    "orang hilang",
+    "kecelakaan kapal",
+    "pencarian"
+  ],
+  "category": "publik",
+  "scam_warnings": [
+    "Operasi pencarian dan pertolongan Basarnas tidak dipungut biaya."
+  ],
+  "ivr": null,
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "id": "basarnas-115",
+  "name": "Basarnas (Pencarian dan Pertolongan 115)",
+  "channels": {
+    "phones": [
+      {
+        "number": "115",
+        "label": "Kontak Darurat SAR Basarnas",
+        "cost_type": "toll_free",
+        "notes": "Untuk kecelakaan kapal/pesawat, bencana, dan kondisi yang membahayakan jiwa manusia"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://basarnas.go.id/",
+    "app_help_note": "Basarnas juga menyediakan layanan chat \"WhatsApp Rescue 115\" yang tautannya ada di situs basarnas.go.id."
+  },
+  "operating_hours": "24 Jam / 7 Hari",
+  "source_url": "https://basarnas.go.id/",
+  "logo": "/logos/basarnas-115.webp"
+}

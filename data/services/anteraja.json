@@ -7,7 +7,7 @@
     "cs anteraja",
     "anterajacare"
   ],
-  "category": "ekspedisi",
+  "category": "belanja",
   "channels": {
     "phones": [
       {
@@ -30,5 +30,5 @@
   "ivr": null,
   "source_url": "https://anteraja.id/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/anteraja.png"
+  "logo": "/logos/anteraja.webp"
 }

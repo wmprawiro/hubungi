@@ -1,0 +1,35 @@
+{
+  "id": "jco",
+  "name": "J.CO Donuts & Coffee",
+  "aliases": [
+    "jco",
+    "j.co"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08158898000",
+        "label": "Telepon/WhatsApp J.CO",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628158898000",
+      "label": "WhatsApp J.CO",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.jcodelivery.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.jcodelivery.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/jco.webp"
+}

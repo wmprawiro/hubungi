@@ -1,0 +1,37 @@
+{
+  "id": "allianz-indonesia",
+  "name": "Allianz Indonesia",
+  "aliases": [
+    "allianz",
+    "allianz care",
+    "allianz life",
+    "allianz utama",
+    "1500136"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500136",
+        "label": "Allianz Care (Allianz Life dan Allianz Utama)",
+        "cost_type": "local"
+      },
+      {
+        "number": "1500139",
+        "label": "Allianz Life Syariah",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "contactus@allianz.co.id",
+    "web_help_url": "https://www.allianz.co.id/layanan/hubungi-kami.html",
+    "app_help_note": "Portal pelanggan: Allianz eAZy Connect dan Portal Status Klaim Mobil."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.allianz.co.id/layanan/hubungi-kami.html",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/allianz-indonesia.webp"
+}

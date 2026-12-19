@@ -1,0 +1,33 @@
+{
+  "id": "pengaduan-konsumen-kemendag",
+  "name": "Pengaduan Konsumen Kemendag (Ditjen PKTN)",
+  "aliases": [
+    "kemendag",
+    "pktn",
+    "pengaduan konsumen",
+    "perlindungan konsumen"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "0213858171",
+        "label": "Telepon/WhatsApp Ditjen PKTN",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "contact.us@kemendag.go.id",
+    "web_help_url": "https://simpktn.kemendag.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://simpktn.kemendag.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pengaduan-konsumen-kemendag.webp"
+}

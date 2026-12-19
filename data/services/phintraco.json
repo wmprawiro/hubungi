@@ -1,0 +1,31 @@
+{
+  "id": "phintraco",
+  "name": "Phintraco Sekuritas",
+  "aliases": [
+    "phintraco",
+    "profits anywhere"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "150138",
+        "label": "Call Center Phintraco",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@phintracosekuritas.com",
+    "web_help_url": "https://www.phintracosekuritas.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.phintracosekuritas.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/phintraco.webp"
+}

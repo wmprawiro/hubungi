@@ -2,7 +2,7 @@
   "id": "shopee",
   "name": "Shopee Indonesia",
   "aliases": ["shopee", "shopee care", "cs shopee", "1500702"],
-  "category": "ecommerce",
+  "category": "belanja",
   "channels": {
     "phones": [
       {
@@ -31,5 +31,5 @@
   "source_url": "https://help.shopee.co.id/",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/shopee.png"
+  "logo": "/logos/shopee.webp"
 }

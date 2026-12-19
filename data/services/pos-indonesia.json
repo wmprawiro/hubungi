@@ -9,7 +9,7 @@
     "pospay",
     "1500161"
   ],
-  "category": "ekspedisi",
+  "category": "belanja",
   "channels": {
     "phones": [
       {
@@ -32,5 +32,5 @@
   "ivr": null,
   "source_url": "https://www.posindonesia.co.id/id/contact",
   "last_verified": "2026-12-17",
-  "logo": "/logos/pos-indonesia.png"
+  "logo": "/logos/pos-indonesia.webp"
 }

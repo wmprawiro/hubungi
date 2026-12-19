@@ -1,0 +1,32 @@
+{
+  "id": "bank-jatim",
+  "name": "Bank Jatim",
+  "aliases": [
+    "bank jatim",
+    "bpd jatim",
+    "jconnect"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "14044",
+        "label": "Call Center Bank Jatim (24 jam)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "info@bankjatim.co.id",
+    "web_help_url": "https://www.bankjatim.co.id/en",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.bankjatim.co.id/en",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-jatim.webp"
+}

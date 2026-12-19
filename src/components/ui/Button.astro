@@ -1,61 +1,21 @@
 ---
-export type ButtonVariant = 'pill-orb' | 'outline';
-export type ButtonSize = 'sm' | 'orb';
+import { externalLinkProps } from '@/lib/links';
+import { buttonClasses, type ButtonSize, type ButtonVariant } from '@/lib/ui-classes';
 
 interface Props {
-  href?: string;
+  href: string;
   variant?: ButtonVariant;
   size?: ButtonSize;
-  fullWidth?: boolean;
   external?: boolean;
-  type?: 'button' | 'submit' | 'reset';
-  class?: string;
 }
 
-const {
-  href,
-  variant = 'pill-orb',
-  size = 'orb',
-  fullWidth = false,
-  external = false,
-  type = 'button',
-  class: className = '',
-} = Astro.props;
-
-const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  'pill-orb':
-    'border border-border bg-surface text-ink-900 shadow-[var(--shadow-flip)] hover:border-brand',
-  outline:
-    'border border-border bg-surface text-ink-700 hover:border-brand hover:text-brand',
-};
-
-const SIZE_CLASSES: Record<ButtonSize, string> = {
-  sm: 'px-3 py-1.5 text-sm font-semibold gap-1.5',
-  orb: 'py-1.5 pr-1.5 pl-5 text-base font-semibold gap-3 justify-between',
-};
-
-const classes = [
-  'inline-flex items-center justify-center rounded-pill transition-colors duration-150 cursor-pointer select-none',
-  VARIANT_CLASSES[variant],
-  SIZE_CLASSES[size],
-  fullWidth ? 'w-full' : '',
-  className,
-]
-  .filter(Boolean)
-  .join(' ');
+const { href, variant = 'pill-orb', size = 'orb', external = false } = Astro.props;
 ---
 
-{href ? (
-  <a
-    href={href}
-    class={classes}
-    target={external ? '_blank' : undefined}
-    rel={external ? 'noopener noreferrer' : undefined}
-  >
-    <slot />
-  </a>
-) : (
-  <button type={type} class={classes}>
-    <slot />
-  </button>
-)}
+<a
+  href={href}
+  class={buttonClasses(variant, size)}
+  {...externalLinkProps(external)}
+>
+  <slot />
+</a>

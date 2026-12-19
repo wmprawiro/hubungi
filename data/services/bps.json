@@ -1,0 +1,32 @@
+{
+  "id": "bps",
+  "name": "Badan Pusat Statistik (BPS)",
+  "aliases": [
+    "bps",
+    "statistik",
+    "sensus"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "0213841195",
+        "label": "Telepon BPS",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.bps.go.id/id",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.bps.go.id/id",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bps.webp"
+}

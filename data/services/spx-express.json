@@ -7,7 +7,7 @@
     "spx express",
     "kurir shopee"
   ],
-  "category": "ekspedisi",
+  "category": "belanja",
   "channels": {
     "phones": [
       {
@@ -35,5 +35,5 @@
   "ivr": null,
   "source_url": "https://spx.co.id/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/spx-express.png"
+  "logo": "/logos/spx-express.webp"
 }

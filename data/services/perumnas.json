@@ -1,0 +1,31 @@
+{
+  "id": "perumnas",
+  "name": "Perumnas",
+  "aliases": [
+    "perumnas",
+    "rumah subsidi"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "+62218194807",
+        "label": "Kantor Pusat Perumnas",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "ktrpusat@perumnas.co.id",
+    "web_help_url": "https://perumnas.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://perumnas.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/perumnas.webp"
+}

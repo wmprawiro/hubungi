@@ -1,0 +1,34 @@
+---
+import type { CategorySlug } from '@/content.config';
+import Breadcrumb from '@/components/ui/Breadcrumb.astro';
+import HeroSection from '@/components/ui/HeroSection.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
+import PageLead from '@/components/ui/PageLead.astro';
+import SearchBar from '@/components/domain/SearchBar';
+import CategoryPills from '@/components/domain/CategoryPills.astro';
+
+interface Props {
+  /** Label breadcrumb halaman ini. */
+  crumb: string;
+  title: string;
+  lead: string;
+  activeSlug?: CategorySlug;
+}
+
+const { crumb, title, lead, activeSlug } = Astro.props;
+---
+
+<HeroSection size="compact">
+  <Breadcrumb items={[{ label: crumb }]} />
+
+  <header class="max-w-2xl space-y-3">
+    <PageTitle>{title}</PageTitle>
+    <PageLead>{lead}</PageLead>
+  </header>
+
+  <div class="max-w-2xl">
+    <SearchBar client:idle />
+  </div>
+
+  <CategoryPills activeSlug={activeSlug} />
+</HeroSection>

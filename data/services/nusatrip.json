@@ -1,0 +1,30 @@
+{
+  "id": "nusatrip",
+  "name": "NusaTrip",
+  "aliases": [
+    "nusatrip"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02150608747",
+        "label": "Layanan Pelanggan NusaTrip (24 jam)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.nusatrip.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.nusatrip.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/nusatrip.webp"
+}

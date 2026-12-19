@@ -1,0 +1,29 @@
+{
+  "id": "kemenperin",
+  "name": "Kementerian Perindustrian",
+  "aliases": [
+    "kemenperin",
+    "perindustrian"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [],
+    "whatsapp": {
+      "number": "6281119377770",
+      "label": "Konsultasi WhatsApp Kemenperin",
+      "verified_official": true
+    },
+    "email": "humas@kemenperin.go.id",
+    "web_help_url": "https://kemenperin.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://kemenperin.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kemenperin.webp"
+}

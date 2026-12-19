@@ -1,0 +1,32 @@
+{
+  "id": "axa-financial",
+  "name": "AXA Financial Indonesia",
+  "aliases": [
+    "axa",
+    "axa financial",
+    "axa mandiri"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500940",
+        "label": "Customer Care Centre AXA",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customer@axa-financial.co.id",
+    "web_help_url": "https://www.axa.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Senin–Jumat, 08.00–17.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.axa.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/axa-financial.webp"
+}

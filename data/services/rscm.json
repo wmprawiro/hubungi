@@ -1,0 +1,36 @@
+{
+  "id": "rscm",
+  "name": "RSUPN dr. Cipto Mangunkusumo (RSCM)",
+  "aliases": [
+    "rscm",
+    "cipto",
+    "rs cipto"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500135",
+        "label": "Hubungi RSCM",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628119935135",
+      "label": "WhatsApp RSCM (chat)",
+      "verified_official": true
+    },
+    "email": "info@rscm.co.id",
+    "web_help_url": "https://www.rscm.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.rscm.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/rscm.webp"
+}

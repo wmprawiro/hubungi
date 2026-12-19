@@ -1,0 +1,42 @@
+{
+  "id": "bank-indonesia",
+  "name": "Bank Indonesia (BICARA 131)",
+  "aliases": [
+    "bank indonesia",
+    "bi",
+    "bicara 131",
+    "131",
+    "lisa"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "131",
+        "label": "BICARA 131 (dalam negeri)",
+        "cost_type": "local",
+        "notes": "Pulsa lokal, Senin-Jumat 08.00-16.00 WIB"
+      },
+      {
+        "number": "1500131",
+        "label": "Dari luar negeri",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281131131131",
+      "label": "WhatsApp BICARA (chatbot LISA, 24 jam)",
+      "verified_official": true
+    },
+    "email": "bicara@bi.go.id",
+    "web_help_url": "https://bicara131.bi.go.id",
+    "app_help_note": "Layanan Line @bank_indonesia 24 jam. Di luar jam kerja juga tersedia lewat Facebook @BankIndonesiaOfficial."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Telepon Senin–Jumat 08.00–16.00 WIB; WhatsApp dan Line 24 jam",
+  "ivr": null,
+  "source_url": "https://www.bi.go.id/id/informasi-publik/layanan-informasi/default.aspx",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-indonesia.webp"
+}

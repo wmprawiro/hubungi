@@ -1,0 +1,31 @@
+{
+  "id": "pertamina-pcc-135",
+  "name": "Pertamina Contact Center (PCC 135)",
+  "aliases": [
+    "pertamina",
+    "pcc 135",
+    "135",
+    "pertamina call center"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "135",
+        "label": "Pertamina Contact Center",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.pertamina.com/id/Contact",
+    "app_help_note": null
+  },
+  "scam_warnings": [],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.pertamina.com/id/Contact",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pertamina-pcc-135.webp"
+}

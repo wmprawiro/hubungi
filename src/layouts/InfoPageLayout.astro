@@ -1,0 +1,30 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/ui/Breadcrumb.astro';
+import HeroSection from '@/components/ui/HeroSection.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
+import PageLead from '@/components/ui/PageLead.astro';
+import Section from '@/components/ui/Section.astro';
+import { PROSE_CLASSES } from '@/lib/ui-classes';
+
+interface Props {
+  title: string;
+  description: string;
+  heading?: string;
+  lead?: string;
+}
+
+const { title, description, heading = title, lead } = Astro.props;
+---
+
+<BaseLayout title={title} description={description}>
+  <HeroSection size="compact">
+    <Breadcrumb items={[{ label: title }]} />
+    <PageTitle>{heading}</PageTitle>
+    {lead && <PageLead class="max-w-2xl">{lead}</PageLead>}
+  </HeroSection>
+
+  <Section containerClass={PROSE_CLASSES}>
+    <slot />
+  </Section>
+</BaseLayout>

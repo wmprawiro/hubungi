@@ -8,7 +8,7 @@
     "bsi mobile",
     "bank syariah indonesia"
   ],
-  "category": "perbankan",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -44,5 +44,5 @@
   },
   "source_url": "https://www.bankbsi.co.id/hubungi-kami",
   "last_verified": "2026-12-17",
-  "logo": "/logos/bank-bsi.png"
+  "logo": "/logos/bank-bsi.webp"
 }

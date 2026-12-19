@@ -1,0 +1,25 @@
+{
+  "id": "superbank",
+  "name": "Superbank",
+  "aliases": [
+    "superbank",
+    "super bank"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "care@superbank.id",
+    "web_help_url": "https://superbank.id/",
+    "app_help_note": "Bantuan utama melalui aplikasi Superbank."
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://superbank.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/superbank.webp"
+}

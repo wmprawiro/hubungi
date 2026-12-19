@@ -1,0 +1,36 @@
+{
+  "id": "bank-sumsel-babel",
+  "name": "Bank Sumsel Babel",
+  "aliases": [
+    "bank sumsel babel",
+    "bsb",
+    "bpd sumsel"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500711",
+        "label": "Call Center Bank Sumsel Babel",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111500711",
+      "label": "WhatsApp Bank Sumsel Babel",
+      "verified_official": true
+    },
+    "email": "contactcenter@banksumselbabel.com",
+    "web_help_url": "https://www.banksumselbabel.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.banksumselbabel.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-sumsel-babel.webp"
+}

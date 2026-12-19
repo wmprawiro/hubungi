@@ -1,0 +1,37 @@
+{
+  "id": "tiket-com",
+  "name": "tiket.com",
+  "aliases": [
+    "tiket.com",
+    "tiket",
+    "tiketcom"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041500878",
+        "label": "Call Center tiket.com (Indonesia)",
+        "cost_type": "local"
+      },
+      {
+        "number": "+622139730888",
+        "label": "Call Center internasional",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@tiket.com",
+    "web_help_url": "https://www.tiket.com/help-center",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.tiket.com/help-center",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/tiket-com.webp"
+}

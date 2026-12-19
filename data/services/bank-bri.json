@@ -2,7 +2,7 @@
   "id": "bank-bri",
   "name": "Bank Rakyat Indonesia (BRI)",
   "aliases": ["bri", "brimo", "bank bri", "sabrina", "contact bri"],
-  "category": "perbankan",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -40,5 +40,5 @@
   "source_url": "https://bri.co.id/contact-us",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/bank-bri.png"
+  "logo": "/logos/bank-bri.webp"
 }

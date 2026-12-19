@@ -1,0 +1,28 @@
+---
+import { Plus, Minus } from 'lucide-react';
+import { ICON_BOLD_STROKE } from '@/lib/icons';
+import { orbClasses } from '@/lib/ui-classes';
+
+interface Props {
+  question: string;
+  /** Nama grup: item dengan nama sama hanya bisa terbuka satu per satu. */
+  group?: string;
+}
+
+const { question, group } = Astro.props;
+---
+
+<details name={group} class="faq-item group">
+  <summary
+    class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-left [&::-webkit-details-marker]:hidden"
+  >
+    <span class="text-base font-semibold md:text-lg text-ink-900 transition-colors group-hover:text-brand">{question}</span>
+    <span aria-hidden="true" class={orbClasses('surface', 'sm')}>
+      <Plus className="h-4 w-4 group-open:hidden" strokeWidth={ICON_BOLD_STROKE} />
+      <Minus className="hidden h-4 w-4 group-open:block" strokeWidth={ICON_BOLD_STROKE} />
+    </span>
+  </summary>
+  <p class="pb-5 pr-13 text-base md:text-lg leading-relaxed text-ink-500">
+    <slot />
+  </p>
+</details>

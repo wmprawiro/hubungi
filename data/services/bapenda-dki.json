@@ -1,0 +1,37 @@
+{
+  "id": "bapenda-dki",
+  "name": "Bapenda DKI Jakarta",
+  "aliases": [
+    "bapenda dki",
+    "pajak daerah jakarta",
+    "pbb jakarta",
+    "pkb jakarta"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500177",
+        "label": "Call Center Bapenda DKI",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281260006177",
+      "label": "Chat WA Official Bapenda DKI",
+      "verified_official": true
+    },
+    "email": "callcenter.pajakdki@jakarta.go.id",
+    "web_help_url": "https://bapenda.jakarta.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://bapenda.jakarta.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bapenda-dki.webp"
+}

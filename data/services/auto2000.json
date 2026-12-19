@@ -1,0 +1,31 @@
+{
+  "id": "auto2000",
+  "name": "Auto2000",
+  "aliases": [
+    "auto2000",
+    "bengkel toyota"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500898",
+        "label": "Call Center Auto2000",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://auto2000.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://auto2000.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/auto2000.webp"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ace-hardware",
+  "name": "ACE Hardware (AZKO)",
+  "aliases": [
+    "ace hardware",
+    "ace",
+    "azko"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "085284797911",
+        "label": "Customer Service ACE",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "helpfulhub@acehardware.co.id",
+    "web_help_url": "https://www.acehardware.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Senin–Minggu, 11.00–20.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.acehardware.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/ace-hardware.webp"
+}

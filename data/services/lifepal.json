@@ -1,0 +1,30 @@
+{
+  "id": "lifepal",
+  "name": "Lifepal",
+  "aliases": [
+    "lifepal"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02130762309",
+        "label": "Customer Service Lifepal",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "support@lifepal.co.id",
+    "web_help_url": "https://lifepal.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Senin–Jumat, 08.00–18.00 WIB",
+  "ivr": null,
+  "source_url": "https://lifepal.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/lifepal.webp"
+}

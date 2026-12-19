@@ -1,0 +1,25 @@
+{
+  "id": "sociolla",
+  "name": "Sociolla",
+  "aliases": [
+    "sociolla",
+    "soco"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "cs@sociolla.com",
+    "web_help_url": "https://www.sociolla.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.sociolla.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/sociolla.webp"
+}

@@ -2,7 +2,7 @@
   "id": "jne",
   "name": "JNE Express",
   "aliases": ["jne", "jne express", "tiki jne", "cek resi jne", "cs jne"],
-  "category": "ekspedisi",
+  "category": "belanja",
   "channels": {
     "phones": [
       {
@@ -26,5 +26,5 @@
   "source_url": "https://www.jne.co.id/",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/jne.png"
+  "logo": "/logos/jne.webp"
 }

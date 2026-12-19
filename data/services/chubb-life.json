@@ -1,0 +1,40 @@
+{
+  "id": "chubb-life",
+  "name": "Chubb Life Indonesia",
+  "aliases": [
+    "chubb",
+    "chubb life"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "14087",
+        "label": "Hotline Chubb Life",
+        "cost_type": "local"
+      },
+      {
+        "number": "02123568887",
+        "label": "Layanan Nasabah Chubb Life",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281584814087",
+      "label": "WhatsApp Chubb Life",
+      "verified_official": true
+    },
+    "email": "chubbcare.id@chubb.com",
+    "web_help_url": "https://www.chubb.com/id-id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.chubb.com/id-id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/chubb-life.webp"
+}

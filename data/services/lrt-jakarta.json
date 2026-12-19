@@ -1,0 +1,30 @@
+{
+  "id": "lrt-jakarta",
+  "name": "LRT Jakarta",
+  "aliases": [
+    "lrt jakarta"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "+622180617490",
+        "label": "Hubungi LRT Jakarta",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.lrtjakarta.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.lrtjakarta.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/lrt-jakarta.webp"
+}

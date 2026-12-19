@@ -1,18 +1,27 @@
 ---
 import { KeyRound, CreditCard, ShieldAlert, ArrowRight } from 'lucide-react';
+import { ICON_BOLD_STROKE, ICON_CUTOUT } from '@/lib/icons';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Container from '@/components/ui/Container.astro';
 import IconOrb from '@/components/ui/IconOrb.astro';
-import Button from '@/components/ui/Button.astro';
+import OrbButton from '@/components/ui/OrbButton.astro';
 import SearchBar from '@/components/domain/SearchBar';
 import CategoryPills from '@/components/domain/CategoryPills.astro';
 import ServiceList from '@/components/domain/ServiceList.astro';
-import { getAllServicesWithCounts, toSearchDocuments } from '@/lib/services';
+import HeroShowcase from '@/components/domain/HeroShowcase.astro';
+import { getAllServices } from '@/lib/services';
+import HeroSection from '@/components/ui/HeroSection.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import PageLead from '@/components/ui/PageLead.astro';
+import Card from '@/components/ui/Card.astro';
+import Section from '@/components/ui/Section.astro';
+import FaqSection from '@/components/domain/FaqSection.astro';
+import { getFaq, faqJsonLd } from '@/lib/faq';
 
-const { services, counts } = await getAllServicesWithCounts();
-const searchDocs = toSearchDocuments(services);
+const services = await getAllServices();
 const featuredServices = services.filter((item) => item.featured);
 const displayedServices = featuredServices.length > 0 ? featuredServices : services.slice(0, 10);
+const faq = getFaq();
 
 const SAFETY_TIPS = [
   {
@@ -34,64 +43,71 @@ const SAFETY_TIPS = [
 ---
 
 <BaseLayout>
-  <section class="bg-hero-radial py-12 md:py-20">
-    <Container class="space-y-6">
-      <div class="max-w-2xl space-y-5">
-        <h1 class="text-4xl font-bold leading-tight text-ink-900 md:text-5xl">
-          Cari nomor call center, langsung ketemu.
-        </h1>
-        <p class="text-lg text-ink-500">
-          Nomor telepon, WhatsApp, dan pintasan IVR dengan tautan ke laman tiap penyedia.
-        </p>
+  <script is:inline slot="head" type="application/ld+json" set:html={faqJsonLd(faq)} />
+
+  <HeroSection size="home" glow={false}>
+    <div class="grid gap-y-6 lg:grid-cols-2 lg:items-center lg:gap-x-10">
+      <div class="space-y-6">
+        <div class="max-w-2xl space-y-5">
+          <PageTitle>
+            <span class="block">Cari nomor CS </span>
+            <span class="block">jadi lebih mudah</span>
+          </PageTitle>
+          <PageLead>
+            Nomor telepon, WhatsApp, dan pintasan IVR dengan tautan ke laman tiap penyedia.
+          </PageLead>
+        </div>
+
+        <div class="max-w-2xl">
+          <SearchBar client:idle />
+        </div>
       </div>
 
-      <div class="max-w-2xl">
-        <SearchBar client:load documents={searchDocs} />
+      {/* Di bawah lg, kartu pindah ke bawah pills. */}
+      <div class="relative order-last lg:order-none lg:col-start-2 lg:row-span-2 lg:row-start-1">
+        {/* Cahaya biru dipusatkan persis di belakang tumpukan kartu. */}
+        <div class="hero-glow pointer-events-none absolute left-1/2 top-1/2 -z-10 h-120 w-120 -translate-x-1/2 -translate-y-1/2 lg:h-200 lg:w-200" aria-hidden="true"></div>
+        <HeroShowcase services={services} class="mx-auto -mt-8 -mb-12 lg:mb-0 w-full max-w-80 origin-top max-[400px]:scale-90 lg:mt-0 lg:max-w-none lg:-translate-y-7" />
       </div>
 
-      <CategoryPills counts={counts} />
-    </Container>
-  </section>
-
-  <section class="py-14" aria-label="Sering dicari">
-    <Container>
-      <div class="mb-8 flex items-baseline justify-between gap-4">
-        <h2 class="text-3xl font-bold text-ink-900">Sering dicari</h2>
-        <span class="text-sm font-medium text-ink-500 tabular-phone">
-          {displayedServices.length} dari {services.length} layanan
-        </span>
+      <div>
+        <CategoryPills />
       </div>
+    </div>
+  </HeroSection>
 
-      <ServiceList services={displayedServices} />
+  <Section label="Sering dicari">
+    <SectionHeader>
+      Sering dicari
+    </SectionHeader>
 
-      <div class="mt-8 flex justify-center">
-        <Button href="/semua" variant="pill-orb" size="orb">
-          <span>Lihat semua {services.length} layanan</span>
-          <IconOrb tone="brand" size="sm">
-            <ArrowRight className="h-4 w-4" />
+    <ServiceList services={displayedServices} />
+
+    <div class="mt-8 flex justify-center">
+      <OrbButton href="/semua/">
+        Lihat semua layanan
+        <ArrowRight slot="icon" className="h-4 w-4" strokeWidth={ICON_BOLD_STROKE} />
+      </OrbButton>
+    </div>
+  </Section>
+
+  <Section label="Tips keamanan">
+    <SectionHeader>
+      Jangan pernah bagikan ini lewat telepon
+    </SectionHeader>
+
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {SAFETY_TIPS.map(({ icon: Icon, title, body }) => (
+        <Card>
+          <IconOrb tone="brand-soft" size="lg" class="mb-4">
+            <Icon className={`h-6 w-6 ${ICON_CUTOUT.brandSoft}`} />
           </IconOrb>
-        </Button>
-      </div>
-    </Container>
-  </section>
+          <h3 class="text-lg font-bold text-ink-700">{title}</h3>
+          <p class="mt-2 text-base md:text-lg text-ink-500">{body}</p>
+        </Card>
+      ))}
+    </div>
+  </Section>
 
-  <section class="bg-tint py-14" aria-label="Tips keamanan">
-    <Container>
-      <h2 class="mb-8 text-3xl font-bold text-ink-900">
-        Jangan pernah bagikan ini lewat telepon
-      </h2>
-
-      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {SAFETY_TIPS.map(({ icon: Icon, title, body }) => (
-          <div class="rounded-card border border-border bg-surface p-6 shadow-[var(--shadow-flip)]">
-            <IconOrb tone="brand-soft" size="lg" class="mb-4">
-              <Icon className="h-6 w-6" />
-            </IconOrb>
-            <h3 class="text-lg font-bold text-ink-700">{title}</h3>
-            <p class="mt-2 text-base text-ink-500">{body}</p>
-          </div>
-        ))}
-      </div>
-    </Container>
-  </section>
+  <FaqSection entries={faq} />
 </BaseLayout>

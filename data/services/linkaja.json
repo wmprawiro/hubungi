@@ -7,7 +7,7 @@
     "tcash",
     "linkaja syariah"
   ],
-  "category": "ewallet",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -35,5 +35,5 @@
   "ivr": null,
   "source_url": "https://www.linkaja.id/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/linkaja.png"
+  "logo": "/logos/linkaja.webp"
 }

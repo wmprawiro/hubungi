@@ -1,55 +1,54 @@
-/* Single Source of Truth — Design Tokens hubungi.net
- * Terjemahan 1-to-1 palet harmonis flip.id/id/flip-deals ke keluarga biru (#2563EB),
- * dengan tipografi full Geist.
- * Dilarang menulis kode hex mentah di src/components/**, src/pages/**, atau src/layouts/**.
- */
+/* Satu-satunya sumber token desain. Kode hex mentah dilarang di src/components, src/pages, src/layouts, dan src/lib. */
 @theme {
-  /* Surfaces & Tinted Bands */
-  --color-surface: #FFFFFF;
-  --color-tint: #F2F7FF;          /* setara --flip-cream (#FCF1EF) */
-  --color-border: #E2EBF8;        /* setara --border (#F1E4E0) */
+  /* Surfaces */
+  --color-surface: #FFFFFF; /* kartu, input, panel */
+  --color-page: #F1F6FF; /* latar halaman */
+  --color-accent-soft: #D8E6FF;
+  --color-border: #E2E7F2;
+  --color-border-strong: #7585AB; /* batas kontrol, kontras minimal 3:1 */
 
-  /* Blue-Family Ink Hierarchy (bukan hitam/abu dingin) */
-  --color-ink-900: #0F244D;       /* setara --flip-brown-900 (#5E1E0F) */
-  --color-ink-700: #1D3B78;       /* setara --flip-brown-700 (#7E3221) */
-  --color-ink-500: #4E5D78;       /* setara --flip-brown-500 (#6C5650) */
+  /* Ink: keluarga biru, bukan hitam/abu dingin */
+  --color-ink-900: #182E5B;
+  --color-ink-700: #1D3B78;
+  --color-ink-500: #535C6E;
 
-  /* Primary Brand Accent */
-  --color-brand: #2563EB;         /* setara --flip-orange (#FD6542) */
-  --color-brand-hover: #1D4ED8;
-  --color-brand-soft: #DBEAFE;    /* setara --flip-orange-soft (#FFE3DA) */
+  /* Brand */
+  --color-brand: #2563EB;
+  --color-brand-soft: #DFEAFF;
 
-  /* Secondary Accent (WhatsApp / Keamanan — emerald-teal Flip) */
-  --color-success: #006F5F;       /* setara --flip-green (#006F5F) */
-  --color-success-hover: #005A4D;
-  --color-success-soft: #E4F4F1;
-  --color-success-border: #B5DFD7;
-  --color-success-ink: #005246;
+  /* WhatsApp & keamanan */
+  --color-success: #006F5F;
 
-  /* Semantic: Danger / Tanpa WA */
-  --color-danger: #C83E32;
-  --color-danger-soft: #FCECEB;
-  --color-danger-border: #F2C4C0;
+  /* Danger */
+  --color-danger: #CC3F32; /* ikon & isian; teks di atas danger-soft pakai danger-ink */
+  --color-danger-soft: #FEF2F2;
+  --color-danger-border: #FCD7D8;
   --color-danger-ink: #8E251D;
 
-  /* Matte Charcoal Footer (identik Flip) */
-  --color-footer: #212121;
-  --color-footer-muted: #E5E7EB;
-  --color-footer-subtle: #747474;
+  /* Footer */
+  --color-footer: #131F38;
+  --color-footer-subtle: #8B94A8;
 
-  /* Typography — Full Geist */
   --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  /* Radii (exact flip-deals) */
-  --radius-sheet: 2.5rem;         /* 40px — lengkungan bawah main di atas footer */
-  --radius-card: 1.5rem;          /* 24px */
+  --radius-sheet: 2.5rem;
+  --radius-card: 1.5rem;
   --radius-pill: 9999px;
 
-  /* Tinted Shadow (6% opacity dari ink-900, persis --shadow-flip) */
-  --shadow-flip: 0 8px 24px 0 rgb(15 36 77 / 0.06);
-}
+  --shadow-soft: 0 8px 24px 0 rgb(24 46 91 / 0.06); /* ink-900, 6% */
 
-:root {
-  --hero-gradient: radial-gradient(120% 120% at 0% 0%, var(--color-tint) 0%, var(--color-surface) 70%);
+  /* Tepi halaman mengikuti Flip: di desktop 120px pada lebar 1440 (8,333vw), isi maksimal 1200px. */
+  --container-page: 1440px;
+  --spacing-gutter: min(8.333vw, 120px);
+
+  /* Tinggi header (proporsi Flip); hero memberi ruang setinggi ini karena header menumpuk di atasnya. */
+  --spacing-header: 72px; /* setelah digulir */
+  --spacing-header-top: 74px; /* di puncak halaman, HP */
+  --spacing-header-lg: 107px; /* di puncak halaman, desktop */
+
+  --leading-footer-title: 1.78;
+
+  /* Judul hero desktop, mengikuti skala Flip. */
+  --text-hero: 4.25rem;
+  --leading-hero: 1.05;
 }

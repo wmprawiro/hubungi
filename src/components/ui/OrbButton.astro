@@ -1,0 +1,23 @@
+---
+import Button from '@/components/ui/Button.astro';
+import IconOrb from '@/components/ui/IconOrb.astro';
+import type { ButtonSize, OrbTone } from '@/lib/ui-classes';
+
+interface Props {
+  href: string;
+  tone?: OrbTone;
+  external?: boolean;
+  size?: Extract<ButtonSize, 'orb' | 'orb-row'>;
+  /** Kelas tambahan untuk teks label, mis. nomor telepon yang tebal dan tabular. */
+  labelClass?: string;
+}
+
+const { href, tone = 'brand', external = false, size = 'orb', labelClass } = Astro.props;
+---
+
+<Button href={href} variant="pill-orb" size={size} external={external}>
+  <span class={labelClass}><slot /></span>
+  <IconOrb tone={tone} size="sm">
+    <slot name="icon" />
+  </IconOrb>
+</Button>

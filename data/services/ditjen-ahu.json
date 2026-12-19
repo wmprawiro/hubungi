@@ -1,0 +1,34 @@
+{
+  "id": "ditjen-ahu",
+  "name": "Ditjen AHU Kementerian Hukum",
+  "aliases": [
+    "ahu",
+    "ditjen ahu",
+    "ahu online",
+    "fidusia",
+    "pt perorangan"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "02130015800",
+        "label": "Contact Center Ditjen AHU",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@ahu.go.id",
+    "web_help_url": "https://ahu.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://ahu.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/ditjen-ahu.webp"
+}

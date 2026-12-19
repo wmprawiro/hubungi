@@ -1,8 +1,7 @@
 ---
-import { getCollection } from 'astro:content';
-import { Clock, ArrowUpRight } from 'lucide-react';
+import { Clock, ArrowUpRight, Flag } from 'lucide-react';
+import { ICON_BOLD_STROKE, ICON_CUTOUT, ICON_SOLID } from '@/lib/icons';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Container from '@/components/ui/Container.astro';
 import Breadcrumb from '@/components/ui/Breadcrumb.astro';
 import Monogram from '@/components/ui/Monogram.astro';
 import ContactActions from '@/components/domain/ContactActions.astro';
@@ -10,83 +9,84 @@ import IvrGuideBox from '@/components/domain/IvrGuideBox.astro';
 import ScamWarningBox from '@/components/domain/ScamWarningBox.astro';
 import { CATEGORIES } from '@/lib/categories';
 import { formatDateId } from '@/lib/format';
+import { categoryPath, externalLinkProps } from '@/lib/links';
+import { getAllServices } from '@/lib/services';
 import { SITE } from '@/lib/site';
+import HeroSection from '@/components/ui/HeroSection.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
+import Section from '@/components/ui/Section.astro';
+import Button from '@/components/ui/Button.astro';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('services');
-  return entries.map((entry) => ({
-    params: { id: entry.data.id },
-    props: { service: entry.data },
+  const services = await getAllServices();
+  return services.map((service) => ({
+    params: { id: service.id },
+    props: { service },
   }));
 }
 
 const { service } = Astro.props;
 const categoryMeta = CATEGORIES[service.category];
 const primaryPhone = service.channels.phones[0]?.number ?? '';
-const pageTitle = primaryPhone
-  ? `${service.name} (${primaryPhone}) | ${SITE.name}`
-  : `${service.name} | ${SITE.name}`;
+const reportUrl = `${SITE.repoUrl}/issues/new?template=lapor-nomor-salah.yml&title=${encodeURIComponent(`Lapor nomor salah: ${service.name}`)}`;
+const pageTitle = primaryPhone ? `${service.name} (${primaryPhone})` : service.name;
 ---
 
 <BaseLayout
   title={pageTitle}
   description={`Nomor call center dan kontak layanan pelanggan ${service.name}.`}
 >
-  <section class="bg-hero-radial py-12 md:py-16">
-    <Container as="article" class="space-y-8">
-      <Breadcrumb
-        items={[
-          { label: 'Beranda', href: '/' },
-          { label: categoryMeta.shortLabel, href: `/kategori/${service.category}` },
-          { label: service.name },
-        ]}
+  <HeroSection size="compact" containerAs="article" containerClass="space-y-8">
+    <Breadcrumb
+      items={[
+        { label: categoryMeta.shortLabel, href: categoryPath(service.category) },
+        { label: service.name },
+      ]}
+    />
+
+    <header class="flex items-start gap-4 sm:items-center">
+      <Monogram
+        name={service.name}
+        logo={service.logo}
+        verifiedDate={service.last_verified}
+        size="lg"
       />
-
-      <header class="flex items-start gap-4 sm:items-center">
-        <Monogram
-          name={service.name}
-          logo={service.logo}
-          verifiedDate={service.last_verified}
-          size="lg"
-        />
-        <div class="space-y-2">
-          <h1 class="text-3xl font-bold leading-tight text-ink-900">
-            {service.name}
-          </h1>
-          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-base text-ink-500">
-            <span class="inline-flex items-center gap-1.5">
-              <Clock className="h-4 w-4 text-ink-500" />
-              {service.operating_hours}
-            </span>
-            <span>Dicek {formatDateId(service.last_verified)}</span>
-          </div>
+      <div class="min-w-0 space-y-2 break-words">
+        <PageTitle size="md">
+          {service.name}
+        </PageTitle>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-base text-ink-500">
+          <span class="inline-flex items-center gap-1.5">
+            <Clock className={`h-4 w-4 ${ICON_CUTOUT.surface}`} />
+            {service.operating_hours}
+          </span>
+          <span>Dicek {formatDateId(service.last_verified)}</span>
         </div>
-      </header>
+      </div>
+    </header>
 
-      <ContactActions service={service} />
-    </Container>
-  </section>
+    <ContactActions service={service} />
+  </HeroSection>
 
   {service.ivr && <IvrGuideBox ivr={service.ivr} />}
 
-  <ScamWarningBox
-    serviceId={service.id}
-    serviceName={service.name}
-    warnings={service.scam_warnings}
-  />
+  <ScamWarningBox warnings={service.scam_warnings} />
 
-  <section class="py-12">
-    <Container class="text-sm text-ink-500">
+  <Section containerClass="flex flex-wrap items-center justify-between gap-4 text-sm text-ink-500">
+    <div>
       <span class="font-semibold text-ink-700">Sumber:</span>{' '}
       <a
         href={service.source_url}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-1 break-all font-bold text-brand hover:underline"
+        {...externalLinkProps(true)}
+        class="inline-flex items-center gap-1 break-all font-bold text-brand transition-colors hover:text-ink-700"
       >
         <span>{service.source_url}</span>
-        <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
+        <ArrowUpRight className="h-3.5 w-3.5 shrink-0" strokeWidth={ICON_BOLD_STROKE} />
       </a>
-    </Container>
-  </section>
+    </div>
+    <Button href={reportUrl} variant="danger" size="md" external>
+      <Flag className={`h-4 w-4 ${ICON_SOLID}`} />
+      <span>Lapor Nomor Salah</span>
+    </Button>
+  </Section>
 </BaseLayout>

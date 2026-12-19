@@ -9,7 +9,7 @@
     "ask octo",
     "14041"
   ],
-  "category": "perbankan",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -36,5 +36,5 @@
   "ivr": null,
   "source_url": "https://www.cimbniaga.co.id/id/personal/bantuan",
   "last_verified": "2026-12-17",
-  "logo": "/logos/cimb-niaga.png"
+  "logo": "/logos/cimb-niaga.webp"
 }

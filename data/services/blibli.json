@@ -1,0 +1,32 @@
+{
+  "id": "blibli",
+  "name": "Blibli",
+  "aliases": [
+    "blibli",
+    "blibli.com",
+    "bliblicare"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041871871",
+        "label": "Telepon BlibliCare",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customer.care@blibli.com",
+    "web_help_url": "https://www.blibli.com/bliblicare/",
+    "app_help_note": "Chat BlibliCare tersedia di aplikasi/situs Blibli."
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.blibli.com/bliblicare/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/blibli.webp"
+}

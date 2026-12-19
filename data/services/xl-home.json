@@ -1,0 +1,41 @@
+{
+  "id": "xl-home",
+  "name": "XL HOME (XL SATU)",
+  "aliases": [
+    "xl home",
+    "xl satu",
+    "xl axiata",
+    "xl",
+    "820"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [
+      {
+        "number": "820",
+        "label": "CS dari nomor XL",
+        "cost_type": "local"
+      },
+      {
+        "number": "08170123442",
+        "label": "CS dari operator lain",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628170010820",
+      "label": "WhatsApp XL HOME (Virtual Assistant)",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://home.xl.co.id/bantuan",
+    "app_help_note": "Layanan internet rumah XL HOME (sebelumnya XL SATU). Bantuan juga tersedia di halaman bantuan XL HOME."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://home.xl.co.id/bantuan",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/xl-home.webp"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bpkn",
+  "name": "BPKN (Badan Perlindungan Konsumen Nasional)",
+  "aliases": [
+    "bpkn",
+    "perlindungan konsumen"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "02121234973",
+        "label": "Telepon BPKN",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628153153153",
+      "label": "WA Pengaduan BPKN",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://bpkn.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://bpkn.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bpkn.webp"
+}

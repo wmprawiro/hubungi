@@ -1,0 +1,30 @@
+{
+  "id": "toyota-indonesia",
+  "name": "Toyota Indonesia (Toyota-Astra Motor)",
+  "aliases": [
+    "toyota",
+    "tam",
+    "toyota customer care"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [],
+    "whatsapp": {
+      "number": "628111500315",
+      "label": "Toyota Customer Care",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.toyota.astra.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.toyota.astra.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/toyota-indonesia.webp"
+}

@@ -1,0 +1,28 @@
+---
+import Container from '@/components/ui/Container.astro';
+import { HERO_SIZES, type HeroSize } from '@/lib/ui-classes';
+
+interface Props {
+  size: HeroSize;
+  containerAs?: 'div' | 'section' | 'article';
+  containerClass?: string;
+  /** Cahaya default di kanan bawah; matikan bila halaman memasang cahayanya sendiri. */
+  glow?: boolean;
+}
+
+const { size, containerAs = 'div', containerClass = 'space-y-6', glow = true } = Astro.props;
+---
+
+<section class:list={['relative overflow-clip', HERO_SIZES[size]]}>
+  {/* Cahaya biru di kanan bawah (gradient, lebih ringan daripada blur besar). Mask memudarkannya
+      sebelum tepi bawah supaya tidak meninggalkan garis di sambungan. */}
+  {glow && (
+    <div class="pointer-events-none absolute inset-0 mask-b-from-70%" aria-hidden="true">
+      <div class="hero-glow absolute -bottom-66 -right-66 h-140 w-140 lg:-bottom-92 lg:-right-94 lg:h-240 lg:w-275"></div>
+    </div>
+  )}
+  <div class="h-header-top lg:h-header-lg" aria-hidden="true"></div>
+  <Container as={containerAs} class={`relative isolate ${containerClass}`}>
+    <slot />
+  </Container>
+</section>

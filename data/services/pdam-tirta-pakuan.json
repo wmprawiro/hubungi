@@ -1,0 +1,35 @@
+{
+  "id": "pdam-tirta-pakuan",
+  "name": "Perumda Tirta Pakuan Bogor",
+  "aliases": [
+    "pdam bogor",
+    "tirta pakuan"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "02518324111",
+        "label": "Call Center Tirta Pakuan",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111182123",
+      "label": "WhatsApp Tirta Pakuan",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.tirtapakuan.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.tirtapakuan.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pdam-tirta-pakuan.webp"
+}

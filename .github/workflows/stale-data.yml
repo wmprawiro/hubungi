@@ -1,0 +1,40 @@
+name: Stale Data Guard
+
+on:
+  schedule:
+    - cron: '0 2 15 * *' # Setiap tanggal 15 pukul 02:00 UTC (09:00 WIB)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Cek entri dengan verifikasi lama
+        id: run-check
+        continue-on-error: true
+        env:
+          STALE_REPORT_PATH: stale-report.md
+        run: node scripts/check-stale.mjs
+      - name: Buka GitHub Issue jika ada data basi
+        if: steps.run-check.outcome == 'failure'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs');
+            const body = fs.readFileSync('stale-report.md', 'utf8');
+            const date = new Date().toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Data Basi] Entri perlu diverifikasi ulang (${date})`,
+              body,
+              labels: ['data-basi'],
+            });

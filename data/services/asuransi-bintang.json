@@ -1,0 +1,30 @@
+{
+  "id": "asuransi-bintang",
+  "name": "Asuransi Bintang",
+  "aliases": [
+    "asuransi bintang"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02175902777",
+        "label": "Telepon Asuransi Bintang",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@asuransibintang.com",
+    "web_help_url": "https://www.asuransibintang.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.asuransibintang.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/asuransi-bintang.webp"
+}

@@ -18,7 +18,7 @@
     "app_help_note": "Pengaduan gangguan listrik dan pasang baru tercepat tersedia di aplikasi PLN Mobile."
   },
   "scam_warnings": [
-    "PLN tidak melayani pengaduan resmi melalui nomor WhatsApp pribadi.",
+    "PLN tidak melayani pengaduan melalui nomor WhatsApp pribadi.",
     "Jangan transfer biaya layanan listrik ke rekening pribadi yang mengaku petugas PLN."
   ],
   "operating_hours": "24 Jam / 7 Hari",
@@ -34,5 +34,5 @@
   "source_url": "https://www.pln.co.id/",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/pln.png"
+  "logo": "/logos/pln.webp"
 }

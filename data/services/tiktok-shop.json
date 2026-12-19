@@ -7,7 +7,7 @@
     "shoptokopedia",
     "tiktok seller"
   ],
-  "category": "ecommerce",
+  "category": "belanja",
   "channels": {
     "phones": [],
     "whatsapp": null,
@@ -23,5 +23,5 @@
   "ivr": null,
   "source_url": "https://seller-id.tiktok.com/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/tiktok-shop.png"
+  "logo": "/logos/tiktok-shop.webp"
 }

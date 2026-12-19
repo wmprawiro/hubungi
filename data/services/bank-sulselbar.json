@@ -1,0 +1,31 @@
+{
+  "id": "bank-sulselbar",
+  "name": "Bank Sulselbar",
+  "aliases": [
+    "bank sulselbar",
+    "bpd sulsel"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500855",
+        "label": "Call Center Bank Sulselbar",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://banksulselbar.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "24 Jam / 7 Hari",
+  "ivr": null,
+  "source_url": "https://banksulselbar.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-sulselbar.webp"
+}

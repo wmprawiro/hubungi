@@ -1,0 +1,39 @@
+{
+  "id": "akulaku",
+  "name": "Akulaku",
+  "aliases": [
+    "akulaku",
+    "akulaku paylater",
+    "akulaku finance",
+    "1500920"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500920",
+        "label": "Call Center Akulaku",
+        "cost_type": "local",
+        "notes": "24 jam"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281119120548",
+      "label": "WhatsApp Akulaku (chatbot)",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.akulaku.com/contact-us",
+    "app_help_note": "Live chat 24 jam lewat halaman Akun di aplikasi Akulaku."
+  },
+  "scam_warnings": [
+    "Akulaku tidak pernah meminta kata sandi atau kode OTP verifikasi.",
+    "Jangan menghubungi nomor atau pusat bantuan di luar yang dipublikasikan Akulaku."
+  ],
+  "operating_hours": "Call center dan live chat 24 jam",
+  "ivr": null,
+  "source_url": "https://www.akulaku.com/contact-us",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/akulaku.webp"
+}

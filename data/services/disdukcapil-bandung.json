@@ -1,0 +1,30 @@
+{
+  "id": "disdukcapil-bandung",
+  "name": "Disdukcapil Kota Bandung",
+  "aliases": [
+    "disdukcapil bandung",
+    "ktp bandung",
+    "dukcapil bandung"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [],
+    "whatsapp": {
+      "number": "628112120614",
+      "label": "Chatbot WhatsApp Disdukcapil Kota Bandung",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.bandung.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Senin–Jumat, 08.00–15.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.bandung.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/disdukcapil-bandung.webp"
+}

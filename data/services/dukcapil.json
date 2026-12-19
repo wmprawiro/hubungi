@@ -1,0 +1,35 @@
+{
+  "id": "dukcapil",
+  "name": "Dukcapil Kemendagri",
+  "aliases": [
+    "dukcapil",
+    "ktp",
+    "kk",
+    "e-ktp",
+    "akta",
+    "halo dukcapil"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "08118781168",
+        "label": "Halo Dukcapil",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://dukcapil.kemendagri.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pengurusan dokumen kependudukan (KTP, KK, akta) tidak dipungut biaya. Waspadai calo atau akun yang meminta transfer."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://dukcapil.kemendagri.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/dukcapil.webp"
+}

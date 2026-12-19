@@ -1,0 +1,38 @@
+{
+  "aliases": [
+    "113",
+    "damkar",
+    "pemadam kebakaran",
+    "kebakaran",
+    "gulkarmat",
+    "evakuasi hewan",
+    "sarang tawon",
+    "ular"
+  ],
+  "category": "publik",
+  "scam_warnings": [
+    "Layanan pemadaman dan penyelamatan oleh Damkar tidak dipungut biaya."
+  ],
+  "ivr": null,
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "id": "damkar-113",
+  "name": "Pemadam Kebakaran (Damkar 113)",
+  "channels": {
+    "phones": [
+      {
+        "number": "113",
+        "label": "Pemadam Kebakaran 113",
+        "cost_type": "toll_free",
+        "notes": "Nomor damkar yang sudah lama dipakai dan terintegrasi ke 112. Di daerah yang sudah memakai 112, hubungi 112."
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": null,
+    "app_help_note": "Damkar dikelola pemerintah daerah, sehingga nomor lokal (telepon kantor atau WhatsApp) bisa berbeda di tiap kota/kabupaten."
+  },
+  "operating_hours": "24 Jam / 7 Hari",
+  "source_url": "https://setkab.go.id/diterapkan-di-semua-daerah-nomor-telpon-112-untuk-semua-urusan-darurat/",
+  "logo": "/logos/damkar-113.webp"
+}

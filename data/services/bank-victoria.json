@@ -1,0 +1,30 @@
+{
+  "id": "bank-victoria",
+  "name": "Bank Victoria",
+  "aliases": [
+    "bank victoria"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "0215228888",
+        "label": "Telepon Bank Victoria",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.victoriabank.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.victoriabank.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-victoria.webp"
+}

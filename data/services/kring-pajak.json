@@ -1,0 +1,33 @@
+{
+  "id": "kring-pajak",
+  "name": "Kring Pajak (Direktorat Jenderal Pajak)",
+  "aliases": [
+    "kring pajak",
+    "djp",
+    "pajak",
+    "1500200",
+    "coretax",
+    "ditjen pajak"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "0211500200",
+        "label": "Kring Pajak",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "informasi@pajak.go.id",
+    "web_help_url": "https://pengaduan.pajak.go.id",
+    "app_help_note": "Pengaduan: pengaduan@pajak.go.id atau pengaduan.pajak.go.id. Media sosial: @ditjenpajakri."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.pajak.go.id/id/saluran-pengaduan",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kring-pajak.webp"
+}

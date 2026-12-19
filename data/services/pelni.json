@@ -1,0 +1,37 @@
+{
+  "id": "pelni",
+  "name": "PELNI",
+  "aliases": [
+    "pelni",
+    "kapal laut",
+    "162"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "021162",
+        "label": "Call Center PELNI 162",
+        "cost_type": "local"
+      },
+      {
+        "number": "02121887000",
+        "label": "PSTN luar Jabodetabek",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "infopelni162@pelni.co.id",
+    "web_help_url": "https://www.pelni.co.id/kontak-kami",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.pelni.co.id/kontak-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/pelni.webp"
+}

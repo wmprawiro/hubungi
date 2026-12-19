@@ -1,0 +1,31 @@
+{
+  "id": "biznet",
+  "name": "Biznet Home",
+  "aliases": [
+    "biznet",
+    "biznet home"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500933",
+        "label": "Contact Center Biznet (24 jam)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "home_care@biznetnetworks.com",
+    "web_help_url": "https://www.biznethome.net/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bagikan kode OTP atau PIN kepada pihak yang mengaku petugas, termasuk lewat telepon atau chat."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.biznethome.net/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/biznet.webp"
+}

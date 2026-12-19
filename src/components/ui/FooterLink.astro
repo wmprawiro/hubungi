@@ -1,0 +1,20 @@
+---
+import { externalLinkProps } from '@/lib/links';
+import { FOOTER_LINK_CLASSES, FOOTER_LINK_COMPACT_CLASSES } from '@/lib/ui-classes';
+
+interface Props {
+  href: string;
+  external?: boolean;
+  compact?: boolean;
+}
+
+const { href, external = false, compact = false } = Astro.props;
+---
+
+<a
+  href={href}
+  class={compact ? FOOTER_LINK_COMPACT_CLASSES : FOOTER_LINK_CLASSES}
+  {...externalLinkProps(external)}
+>
+  <slot />
+</a>
