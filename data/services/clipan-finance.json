@@ -1,0 +1,31 @@
+{
+  "id": "clipan-finance",
+  "name": "Clipan Finance",
+  "aliases": [
+    "clipan",
+    "clipan finance"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500375",
+        "label": "Call Center Clipan Finance",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.clipan.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Senin–Jumat 08.30–15.00, Sabtu 08.30–12.00",
+  "ivr": null,
+  "source_url": "https://www.clipan.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/clipan-finance.webp"
+}

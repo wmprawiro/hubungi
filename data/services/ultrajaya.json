@@ -1,0 +1,32 @@
+{
+  "id": "ultrajaya",
+  "name": "Ultrajaya (Ultra Milk)",
+  "aliases": [
+    "ultra milk",
+    "ultrajaya",
+    "teh kotak"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "08001185872",
+        "label": "Customer Hotline Ultrajaya (0 800 11 ULTRA)",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customer_care@ultrajaya.co.id",
+    "web_help_url": "https://www.ultrajaya.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Ultrajaya hanya mengirim SMS (noreply) dari +62 899 3885 872. Waspadai pesan undian atas nama Ultra Milk dari nomor lain."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.ultrajaya.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/ultrajaya.webp"
+}

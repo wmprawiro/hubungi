@@ -1,0 +1,32 @@
+{
+  "id": "kfc-indonesia",
+  "name": "KFC Indonesia",
+  "aliases": [
+    "kfc",
+    "kfc delivery",
+    "14022"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "14022",
+        "label": "KFC Delivery",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://kfcku.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://kfcku.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kfc-indonesia.webp"
+}

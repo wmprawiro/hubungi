@@ -2,7 +2,7 @@
   "id": "dana",
   "name": "DANA",
   "aliases": ["dana", "diana", "dana indonesia", "dompet dana"],
-  "category": "ewallet",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -26,5 +26,5 @@
   "source_url": "https://www.dana.id/",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/dana.png"
+  "logo": "/logos/dana.webp"
 }

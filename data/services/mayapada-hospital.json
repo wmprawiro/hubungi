@@ -1,0 +1,35 @@
+{
+  "id": "mayapada-hospital",
+  "name": "Mayapada Hospital",
+  "aliases": [
+    "mayapada hospital",
+    "rs mayapada"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "150770",
+        "label": "Call Center Mayapada Hospital",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281717150770",
+      "label": "WhatsApp Mayapada Hospital",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.mayapadahospital.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.mayapadahospital.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/mayapada-hospital.webp"
+}

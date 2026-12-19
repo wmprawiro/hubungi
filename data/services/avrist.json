@@ -1,0 +1,31 @@
+{
+  "id": "avrist",
+  "name": "Avrist Assurance",
+  "aliases": [
+    "avrist",
+    "avrist assurance"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02157898188",
+        "label": "Layanan Nasabah Avrist",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customer-service@avrist.com",
+    "web_help_url": "https://www.avrist.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Senin–Jumat, 08.00–17.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.avrist.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/avrist.webp"
+}

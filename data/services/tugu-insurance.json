@@ -1,0 +1,32 @@
+{
+  "id": "tugu-insurance",
+  "name": "Tugu Insurance",
+  "aliases": [
+    "tugu",
+    "asuransi tugu",
+    "tugu pratama"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "+6281197900100",
+        "label": "Hotline 24 Jam Tugu Insurance",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "calltia@tugu.com",
+    "web_help_url": "https://www.tugu.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.tugu.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/tugu-insurance.webp"
+}

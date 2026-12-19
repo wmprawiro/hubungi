@@ -1,0 +1,28 @@
+{
+  "id": "sharp-indonesia",
+  "name": "Sharp Indonesia",
+  "aliases": [
+    "sharp"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [],
+    "whatsapp": {
+      "number": "628118205666",
+      "label": "WhatsApp Sharp Indonesia",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.id.sharp/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.id.sharp/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/sharp-indonesia.webp"
+}

@@ -1,0 +1,13 @@
+---
+import SectionTitle from '@/components/ui/SectionTitle.astro';
+
+interface Props {
+  size?: 'md' | 'lg';
+}
+
+const { size = 'lg' } = Astro.props;
+---
+
+<div class="mb-8">
+  <SectionTitle size={size}><slot /></SectionTitle>
+</div>

@@ -1,14 +1,18 @@
 ---
-import { Phone, MessageCircle, Mail, ArrowUpRight, Smartphone, ShieldAlert } from 'lucide-react';
+import { Phone, MessageCircle, ArrowUpRight, Share2 } from 'lucide-react';
+import { ICON_BOLD_STROKE, ICON_CUTOUT, ICON_SOLID, MailSolid } from '@/lib/icons';
 import type { ServiceData } from '@/content.config';
-import Button from '@/components/ui/Button.astro';
-import IconOrb from '@/components/ui/IconOrb.astro';
+import OrbButton from '@/components/ui/OrbButton.astro';
 import Callout from '@/components/ui/Callout.astro';
+import ChannelUnavailable from '@/components/domain/ChannelUnavailable.astro';
 import {
   formatWhatsAppDisplay,
+  toShareHref,
   toTelHref,
   toWhatsAppHref,
 } from '@/lib/format';
+import { servicePath } from '@/lib/links';
+import { SITE } from '@/lib/site';
 
 interface Props {
   service: ServiceData;
@@ -16,72 +20,69 @@ interface Props {
 
 const { service } = Astro.props;
 const { phones, whatsapp, email, web_help_url, app_help_note } = service.channels;
+const pageUrl = new URL(servicePath(service.id), SITE.url).href;
+const NUMBER_LABEL = 'font-bold tabular-nums';
+const shareText = [
+  `Kontak layanan pelanggan ${service.name}`,
+  phones[0] ? `Telepon: ${phones[0].number}` : null,
+  pageUrl,
+]
+  .filter(Boolean)
+  .join('\n');
 ---
 
-<section class="space-y-4" aria-label="Jalur kontak resmi">
-  <!-- Flip-deals pill-orb CTAs: py-1.5 pr-1.5 pl-5 + 36px orb, clean number only -->
-  <div class="flex flex-wrap items-center gap-3">
-    {phones.length > 0 ? (
-      phones.map((phone) => (
-        <Button href={toTelHref(phone.number)} variant="pill-orb" size="orb">
-          <span class="text-base font-bold text-ink-900 tabular-phone">
-            {phone.number}
-          </span>
-          <IconOrb tone="brand" size="sm">
-            <Phone className="h-4 w-4" />
-          </IconOrb>
-        </Button>
-      ))
-    ) : (
-      <Callout tone="compact-danger">
-        <ShieldAlert slot="icon" className="h-4 w-4 shrink-0" />
-        <span>Tidak tersedia jalur telepon.</span>
-      </Callout>
-    )}
+<section class="space-y-4" aria-label="Jalur kontak">
+  <div class="flex flex-wrap items-center gap-3 lg:gap-2">
+    {phones.map((phone) => (
+      <OrbButton href={toTelHref(phone.number)} size="orb-row" labelClass={NUMBER_LABEL}>
+        {phone.number}
+        <Phone slot="icon" className={`h-4 w-4 ${ICON_SOLID}`} />
+      </OrbButton>
+    ))}
 
-    {whatsapp ? (
-      <Button
+    {whatsapp && (
+      <OrbButton
         href={toWhatsAppHref(whatsapp.number)}
-        variant="pill-orb"
-        size="orb"
+        size="orb-row"
+        tone="success"
+        labelClass={NUMBER_LABEL}
         external
       >
-        <span class="text-base font-bold text-ink-900 tabular-phone">
-          {formatWhatsAppDisplay(whatsapp.number)}
-        </span>
-        <IconOrb tone="success" size="sm">
-          <MessageCircle className="h-4 w-4" />
-        </IconOrb>
-      </Button>
-    ) : (
-      <Callout tone="compact-danger">
-        <ShieldAlert slot="icon" className="h-4 w-4 shrink-0" />
-        <span>Tidak tersedia jalur WhatsApp.</span>
-      </Callout>
+        {formatWhatsAppDisplay(whatsapp.number)}
+        <MessageCircle slot="icon" className={`h-4 w-4 ${ICON_SOLID}`} />
+      </OrbButton>
+    )}
+
+    {email && (
+      <OrbButton href={`mailto:${email}`} size="orb-row" tone="brand-soft" labelClass="min-w-0 break-all">
+        <span class="lg:hidden xl:inline">{email}</span>
+        <span class="hidden lg:inline xl:hidden">Email</span>
+        <MailSolid slot="icon" className={`h-4 w-4 ${ICON_CUTOUT.brandSoft}`} />
+      </OrbButton>
+    )}
+
+    {web_help_url && (
+      <OrbButton href={web_help_url} size="orb-row" tone="brand-soft" external>
+        <span class="lg:hidden xl:inline">Halaman </span>Bantuan
+        <ArrowUpRight slot="icon" className="h-4 w-4" strokeWidth={ICON_BOLD_STROKE} />
+      </OrbButton>
+    )}
+
+    {phones.length === 0 && <ChannelUnavailable channel="Telepon" />}
+    {!whatsapp && <ChannelUnavailable channel="WhatsApp" />}
+
+    {/* Bagikan selalu chip terakhir. */}
+    {phones.length > 0 && (
+      <OrbButton href={toShareHref(shareText)} size="orb-row" tone="brand-soft" external>
+        Bagikan
+        <Share2 slot="icon" className={`h-4 w-4 ${ICON_SOLID}`} />
+      </OrbButton>
     )}
   </div>
-
-  {(email || web_help_url) && (
-    <div class="flex flex-wrap gap-2.5 pt-1">
-      {email && (
-        <Button href={`mailto:${email}`} variant="outline" size="sm">
-          <Mail className="h-3.5 w-3.5 text-ink-500" />
-          <span>{email}</span>
-        </Button>
-      )}
-      {web_help_url && (
-        <Button href={web_help_url} variant="outline" size="sm" external>
-          <span>Halaman Bantuan</span>
-          <ArrowUpRight className="h-3.5 w-3.5 text-ink-500" />
-        </Button>
-      )}
-    </div>
-  )}
 
   {app_help_note && (
     <div class="pt-2">
       <Callout tone="brand" title="Lewat Aplikasi">
-        <Smartphone slot="icon" className="h-4 w-4 text-brand" />
         <p>{app_help_note}</p>
       </Callout>
     </div>

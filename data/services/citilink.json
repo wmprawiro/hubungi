@@ -1,0 +1,41 @@
+{
+  "id": "citilink",
+  "name": "Citilink",
+  "aliases": [
+    "citilink",
+    "qg",
+    "citilink indonesia"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041080808",
+        "label": "Contact Center 24 Jam Citilink",
+        "cost_type": "local"
+      },
+      {
+        "number": "+622150886390",
+        "label": "Contact Center Internasional",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281110110808",
+      "label": "WhatsApp Citilink",
+      "verified_official": true
+    },
+    "email": "customercare@citilink.co.id",
+    "web_help_url": "https://www.citilink.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.citilink.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/citilink.webp"
+}

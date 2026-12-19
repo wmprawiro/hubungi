@@ -1,0 +1,36 @@
+{
+  "id": "dakota-cargo",
+  "name": "Dakota Cargo",
+  "aliases": [
+    "dakota",
+    "dakota cargo",
+    "ekspedisi"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "0218224548",
+        "label": "Telepon Dakota Cargo",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628118989770",
+      "label": "WhatsApp Dakota Cargo",
+      "verified_official": true
+    },
+    "email": "cs@dakotacargo.co.id",
+    "web_help_url": "https://www.dakotacargo.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.dakotacargo.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/dakota-cargo.webp"
+}

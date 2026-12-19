@@ -1,0 +1,34 @@
+{
+  "id": "traveloka",
+  "name": "Traveloka",
+  "aliases": [
+    "traveloka",
+    "cs traveloka",
+    "traveloka care"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02130122077",
+        "label": "Customer Service Traveloka",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cs@traveloka.com",
+    "web_help_url": "https://www.traveloka.com/id-id/contactus",
+    "app_help_note": "Kirim pesan lewat Inbox di aplikasi Traveloka."
+  },
+  "scam_warnings": [
+    "Traveloka tidak pernah meminta pelanggan mentransfer ke rekening atas nama pribadi. Rekening Traveloka atas nama PT Trinusa Travelindo.",
+    "Pembayaran di luar aplikasi, situs, dan kanal Traveloka adalah penipuan.",
+    "CS palsu sering berpura-pura meminta kode OTP. Abaikan dan laporkan pesan mencurigakan yang mengatasnamakan Traveloka."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.traveloka.com/id-id/help/general-info/learn-about-traveloka/cs/cs/official-channel",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/traveloka.webp"
+}

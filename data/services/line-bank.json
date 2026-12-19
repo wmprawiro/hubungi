@@ -1,0 +1,31 @@
+{
+  "id": "line-bank",
+  "name": "LINE Bank",
+  "aliases": [
+    "line bank",
+    "hana bank"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500021",
+        "label": "Call Center LINE Bank",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "help@linebank.co.id",
+    "web_help_url": "https://www.linebank.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.linebank.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/line-bank.webp"
+}

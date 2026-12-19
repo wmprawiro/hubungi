@@ -8,35 +8,35 @@ export interface CategoryMeta {
 }
 
 export const CATEGORIES: Record<CategorySlug, CategoryMeta> = {
-  perbankan: {
-    slug: 'perbankan',
-    label: 'Perbankan',
-    shortLabel: 'Perbankan',
-    description: 'Bank nasional, syariah, dan bank digital.',
-  },
-  ewallet: {
-    slug: 'ewallet',
-    label: 'E-Wallet & Pembayaran',
-    shortLabel: 'E-Wallet',
-    description: 'Dompet digital dan layanan pembayaran.',
-  },
-  ecommerce: {
-    slug: 'ecommerce',
-    label: 'E-Commerce & Transportasi',
-    shortLabel: 'E-Commerce',
-    description: 'Marketplace dan transportasi online.',
-  },
-  ekspedisi: {
-    slug: 'ekspedisi',
-    label: 'Ekspedisi & Logistik',
-    shortLabel: 'Ekspedisi',
-    description: 'Jasa pengiriman paket dan logistik.',
-  },
   publik: {
     slug: 'publik',
     label: 'Layanan Publik & Darurat',
     shortLabel: 'Publik & Darurat',
     description: 'Instansi publik, regulator, dan nomor darurat.',
+  },
+  keuangan: {
+    slug: 'keuangan',
+    label: 'Keuangan',
+    shortLabel: 'Keuangan',
+    description: 'Bank, dompet digital, paylater, dan asuransi.',
+  },
+  belanja: {
+    slug: 'belanja',
+    label: 'Belanja & Pengiriman',
+    shortLabel: 'Belanja',
+    description: 'Marketplace dan jasa ekspedisi.',
+  },
+  perjalanan: {
+    slug: 'perjalanan',
+    label: 'Transportasi & Perjalanan',
+    shortLabel: 'Perjalanan',
+    description: 'Transportasi online, kereta api, maskapai, dan agen perjalanan.',
+  },
+  telekomunikasi: {
+    slug: 'telekomunikasi',
+    label: 'Telekomunikasi & Internet',
+    shortLabel: 'Telekomunikasi',
+    description: 'Operator seluler dan penyedia internet.',
   },
 };
 

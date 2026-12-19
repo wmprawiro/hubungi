@@ -1,0 +1,84 @@
+---
+import { Phone } from 'lucide-react';
+import { ICON_SOLID } from '@/lib/icons';
+import type { ServiceData } from '@/content.config';
+import Monogram from '@/components/ui/Monogram.astro';
+import IconOrb from '@/components/ui/IconOrb.astro';
+import Card from '@/components/ui/Card.astro';
+import { stripParenthetical } from '@/lib/format';
+
+interface Props {
+  services: ServiceData[];
+  class?: string;
+}
+
+const { services, class: className = '' } = Astro.props;
+
+// Urutan kartu yang tampil di depan secara bergiliran; title untuk nama yang terlalu panjang.
+// Selalu 3 kartu terlihat: depan paling besar, makin ke belakang makin kecil.
+const STACK: { id: string; title?: string }[] = [
+  { id: 'bank-bca', title: 'Bank BCA' },
+  { id: 'telkomsel' },
+  { id: 'bpjs-kesehatan' },
+  { id: 'pln', title: 'PLN' },
+  { id: 'kai', title: 'KAI' },
+  { id: 'gojek', title: 'Gojek' },
+  { id: 'polisi-110', title: 'Polisi' },
+  { id: 'shopee', title: 'Shopee' },
+  { id: 'indihome', title: 'IndiHome' },
+];
+
+// Lebar: 288px di mobile, 3/4 kolom kanan di lg (kartu belakang mengecil lewat scale).
+// Posisi statis (dipakai saat reduce-motion): depan, tengah, belakang; sisanya tersembunyi.
+// Animasi .hero-deck di global.css memutar kartunya dan disetel untuk tepat 9 kartu.
+const LAYERS = ['z-30 translate-y-16', 'z-20 translate-y-8 scale-90', 'z-10 scale-80'];
+const HIDDEN = 'opacity-0 scale-80';
+
+const cards = STACK.flatMap(({ id, title }) => {
+  const service = services.find((s) => s.id === id);
+  const phone = service?.channels.phones[0];
+  return service && phone ? [{ service, title, number: phone.number }] : [];
+});
+---
+
+{cards.length > 0 && (
+  <div
+    aria-hidden="true"
+    inert
+    class:list={[
+      'pointer-events-none relative h-68 select-none',
+      cards.length === STACK.length && 'hero-deck',
+      className,
+    ]}
+  >
+    {cards.map(({ service, title, number }, i) => (
+      <div
+        class:list={['absolute inset-x-0 top-8 mx-auto w-72 origin-top lg:w-3/4', LAYERS[i] ?? HIDDEN]}>
+        <Card padding="none" class="p-4">
+          <div class="flex items-center gap-3">
+            <Monogram name={service.name} logo={service.logo} size="md" />
+            <p class="min-w-0 flex-1 truncate text-base font-bold text-ink-900 lg:text-lg">
+              {title ?? stripParenthetical(service.name)}
+            </p>
+          </div>
+          <div class="mt-4 flex items-center justify-between rounded-pill border border-border bg-page py-1.5 pl-4 pr-1.5">
+            <span class="text-lg font-bold tracking-wide text-ink-900 tabular-nums lg:text-2xl">{number}</span>
+            <IconOrb tone="brand" size="md">
+              <Phone className={`h-4 w-4 ${ICON_SOLID}`} />
+            </IconOrb>
+          </div>
+        </Card>
+      </div>
+    ))}
+  </div>
+)}
+
+<script>
+  // Hentikan animasi kartu saat tidak terlihat.
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, isIntersecting }) => {
+      target.toggleAttribute('data-paused', !isIntersecting);
+    });
+  });
+  document.querySelectorAll('.hero-deck').forEach((deck) => observer.observe(deck));
+</script>

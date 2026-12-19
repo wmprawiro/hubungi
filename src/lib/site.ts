@@ -1,9 +1,10 @@
 export const SITE = {
-  name: 'hubungi.net',
+  name: 'Hubungi',
+  url: 'https://hubungi.net',
   tagline: 'Nomor Call Center Indonesia',
   description:
     'Nomor telepon, WhatsApp, dan pintasan IVR layanan pelanggan di Indonesia.',
-  themeColor: '#2563EB',
+  // Harus literal untuk <meta name="theme-color">; sama dengan --color-brand.
+  themeColor: '#2563EB', // check-style-allow
   repoUrl: 'https://github.com/wmprawiro/hubungi',
-  donateUrl: 'https://saweria.co',
 } as const;

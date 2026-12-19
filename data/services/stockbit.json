@@ -1,0 +1,29 @@
+{
+  "id": "stockbit",
+  "name": "Stockbit",
+  "aliases": [
+    "stockbit",
+    "stockbit sekuritas"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": {
+      "number": "622150864219",
+      "label": "WhatsApp Support Stockbit",
+      "verified_official": true
+    },
+    "email": "support@stockbit.com",
+    "web_help_url": "https://stockbit.com/contact",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://stockbit.com/contact",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/stockbit.webp"
+}

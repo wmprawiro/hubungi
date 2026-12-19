@@ -1,0 +1,31 @@
+{
+  "id": "oppo-indonesia",
+  "name": "OPPO Indonesia",
+  "aliases": [
+    "oppo",
+    "service center oppo"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "00180332160208",
+        "label": "Hotline OPPO (bebas pulsa)",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://support.oppo.com/id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Senin–Minggu, 09.00–18.00",
+  "ivr": null,
+  "source_url": "https://support.oppo.com/id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/oppo-indonesia.webp"
+}

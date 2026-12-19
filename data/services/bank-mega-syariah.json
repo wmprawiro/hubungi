@@ -1,0 +1,31 @@
+{
+  "id": "bank-mega-syariah",
+  "name": "Bank Mega Syariah",
+  "aliases": [
+    "bank mega syariah",
+    "mega syariah"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02129852222",
+        "label": "Contact Center Mega Syariah Call",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "customercare@megasyariah.co.id",
+    "web_help_url": "https://www.megasyariah.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.megasyariah.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-mega-syariah.webp"
+}

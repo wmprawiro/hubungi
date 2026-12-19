@@ -1,0 +1,31 @@
+{
+  "id": "wom-finance",
+  "name": "WOM Finance",
+  "aliases": [
+    "wom",
+    "wom finance"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "150999",
+        "label": "Contact Center WOM Finance",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.wom.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.wom.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/wom-finance.webp"
+}

@@ -9,7 +9,7 @@
     "grabexpress",
     "cs grab"
   ],
-  "category": "ecommerce",
+  "category": "perjalanan",
   "channels": {
     "phones": [
       {
@@ -32,5 +32,5 @@
   "ivr": null,
   "source_url": "https://help.grab.com/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/grab.png"
+  "logo": "/logos/grab.webp"
 }

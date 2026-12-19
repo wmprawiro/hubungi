@@ -1,0 +1,35 @@
+{
+  "id": "lion-air",
+  "name": "Lion Air (Lion Group)",
+  "aliases": [
+    "lion air",
+    "lion group",
+    "batik air",
+    "wings air",
+    "super air jet",
+    "lion"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [],
+    "whatsapp": {
+      "number": "6281119380888",
+      "label": "WhatsApp Contact Center Lion Group (chat saja)",
+      "verified_official": true
+    },
+    "email": "customercare@lionairgroup.com",
+    "web_help_url": "https://www.lionair.co.id/hubungi-kami",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Lion Group tidak melayani panggilan telepon untuk layanan pelanggan. Hanya chat WhatsApp di +62 811-1938-0888.",
+    "Jangan transfer ke rekening atas nama perseorangan dan jangan bagikan nomor KTP, OTP, atau data kartu kredit.",
+    "Waspadai lokasi kantor di peta digital karena bisa tidak akurat atau palsu."
+  ],
+  "operating_hours": "Hanya chat WhatsApp; jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.lionair.co.id/tentang-kami/newsroom/2025/10/13/lion-group-imbau-pelanggan-waspada-penipuan-gunakan-hanya-layanan-chat-resmi-di-whatsapp-62-81119380888-lion-group-tidak-melayani-panggilan-telepon-untuk-layanan-pelanggan",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/lion-air.svg"
+}

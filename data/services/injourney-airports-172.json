@@ -1,0 +1,36 @@
+{
+  "id": "injourney-airports-172",
+  "name": "InJourney Airports (Contact Center 172)",
+  "aliases": [
+    "172",
+    "angkasa pura",
+    "injourney",
+    "bandara",
+    "juanda",
+    "yia",
+    "bandara juanda"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "172",
+        "label": "Contact Center InJourney Airports",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cc172@injourneyairports.id",
+    "web_help_url": "https://juanda-airport.com/",
+    "app_help_note": "Melayani bandara yang dikelola InJourney Airports (d/h Angkasa Pura), misalnya Juanda dan YIA."
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://juanda-airport.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/injourney-airports-172.webp"
+}

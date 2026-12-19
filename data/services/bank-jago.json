@@ -7,7 +7,7 @@
     "tanya jago",
     "jago syariah"
   ],
-  "category": "perbankan",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -39,5 +39,5 @@
   "ivr": null,
   "source_url": "https://www.jago.com/id/support",
   "last_verified": "2026-12-17",
-  "logo": "/logos/bank-jago.png"
+  "logo": "/logos/bank-jago.webp"
 }

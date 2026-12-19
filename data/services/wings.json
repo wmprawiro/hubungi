@@ -1,0 +1,33 @@
+{
+  "id": "wings",
+  "name": "Wings Group",
+  "aliases": [
+    "wings",
+    "so klin",
+    "mie sedaap",
+    "daia"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "+622150957907",
+        "label": "WINGS Customer Care",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.wingscorp.com/contact/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.wingscorp.com/contact/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/wings.webp"
+}

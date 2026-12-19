@@ -1,0 +1,38 @@
+{
+  "id": "kai",
+  "name": "KAI (PT Kereta Api Indonesia)",
+  "aliases": [
+    "kai",
+    "kereta api",
+    "kai121",
+    "contact center 121",
+    "access by kai",
+    "121"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "121",
+        "label": "Contact Center KAI 121",
+        "cost_type": "local",
+        "notes": "Juga dapat dihubungi di (021) 121"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281122233121",
+      "label": "WhatsApp KAI121",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.kai.id/en/faq",
+    "app_help_note": "Tersedia aplikasi KAI Access di Play Store dan App Store. Media sosial KAI121 di Facebook, X, Instagram, TikTok, dan Threads."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.kai.id/en/hubungi-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kai.webp"
+}

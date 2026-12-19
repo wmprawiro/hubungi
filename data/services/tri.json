@@ -1,0 +1,27 @@
+{
+  "id": "tri",
+  "name": "Tri (3)",
+  "aliases": [
+    "tri",
+    "three",
+    "3",
+    "bima+"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "3Care@three.co.id",
+    "web_help_url": "https://ioh.co.id/EN/home",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bagikan kode OTP atau PIN kepada pihak yang mengaku petugas, termasuk lewat telepon atau chat."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://ioh.co.id/EN/home",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/tri.webp"
+}

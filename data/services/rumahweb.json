@@ -1,0 +1,31 @@
+{
+  "id": "rumahweb",
+  "name": "Rumahweb",
+  "aliases": [
+    "rumahweb",
+    "hosting"
+  ],
+  "category": "telekomunikasi",
+  "channels": {
+    "phones": [
+      {
+        "number": "0274882257",
+        "label": "Telepon Rumahweb",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "info@rumahweb.com",
+    "web_help_url": "https://www.rumahweb.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bagikan kode OTP atau PIN kepada pihak yang mengaku petugas, termasuk lewat telepon atau chat."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.rumahweb.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/rumahweb.webp"
+}

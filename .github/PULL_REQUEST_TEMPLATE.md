@@ -4,8 +4,8 @@
 - [ ] Perbarui panduan IVR
 - [ ] Perbaikan kode / UI
 
-## Bukti Sumber Resmi (Wajib untuk perubahan data)
-- Tautan halaman resmi perusahaan (`source_url`):
+## Bukti Sumber (Wajib untuk perubahan data)
+- Tautan halaman milik perusahaan (`source_url`):
 - Tanggal verifikasi (`YYYY-MM-DD`):
 
 ## Checklist

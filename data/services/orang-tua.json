@@ -1,0 +1,37 @@
+{
+  "id": "orang-tua",
+  "name": "OT Group (Orang Tua)",
+  "aliases": [
+    "orang tua",
+    "ot group",
+    "kopiko",
+    "teh gelas"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "02158397800",
+        "label": "Layanan Konsumen OT",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "62817700777",
+      "label": "WhatsApp Layanan Konsumen OT",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.ot.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.ot.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/orang-tua.webp"
+}

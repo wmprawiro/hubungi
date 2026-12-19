@@ -1,0 +1,38 @@
+{
+  "id": "asdp",
+  "name": "ASDP Indonesia Ferry (Ferizy)",
+  "aliases": [
+    "asdp",
+    "ferizy",
+    "ferry",
+    "penyeberangan",
+    "191"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "021191",
+        "label": "Call Center ASDP 191",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111021191",
+      "label": "SMS/WhatsApp ASDP",
+      "verified_official": true
+    },
+    "email": "cs@ferizy.com",
+    "web_help_url": "https://ferizy.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://ferizy.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/asdp.webp"
+}

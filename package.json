@@ -8,13 +8,16 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "check:style": "node scripts/check-no-hex.mjs",
+    "check:logos": "node scripts/check-logos.mjs",
+    "check:stale": "node scripts/check-stale.mjs",
     "audit:urls": "node scripts/audit-urls.mjs"
   },
   "dependencies": {
-    "@astrojs/react": "^4.2.1",
+    "@astrojs/react": "^7.1.10",
     "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/geist": "^5.3.1",
     "@tailwindcss/vite": "^4.1.0",
-    "astro": "^5.7.0",
+    "astro": "^7.5.2",
     "lucide-react": "^0.511.0",
     "minisearch": "^7.1.2",
     "react": "^19.1.0",
@@ -26,5 +29,8 @@
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "typescript": "^5.8.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }

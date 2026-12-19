@@ -1,0 +1,31 @@
+{
+  "id": "bank-aladin",
+  "name": "Bank Aladin Syariah",
+  "aliases": [
+    "aladin",
+    "bank aladin"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "+622139809888",
+        "label": "Hubungi Bank Aladin",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "bantu@aladinbank.id",
+    "web_help_url": "https://aladinbank.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://aladinbank.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-aladin.webp"
+}

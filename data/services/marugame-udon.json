@@ -1,0 +1,35 @@
+{
+  "id": "marugame-udon",
+  "name": "Marugame Udon Indonesia",
+  "aliases": [
+    "marugame",
+    "marugame udon"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "+628113453345",
+        "label": "Hotline Service Marugame Udon (telepon/SMS/WA)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628113453345",
+      "label": "WhatsApp Hotline Marugame Udon",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.marugameudon.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.marugameudon.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/marugame-udon.webp"
+}

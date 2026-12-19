@@ -1,0 +1,35 @@
+{
+  "id": "taf",
+  "name": "Toyota Astra Financial Services (TAF)",
+  "aliases": [
+    "taf",
+    "toyota astra finance"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500550",
+        "label": "Call Center TAF",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "62895801500550",
+      "label": "WhatsApp TAF",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://taf.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://taf.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/taf.webp"
+}

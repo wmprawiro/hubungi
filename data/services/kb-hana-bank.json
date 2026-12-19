@@ -1,0 +1,32 @@
+{
+  "id": "kb-hana-bank",
+  "name": "KEB Hana Bank Indonesia",
+  "aliases": [
+    "hana bank",
+    "keb hana",
+    "call hana"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500021",
+        "label": "Call Hana",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.hanabank.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.hanabank.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kb-hana-bank.webp"
+}

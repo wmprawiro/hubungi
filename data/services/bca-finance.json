@@ -1,0 +1,25 @@
+{
+  "id": "bca-finance",
+  "name": "BCA Finance",
+  "aliases": [
+    "bca finance",
+    "bcaf"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "customercarebcaf@bcaf.id",
+    "web_help_url": "https://www.bcafinance.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.bcafinance.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bca-finance.webp"
+}

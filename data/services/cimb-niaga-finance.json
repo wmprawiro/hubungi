@@ -1,0 +1,31 @@
+{
+  "id": "cimb-niaga-finance",
+  "name": "CIMB Niaga Auto Finance (CNAF)",
+  "aliases": [
+    "cnaf",
+    "cimb niaga finance"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041090909",
+        "label": "Call Center CNAF",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "info@cnaf.co.id",
+    "web_help_url": "https://www.cnaf.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.cnaf.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/cimb-niaga-finance.webp"
+}

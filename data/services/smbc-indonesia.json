@@ -1,0 +1,38 @@
+{
+  "id": "smbc-indonesia",
+  "name": "SMBC Indonesia (d/h Bank BTPN)",
+  "aliases": [
+    "btpn",
+    "smbc indonesia",
+    "bank btpn",
+    "smbci"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500365",
+        "label": "Contact Center SMBC Indonesia",
+        "cost_type": "local"
+      },
+      {
+        "number": "+622180605299",
+        "label": "Telepon Internasional",
+        "cost_type": "international"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.smbci.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.smbci.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/smbc-indonesia.webp"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dipo-star",
+  "name": "Dipo Star Finance",
+  "aliases": [
+    "dipo",
+    "dsf",
+    "dipo star"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041235235",
+        "label": "Halo DSF",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281380058850",
+      "label": "Chat WA DSF",
+      "verified_official": true
+    },
+    "email": "halodsf@dipostar.com",
+    "web_help_url": "https://www.dipostar.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.dipostar.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/dipo-star.webp"
+}

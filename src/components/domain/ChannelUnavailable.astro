@@ -1,0 +1,16 @@
+---
+import { ShieldAlert } from 'lucide-react';
+import { ICON_CUTOUT } from '@/lib/icons';
+import Callout from '@/components/ui/Callout.astro';
+
+interface Props {
+  channel: string;
+}
+
+const { channel } = Astro.props;
+---
+
+<Callout tone="compact-danger">
+  <ShieldAlert slot="icon" className={`h-4 w-4 shrink-0 text-danger ${ICON_CUTOUT.dangerSoft}`} />
+  <span>{channel} tidak tersedia</span>
+</Callout>

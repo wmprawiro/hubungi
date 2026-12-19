@@ -1,0 +1,40 @@
+{
+  "aliases": [
+    "119 ext 8",
+    "119 ekstensi 8",
+    "healing119",
+    "kesehatan jiwa",
+    "konseling",
+    "depresi",
+    "bunuh diri",
+    "sejiwa",
+    "500454",
+    "500-454"
+  ],
+  "category": "publik",
+  "scam_warnings": [
+    "Layanan Healing119 dari Kemenkes tidak memungut biaya. Waspadai akun yang mengatasnamakan layanan ini dan meminta pembayaran."
+  ],
+  "ivr": null,
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "id": "healing119",
+  "name": "Healing119 (Layanan Kesehatan Jiwa Kemenkes)",
+  "channels": {
+    "phones": [
+      {
+        "number": "119",
+        "label": "Healing119 (119 ekstensi 8)",
+        "cost_type": "toll_free",
+        "notes": "Hubungi 119 lalu tekan ekstensi 8 untuk layanan kesehatan jiwa dan pencegahan bunuh diri. Nomor lama 500-454 sudah tidak aktif."
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://healing119.id/",
+    "app_help_note": "Tersedia juga layanan chat melalui situs healing119.id. Jika ada bahaya langsung, hubungi 112 atau 119."
+  },
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "source_url": "https://healing119.id/",
+  "logo": "/logos/kemenkes.webp"
+}

@@ -1,0 +1,45 @@
+{
+  "aliases": [
+    "119",
+    "118",
+    "ambulans",
+    "ambulance",
+    "gawat darurat",
+    "psc 119",
+    "spgdt",
+    "kemenkes",
+    "darurat medis"
+  ],
+  "category": "publik",
+  "scam_warnings": [
+    "Layanan 119 tidak memungut biaya panggilan. Waspadai pihak yang meminta transfer di muka atas nama ambulans pemerintah."
+  ],
+  "ivr": null,
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "id": "ambulans-119",
+  "name": "Ambulans & Gawat Darurat Medis (PSC 119)",
+  "channels": {
+    "phones": [
+      {
+        "number": "119",
+        "label": "Layanan Gawat Darurat Medis 119 (Kemenkes)",
+        "cost_type": "toll_free",
+        "notes": "Bebas pulsa dari ponsel dan telepon rumah; panggilan diteruskan ke Public Safety Center (PSC) 119 kabupaten/kota atau rumah sakit terdekat"
+      },
+      {
+        "number": "118",
+        "label": "Nomor ambulans lama (118)",
+        "cost_type": "toll_free",
+        "notes": "Nomor ambulans yang sudah ada sebelum 112/119 dan masih dipakai di sebagian daerah. Utamakan 119 atau 112."
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.kemkes.go.id/",
+    "app_help_note": "Panggilan 119 juga bisa dilakukan dari aplikasi SATUSEHAT Mobile, termasuk melacak posisi ambulans."
+  },
+  "operating_hours": "24 Jam / 7 Hari",
+  "source_url": "https://www.kemkes.go.id/id/layanan-119-terobosan-baru-layanan-kegawatdaruratan-medik-di-indonesia",
+  "logo": "/logos/kemenkes.webp"
+}

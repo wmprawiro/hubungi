@@ -1,0 +1,32 @@
+{
+  "id": "lg-indonesia",
+  "name": "LG Indonesia",
+  "aliases": [
+    "lg",
+    "lg electronics",
+    "service lg"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500140",
+        "label": "Customer Service LG",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.lg.com/id",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Senin–Jumat 07.00–20.00; Sabtu–Minggu & hari libur 07.00–18.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.lg.com/id",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/lg-indonesia.webp"
+}

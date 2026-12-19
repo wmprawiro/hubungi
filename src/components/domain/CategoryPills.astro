@@ -1,33 +1,23 @@
 ---
 import type { CategorySlug } from '@/content.config';
 import { CATEGORY_LIST } from '@/lib/categories';
+import { categoryPath } from '@/lib/links';
 import { pillLinkClasses } from '@/lib/ui-classes';
 
 interface Props {
   activeSlug?: CategorySlug;
-  counts?: Record<string, number>;
 }
 
-const { activeSlug, counts } = Astro.props;
+const { activeSlug } = Astro.props;
 ---
 
-<div class="flex flex-wrap gap-3" aria-label="Kategori layanan">
+<nav class="flex flex-wrap gap-3" aria-label="Kategori layanan">
   {CATEGORY_LIST.map((cat) => {
     const isActive = cat.slug === activeSlug;
     return (
-      <a href={`/kategori/${cat.slug}`} class={pillLinkClasses(isActive)}>
-        <span>{cat.shortLabel}</span>
-        {counts && (
-          <span
-            class:list={[
-              'text-xs tabular-phone',
-              isActive ? 'text-surface/80' : 'text-ink-500',
-            ]}
-          >
-            {counts[cat.slug] ?? 0}
-          </span>
-        )}
+      <a href={categoryPath(cat.slug)} class={pillLinkClasses(isActive)}>
+        {cat.shortLabel}
       </a>
     );
   })}
-</div>
+</nav>

@@ -1,0 +1,35 @@
+{
+  "id": "mandiri-tunas-finance",
+  "name": "Mandiri Tunas Finance",
+  "aliases": [
+    "mtf",
+    "mandiri tunas finance"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500059",
+        "label": "Call Center MTF",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111455740",
+      "label": "WhatsApp MTF",
+      "verified_official": true
+    },
+    "email": "customer.service@mtf.co.id",
+    "web_help_url": "https://www.mtf.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.mtf.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/mandiri-tunas-finance.webp"
+}

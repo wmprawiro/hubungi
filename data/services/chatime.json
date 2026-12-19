@@ -1,0 +1,30 @@
+{
+  "id": "chatime",
+  "name": "Chatime Indonesia",
+  "aliases": [
+    "chatime"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "0215829100",
+        "label": "Call Center Chatime",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://chatime.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://chatime.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/chatime.webp"
+}

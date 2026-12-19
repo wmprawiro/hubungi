@@ -1,0 +1,43 @@
+{
+  "id": "bank-permata",
+  "name": "PermataBank",
+  "aliases": [
+    "permata",
+    "permatabank",
+    "permata me",
+    "1500111"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500111",
+        "label": "Consumer & Syariah",
+        "cost_type": "local"
+      },
+      {
+        "number": "02129850611",
+        "label": "Consumer & Syariah (telepon reguler)",
+        "cost_type": "local"
+      },
+      {
+        "number": "1500399",
+        "label": "Corporate & Commercial",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "care@permatabank.co.id",
+    "web_help_url": "https://www.permatabank.com/id/hubungi-kami",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.permatabank.com/id/hubungi-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bank-permata.webp"
+}

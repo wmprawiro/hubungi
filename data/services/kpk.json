@@ -1,0 +1,38 @@
+{
+  "id": "kpk",
+  "name": "KPK (Komisi Pemberantasan Korupsi)",
+  "aliases": [
+    "kpk",
+    "lapor korupsi",
+    "gratifikasi",
+    "198"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "198",
+        "label": "Call Center KPK",
+        "cost_type": "toll_free"
+      },
+      {
+        "number": "02125578300",
+        "label": "Telepon KPK",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "informasi@kpk.go.id",
+    "web_help_url": "https://www.kpk.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Waspadai orang yang mengaku pegawai KPK dan meminta uang untuk menghentikan kasus."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.kpk.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kpk.webp"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "mnc-life",
+  "name": "MNC Life",
+  "aliases": [
+    "mnc life"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500899",
+        "label": "Customer Service MNC Life",
+        "cost_type": "local",
+        "notes": "ext. 1"
+      }
+    ],
+    "whatsapp": {
+      "number": "628888000002",
+      "label": "WhatsApp MNC Life",
+      "verified_official": true
+    },
+    "email": "customer@mnclife.com",
+    "web_help_url": "https://www.mnclife.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.mnclife.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/mnc-life.webp"
+}

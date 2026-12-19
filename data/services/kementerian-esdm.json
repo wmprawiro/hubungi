@@ -1,0 +1,33 @@
+{
+  "id": "kementerian-esdm",
+  "name": "Kementerian ESDM",
+  "aliases": [
+    "esdm",
+    "136",
+    "bbm",
+    "listrik"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "136",
+        "label": "Call Center ESDM 136",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "contactcenter136@esdm.go.id",
+    "web_help_url": "https://www.esdm.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.esdm.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/kementerian-esdm.webp"
+}

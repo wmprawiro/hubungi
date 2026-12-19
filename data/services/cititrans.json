@@ -1,0 +1,32 @@
+{
+  "id": "cititrans",
+  "name": "Cititrans",
+  "aliases": [
+    "cititrans",
+    "travel cititrans",
+    "shuttle"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02179171717",
+        "label": "24H Call Center Cititrans",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.cititrans.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://www.cititrans.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/cititrans.webp"
+}

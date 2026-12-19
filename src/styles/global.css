@@ -1,28 +1,146 @@
 @import "tailwindcss";
 @import "./tokens.css";
 
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("@fontsource-variable/geist/files/geist-latin-wght-normal.woff2") format("woff2");
+}
+
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: var(--color-surface);
+    background-color: var(--color-page);
     color: var(--color-ink-900);
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+    /* Sembunyikan scrollbar bawaan browser; halaman tetap bisa digulir (roda mouse, sentuh, keyboard). */
+    scrollbar-width: none;
   }
 
+  html::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  /* Tanpa outline fokus (permintaan Wahyu). */
   :focus-visible {
-    outline: 2px solid var(--color-brand);
-    outline-offset: 2px;
+    outline: none;
   }
 }
 
 @layer utilities {
-  .tabular-phone {
-    font-variant-numeric: tabular-nums;
+  /* Kategori di /semua baru dirender saat mendekati layar; margin/padding memberi ruang bayangan kartu. */
+  .cv-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 3000px;
+    margin-inline: -1rem;
+    padding: 1rem;
   }
 
-  .bg-hero-radial {
-    background-image: var(--hero-gradient);
+  .hero-glow {
+    background: radial-gradient(
+      closest-side,
+      color-mix(in srgb, var(--color-brand) 34%, transparent),
+      color-mix(in srgb, var(--color-brand) 24%, transparent) 30%,
+      color-mix(in srgb, var(--color-brand) 9%, transparent) 62%,
+      transparent
+    );
+  }
+
+  /* Tumpukan kartu hero (9 kartu, 3 terlihat): kartu depan ditarik turun, kartu belakang maju
+     mengisi, kartu berikutnya muncul di belakang. Tiap kartu bergeser satu langkah (3s). */
+  /* Urutan tumpuk memakai kedalaman (translate Z), bukan z-index, supaya animasi
+     seluruhnya dikerjakan compositor. */
+  .hero-deck {
+    transform-style: preserve-3d;
+  }
+
+  .hero-deck > * {
+    animation: hero-deck 27s ease-in-out infinite;
+  }
+
+  .hero-deck[data-paused] > * {
+    animation-play-state: paused;
+  }
+
+  .hero-deck > :nth-child(1) { animation-delay: -6s; }
+  .hero-deck > :nth-child(2) { animation-delay: -3s; }
+  .hero-deck > :nth-child(3) { animation-delay: 0s; }
+  .hero-deck > :nth-child(4) { animation-delay: -24s; }
+  .hero-deck > :nth-child(5) { animation-delay: -21s; }
+  .hero-deck > :nth-child(6) { animation-delay: -18s; }
+  .hero-deck > :nth-child(7) { animation-delay: -15s; }
+  .hero-deck > :nth-child(8) { animation-delay: -12s; }
+  .hero-deck > :nth-child(9) { animation-delay: -9s; }
+
+  /* Buka-tutup FAQ yang halus (browser lama langsung buka tanpa animasi). */
+  .faq-item {
+    interpolate-size: allow-keywords;
+  }
+
+  .faq-item::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition:
+      block-size 0.3s ease,
+      content-visibility 0.3s allow-discrete;
+  }
+
+  .faq-item[open]::details-content {
+    block-size: auto;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .faq-item::details-content {
+      transition: none;
+    }
+
+    .hero-deck > * {
+      animation: none;
+    }
+  }
+}
+
+/* Satu putaran = 9 langkah: belakang -> tengah -> depan -> ditarik turun, lalu tersembunyi
+   sampai gilirannya muncul lagi di belakang. 1 langkah = 11.111%. */
+@keyframes hero-deck {
+  0%,
+  8.333% {
+    opacity: 1;
+    translate: 0 0 1px;
+    scale: 0.8;
+  }
+  11.111%,
+  19.444% {
+    opacity: 1;
+    translate: 0 2rem 2px;
+    scale: 0.9;
+  }
+  22.222%,
+  30.556% {
+    opacity: 1;
+    translate: 0 4rem 3px;
+    scale: 1;
+  }
+  33.333% {
+    opacity: 0;
+    translate: 0 6.5rem 3px;
+    scale: 1;
+  }
+  33.4%,
+  97.222% {
+    opacity: 0;
+    translate: 0 0 0px;
+    scale: 0.8;
+  }
+  100% {
+    opacity: 1;
+    translate: 0 0 1px;
+    scale: 0.8;
   }
 }

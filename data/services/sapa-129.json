@@ -1,0 +1,44 @@
+{
+  "aliases": [
+    "129",
+    "sapa 129",
+    "sapa",
+    "kemenpppa",
+    "kpppa",
+    "kekerasan perempuan",
+    "kekerasan anak",
+    "kdrt",
+    "pelecehan",
+    "kekerasan seksual"
+  ],
+  "category": "publik",
+  "scam_warnings": [
+    "SAPA 129 tidak memungut biaya untuk pengaduan maupun pendampingan korban."
+  ],
+  "ivr": null,
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "id": "sapa-129",
+  "name": "SAPA 129 (Sahabat Perempuan dan Anak, KemenPPPA)",
+  "channels": {
+    "phones": [
+      {
+        "number": "129",
+        "label": "Hotline SAPA 129",
+        "cost_type": "local",
+        "notes": "Dari ponsel, hubungi 021-129"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111129129",
+      "label": "WhatsApp SAPA 129",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.kemenpppa.go.id/",
+    "app_help_note": "Pengaduan kekerasan terhadap perempuan dan anak, termasuk pendampingan dan penjangkauan korban."
+  },
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "source_url": "https://setkab.go.id/menteri-pppa-laporkan-tindak-kekerasan-terhadap-perempuan-dan-anak-ke-sapa-129/",
+  "logo": "/logos/sapa-129.webp"
+}

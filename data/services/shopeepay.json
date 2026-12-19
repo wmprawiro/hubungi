@@ -7,7 +7,7 @@
     "spaylater",
     "shopee pay"
   ],
-  "category": "ewallet",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -30,5 +30,5 @@
   "ivr": null,
   "source_url": "https://help.shopee.co.id/",
   "last_verified": "2026-12-17",
-  "logo": "/logos/shopeepay.png"
+  "logo": "/logos/shopeepay.webp"
 }

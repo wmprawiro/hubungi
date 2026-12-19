@@ -1,0 +1,35 @@
+{
+  "id": "rumah-zakat",
+  "name": "Rumah Zakat",
+  "aliases": [
+    "rumah zakat",
+    "zakat"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "0227317400",
+        "label": "Telepon Rumah Zakat",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281573001555",
+      "label": "WhatsApp Rumah Zakat",
+      "verified_official": true
+    },
+    "email": "welcome@rumahzakat.org",
+    "web_help_url": "https://www.rumahzakat.org/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.rumahzakat.org/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/rumah-zakat.webp"
+}

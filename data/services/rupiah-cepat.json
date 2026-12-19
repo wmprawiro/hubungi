@@ -1,0 +1,30 @@
+{
+  "id": "rupiah-cepat",
+  "name": "Rupiah Cepat",
+  "aliases": [
+    "rupiah cepat"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02130006000",
+        "label": "Call Center Rupiah Cepat",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.rupiahcepat.co.id/",
+    "app_help_note": "Live chat 24 jam tersedia di aplikasi Rupiah Cepat."
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Senin–Jumat 08.00–20.00, Sabtu–Minggu 08.00–18.00 WIB",
+  "ivr": null,
+  "source_url": "https://www.rupiahcepat.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/rupiah-cepat.webp"
+}

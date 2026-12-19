@@ -1,0 +1,36 @@
+{
+  "id": "damri",
+  "name": "DAMRI",
+  "aliases": [
+    "damri",
+    "bus damri",
+    "bus bandara"
+  ],
+  "category": "perjalanan",
+  "channels": {
+    "phones": [
+      {
+        "number": "0211500825",
+        "label": "Call Center DAMRI",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "6281121100825",
+      "label": "WhatsApp Business DAMRI",
+      "verified_official": true
+    },
+    "email": "cs@damri.co.id",
+    "web_help_url": "https://damri.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Pesan tiket dan ajukan refund hanya lewat aplikasi, situs, atau loket milik penyedia layanan. Waspadai akun media sosial palsu yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://damri.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/damri.webp"
+}

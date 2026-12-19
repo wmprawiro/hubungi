@@ -1,0 +1,33 @@
+{
+  "id": "bnn",
+  "name": "BNN (Badan Narkotika Nasional)",
+  "aliases": [
+    "bnn",
+    "narkoba",
+    "rehabilitasi",
+    "184"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "184",
+        "label": "Call Center BNN",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://bnn.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://bnn.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bnn.webp"
+}

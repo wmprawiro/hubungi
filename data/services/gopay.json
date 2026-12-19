@@ -2,7 +2,7 @@
   "id": "gopay",
   "name": "GoPay",
   "aliases": ["gopay", "go pay", "gopay later", "gopay pinjam"],
-  "category": "ewallet",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -26,5 +26,5 @@
   "source_url": "https://gopay.co.id/bantuan",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/gopay.png"
+  "logo": "/logos/gopay.webp"
 }

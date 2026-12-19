@@ -1,0 +1,30 @@
+{
+  "id": "deliveree",
+  "name": "Deliveree",
+  "aliases": [
+    "deliveree"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "02180681234",
+        "label": "Customer Service Deliveree",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "support.id@deliveree.com",
+    "web_help_url": "https://www.deliveree.com/id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.deliveree.com/id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/deliveree.webp"
+}

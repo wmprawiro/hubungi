@@ -1,0 +1,33 @@
+{
+  "id": "erafone",
+  "name": "Erafone & Eraspace",
+  "aliases": [
+    "erafone",
+    "eraspace",
+    "erajaya",
+    "ibox"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500372",
+        "label": "Customer Service Eraspace",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://eraspace.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://eraspace.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/erafone.webp"
+}

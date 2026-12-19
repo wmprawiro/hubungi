@@ -1,24 +1,24 @@
 ---
-export type CalloutTone = 'brand' | 'compact-danger';
+import { cardClasses } from '@/lib/ui-classes';
+
+type CalloutTone = 'brand' | 'compact-danger';
 
 interface Props {
   tone?: CalloutTone;
   title?: string;
-  class?: string;
 }
 
-const { tone = 'brand', title, class: className = '' } = Astro.props;
+const { tone = 'brand', title } = Astro.props;
 
 const TONE_CLASSES: Record<CalloutTone, string> = {
-  brand: 'rounded-card border border-border bg-surface p-6 shadow-[var(--shadow-flip)] text-ink-900',
+  brand: cardClasses('md', 'text-ink-900'),
   'compact-danger':
     'inline-flex items-center gap-2 rounded-pill border border-danger-border bg-danger-soft px-4 py-2.5 text-sm font-semibold text-danger-ink',
 };
 
-const classes = [TONE_CLASSES[tone], className].filter(Boolean).join(' ');
 ---
 
-<div class={classes}>
+<div class={TONE_CLASSES[tone]}>
   {tone === 'compact-danger' ? (
     <>
       <slot name="icon" />
@@ -27,12 +27,9 @@ const classes = [TONE_CLASSES[tone], className].filter(Boolean).join(' ');
   ) : (
     <>
       {title && (
-        <div class="mb-2 flex items-center gap-2 text-lg font-bold text-ink-700">
-          <slot name="icon" />
-          <span>{title}</span>
-        </div>
+        <div class="mb-2 text-lg font-bold text-ink-700">{title}</div>
       )}
-      <div class="text-base leading-relaxed text-ink-500">
+      <div class="text-base md:text-lg leading-relaxed text-ink-500">
         <slot />
       </div>
     </>

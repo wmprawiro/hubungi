@@ -1,0 +1,25 @@
+{
+  "id": "lippo-general",
+  "name": "Lippo General Insurance",
+  "aliases": [
+    "lippo insurance",
+    "lgi"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "contactcenter@lgi.co.id",
+    "web_help_url": "https://www.lippoinsurance.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.lippoinsurance.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/lippo-general.webp"
+}

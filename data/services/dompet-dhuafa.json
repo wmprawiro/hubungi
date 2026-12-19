@@ -1,0 +1,41 @@
+{
+  "id": "dompet-dhuafa",
+  "name": "Dompet Dhuafa",
+  "aliases": [
+    "dompet dhuafa",
+    "zakat",
+    "donasi"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "08041004000",
+        "label": "Call Center Dompet Dhuafa",
+        "cost_type": "local"
+      },
+      {
+        "number": "02150866860",
+        "label": "Call Center Dompet Dhuafa (telepon reguler)",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111544488",
+      "label": "WhatsApp Dompet Dhuafa",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.dompetdhuafa.org/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.dompetdhuafa.org/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/dompet-dhuafa.webp"
+}

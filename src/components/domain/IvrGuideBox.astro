@@ -1,38 +1,36 @@
 ---
 import type { ServiceData } from '@/content.config';
-import Container from '@/components/ui/Container.astro';
+import Section from '@/components/ui/Section.astro';
+import SectionTitle from '@/components/ui/SectionTitle.astro';
 import { formatDateId } from '@/lib/format';
+import { DISPLAY_NUMBER_CLASSES } from '@/lib/ui-classes';
 
 interface Props {
   ivr: NonNullable<ServiceData['ivr']>;
 }
 
 const { ivr } = Astro.props;
+const sourceLabel =
+  ivr.source === 'community'
+    ? 'Sumber: laporan komunitas, menu bisa berubah.'
+    : 'Sumber: laman penyedia.';
 ---
 
-<!-- Flip-deals "Cara dapat cashback" section: full-bleed bg-tint + 48px accent step numbers -->
-<section class="bg-tint py-14" aria-label="Pintasan Menu Telepon">
-  <Container class="space-y-8">
-    <div class="flex flex-wrap items-baseline justify-between gap-2">
-      <h2 class="text-3xl font-bold text-ink-900">
-        Pintasan menu telepon (IVR)
-      </h2>
-      <span class="text-sm font-medium text-ink-500">
-        {ivr.source === 'official' ? 'Laman penyedia' : 'Komunitas'} · Dicek {formatDateId(ivr.last_verified)}
-      </span>
-    </div>
+<Section label="Pintasan Menu Telepon" containerClass="space-y-8">
+  <div class="space-y-2">
+    <SectionTitle size="md">Pintasan menu telepon (IVR)</SectionTitle>
+    <p class="text-sm text-ink-500">
+      {sourceLabel}
+      {ivr.last_verified && ` Dicek ${formatDateId(ivr.last_verified)}.`}
+    </p>
+  </div>
 
-    <ol class="flex flex-col gap-6">
-      {ivr.steps.map((step, index) => (
-        <li class="grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-4">
-          <span class="text-5xl font-bold leading-none text-brand tabular-phone">
-            {index + 1}
-          </span>
-          <div class="pt-1">
-            <p class="text-lg font-bold text-ink-700 tabular-phone">{step}</p>
-          </div>
-        </li>
-      ))}
-    </ol>
-  </Container>
-</section>
+  <ol class="flex flex-col gap-6">
+    {ivr.steps.map((step, index) => (
+      <li class="grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-4">
+        <span class={DISPLAY_NUMBER_CLASSES}>{index + 1}</span>
+        <p class="pt-1 text-lg font-bold text-ink-700 tabular-nums">{step}</p>
+      </li>
+    ))}
+  </ol>
+</Section>

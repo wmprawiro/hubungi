@@ -1,0 +1,35 @@
+{
+  "id": "indah-cargo",
+  "name": "Indah Logistik Cargo",
+  "aliases": [
+    "indah cargo",
+    "indah logistik"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "02180627000",
+        "label": "Call Center Indah Cargo",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628118944456",
+      "label": "WhatsApp Indah Cargo",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.indahonline.com/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.indahonline.com/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/indah-cargo.webp"
+}

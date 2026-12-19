@@ -4,21 +4,12 @@ import { orbClasses, type OrbSize, type OrbTone } from '@/lib/ui-classes';
 interface Props {
   tone?: OrbTone;
   size?: OrbSize;
-  ariaHidden?: boolean;
   class?: string;
 }
 
-const {
-  tone = 'brand',
-  size = 'md',
-  ariaHidden = true,
-  class: className = '',
-} = Astro.props;
+const { tone = 'brand', size = 'md', class: className = '' } = Astro.props;
 ---
 
-<span
-  aria-hidden={ariaHidden ? 'true' : undefined}
-  class={orbClasses(tone, size, className)}
->
+<span aria-hidden="true" class={orbClasses(tone, size, className)}>
   <slot />
 </span>

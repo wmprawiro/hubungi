@@ -8,7 +8,7 @@
     "bni mobile",
     "bank bni"
   ],
-  "category": "perbankan",
+  "category": "keuangan",
   "channels": {
     "phones": [
       {
@@ -50,5 +50,5 @@
   },
   "source_url": "https://www.bni.co.id/id-id/bantuan",
   "last_verified": "2026-12-17",
-  "logo": "/logos/bank-bni.png"
+  "logo": "/logos/bank-bni.webp"
 }

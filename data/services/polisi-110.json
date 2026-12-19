@@ -1,0 +1,40 @@
+{
+  "aliases": [
+    "110",
+    "polisi",
+    "polri",
+    "kepolisian",
+    "lapor polisi",
+    "kriminal",
+    "kecelakaan lalu lintas",
+    "pencurian",
+    "begal"
+  ],
+  "category": "publik",
+  "scam_warnings": [
+    "Polri tidak pernah meminta transfer uang untuk mengurus laporan atau membebaskan keluarga yang ditahan.",
+    "Laporan palsu atau panggilan iseng ke 110 dapat dilacak dan diproses hukum."
+  ],
+  "ivr": null,
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "id": "polisi-110",
+  "name": "Polisi (Call Center Polri 110)",
+  "channels": {
+    "phones": [
+      {
+        "number": "110",
+        "label": "Call Center Polri 110",
+        "cost_type": "toll_free",
+        "notes": "Bebas pulsa, tersambung ke operator kepolisian terdekat di seluruh Indonesia"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.polri.go.id/",
+    "app_help_note": "Untuk laporan kriminalitas, kecelakaan, gangguan keamanan, dan ketertiban masyarakat."
+  },
+  "operating_hours": "24 Jam / 7 Hari",
+  "source_url": "https://inp.polri.go.id/artikel/110-hotline-service-to-be-accessible-across-the-country",
+  "logo": "/logos/polisi-110.webp"
+}

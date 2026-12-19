@@ -2,7 +2,7 @@
   "id": "jnt-express",
   "name": "J&T Express",
   "aliases": ["jnt", "j&t", "jet", "jnt express", "j&t express"],
-  "category": "ekspedisi",
+  "category": "belanja",
   "channels": {
     "phones": [
       {
@@ -30,5 +30,5 @@
   "source_url": "https://jet.co.id/contact",
   "last_verified": "2026-12-17",
   "featured": true,
-  "logo": "/logos/jnt-express.png"
+  "logo": "/logos/jnt-express.webp"
 }

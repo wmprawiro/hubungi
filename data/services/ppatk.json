@@ -1,0 +1,26 @@
+{
+  "id": "ppatk",
+  "name": "PPATK",
+  "aliases": [
+    "ppatk",
+    "pencucian uang",
+    "judi online"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "call195@ppatk.go.id",
+    "web_help_url": "https://www.ppatk.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.ppatk.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/ppatk.webp"
+}

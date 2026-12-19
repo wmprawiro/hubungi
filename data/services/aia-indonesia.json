@@ -1,0 +1,25 @@
+{
+  "id": "aia-indonesia",
+  "name": "AIA Indonesia",
+  "aliases": [
+    "aia",
+    "aia financial"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "id.customer@aia.com",
+    "web_help_url": "https://www.aia-financial.co.id/id/hubungi-kami",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.aia-financial.co.id/id/hubungi-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/aia-indonesia.webp"
+}

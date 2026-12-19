@@ -1,0 +1,32 @@
+{
+  "id": "manulife-indonesia",
+  "name": "Manulife Indonesia",
+  "aliases": [
+    "manulife",
+    "manulife id",
+    "manulife care",
+    "asuransi manulife"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "02125557777",
+        "label": "Call Center Manulife Indonesia",
+        "cost_type": "local",
+        "notes": "Senin-Jumat 08.00-17.00 WIB kecuali hari libur nasional. Medical Hotline (menu 1.1.1) 24 jam"
+      }
+    ],
+    "whatsapp": null,
+    "email": "CustomerServiceID@manulife.com",
+    "web_help_url": "https://www.manulife.co.id/id/hubungi-manulife-indonesia.html",
+    "app_help_note": "Kelola polis lewat portal Manulife ID!. WhatsApp 0823-6828-5000 hanya untuk penjaminan rumah sakit, bukan layanan pelanggan umum."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Senin–Jumat, 08.00–17.00 WIB (kecuali libur nasional)",
+  "ivr": null,
+  "source_url": "https://www.manulife.co.id/id/hubungi-manulife-indonesia.html",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/manulife-indonesia.webp"
+}

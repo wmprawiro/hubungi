@@ -1,0 +1,32 @@
+{
+  "id": "bpbd-dki",
+  "name": "BPBD DKI Jakarta",
+  "aliases": [
+    "bpbd dki",
+    "banjir jakarta",
+    "bencana jakarta"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "112",
+        "label": "Jakarta Siaga 112",
+        "cost_type": "toll_free"
+      }
+    ],
+    "whatsapp": null,
+    "email": "pusdalopsbpbd@jakarta.go.id",
+    "web_help_url": "https://bpbd.jakarta.go.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Layanan pengaduan instansi publik tidak dipungut biaya. Waspadai pihak yang meminta transfer atas nama instansi."
+  ],
+  "operating_hours": "24 Jam",
+  "ivr": null,
+  "source_url": "https://bpbd.jakarta.go.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bpbd-dki.webp"
+}

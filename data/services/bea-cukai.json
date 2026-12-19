@@ -1,0 +1,27 @@
+{
+  "id": "bea-cukai",
+  "name": "Bea Cukai",
+  "aliases": [
+    "bea cukai",
+    "djbc",
+    "customs",
+    "paket luar negeri"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [],
+    "whatsapp": null,
+    "email": "info@customs.go.id",
+    "web_help_url": "https://www.beacukai.go.id/hubungi-kami",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Bea Cukai tidak meminta transfer ke rekening pribadi untuk menebus paket. Waspadai modus 'paket tertahan Bea Cukai' dari kenalan online."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.beacukai.go.id/hubungi-kami",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bea-cukai.webp"
+}

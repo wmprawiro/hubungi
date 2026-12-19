@@ -1,0 +1,39 @@
+{
+  "aliases": [
+    "133",
+    "14080",
+    "jasa marga",
+    "jasamarga",
+    "jalan tol",
+    "tol",
+    "derek tol",
+    "mogok di tol",
+    "travoy"
+  ],
+  "category": "publik",
+  "scam_warnings": [
+    "Jasa Marga tidak meminta transfer ke rekening pribadi untuk layanan derek atau bantuan di jalan tol. Pastikan petugas berseragam dan memakai kendaraan Jasa Marga."
+  ],
+  "ivr": null,
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "id": "jasa-marga-133",
+  "name": "Jasa Marga One Call Center 133",
+  "channels": {
+    "phones": [
+      {
+        "number": "133",
+        "label": "One Call Center Jasa Marga 133",
+        "cost_type": "toll_free",
+        "notes": "Menggantikan nomor lama 14080 sejak Maret 2026. Untuk kondisi darurat, derek, dan info lalu lintas jalan tol."
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "web_help_url": "https://www.jasamarga.com/",
+    "app_help_note": "Info lalu lintas dan permintaan bantuan juga tersedia di aplikasi Travoy."
+  },
+  "operating_hours": "24 Jam / 7 Hari",
+  "source_url": "https://jogja.antaranews.com/berita/814762/jasa-marga-call-center-133-bantu-pengguna-jalan-dalam-kondisi-darurat",
+  "logo": "/logos/jasa-marga-133.webp"
+}

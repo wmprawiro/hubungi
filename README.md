@@ -1,14 +1,15 @@
-# hubungi.net
+# Hubungi
 
 Direktori terbuka nomor call center, WhatsApp, email, dan pintasan IVR layanan pelanggan di Indonesia. Open-source, cepat, dan tanpa iklan.
 
 ## Stack
 
-- **Framework:** Astro 5 (SSG) + React Islands (`SearchBar`, `ReportModal`)
+- **Framework:** Astro 7 (SSG) + React Islands (`SearchBar`)
 - **Styling:** Tailwind CSS v4 dengan design tokens tunggal di `src/styles/tokens.css`
 - **Pencarian:** MiniSearch (client-side fuzzy search)
 - **Validasi Data:** JSON + Zod (`src/content.config.ts`)
-- **Hosting & API Laporan:** Cloudflare Pages + Pages Functions (`functions/api/report.ts`) + Turnstile
+- **Hosting:** Cloudflare Pages
+- **Laporan nomor salah:** tombol di halaman layanan membuka GitHub Issue publik (perlu akun GitHub); situs tidak menyimpan laporan
 
 ## Menjalankan di Lokal
 
@@ -26,7 +27,9 @@ Buka `http://localhost:4321`.
 | `npm run dev` | Menjalankan dev server lokal |
 | `npm run build` | Validasi Zod + `astro check` + build statis ke `dist/` |
 | `npm run preview` | Preview hasil build lokal |
-| `npm run check:style` | Memastikan tidak ada kode hex mentah di `components/`, `pages/`, `layouts/` |
+| `npm run check:style` | Memastikan tidak ada kode hex mentah di `components/`, `pages/`, `layouts/`, `lib/` |
+| `npm run check:logos` | Memastikan setiap berkas logo yang dirujuk data memang ada |
+| `npm run check:stale` | Mendaftar data yang lebih dari 180 hari belum dicek ulang |
 | `npm run audit:urls` | Memeriksa status HTTP seluruh `source_url` (WAF-aware) |
 
 ## Struktur Data

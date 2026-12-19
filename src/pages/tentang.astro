@@ -1,33 +1,18 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import Container from '@/components/ui/Container.astro';
-import Breadcrumb from '@/components/ui/Breadcrumb.astro';
-import { SITE } from '@/lib/site';
+import InfoPageLayout from '@/layouts/InfoPageLayout.astro';
 ---
 
-<BaseLayout
-  title={`Tentang | ${SITE.name}`}
-  description="Tentang proyek direktori kontak layanan pelanggan hubungi.net."
+<InfoPageLayout
+  title="Tentang"
+  description="Tentang proyek direktori kontak layanan pelanggan Hubungi."
+  heading="Tentang Hubungi"
+  lead="Direktori terbuka untuk membantu masyarakat menemukan jalur kontak layanan pelanggan di Indonesia dengan cepat dan tanpa gangguan iklan."
 >
-  <section class="bg-hero-radial py-12 md:py-16">
-    <Container class="space-y-6">
-      <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Tentang' }]} />
-      <h1 class="text-4xl font-bold leading-tight text-ink-900 md:text-5xl">Tentang hubungi.net</h1>
-      <p class="max-w-2xl text-lg text-ink-500">
-        Direktori terbuka untuk membantu masyarakat menemukan jalur kontak layanan pelanggan di Indonesia dengan cepat dan tanpa gangguan iklan.
-      </p>
-    </Container>
-  </section>
-
-  <section class="py-14">
-    <Container class="max-w-3xl space-y-6 text-base leading-relaxed text-ink-500">
-      <p>
-        Penipuan nomor call center palsu sering muncul di hasil pencarian maupun peta digital.
-        <strong class="text-ink-900">hubungi.net</strong> dibangun sebagai rujukan cepat yang mengumpulkan nomor telepon, WhatsApp, email, dan pintasan IVR langsung dari laman kontak masing-masing perusahaan.
-      </p>
-      <p>
-        Proyek ini bersifat non-profit dan open-source. Siapa pun dapat ikut memeriksa, memperbarui data, atau melaporkan perubahan nomor melalui repositori GitHub maupun formulir laporan di tiap halaman layanan.
-      </p>
-    </Container>
-  </section>
-</BaseLayout>
+  <p>
+    Penipuan nomor call center palsu sering muncul di hasil pencarian maupun peta digital.
+    <strong class="text-ink-900">Hubungi</strong> dibangun sebagai rujukan cepat yang mengumpulkan nomor telepon, WhatsApp, email, dan pintasan IVR langsung dari laman kontak masing-masing perusahaan.
+  </p>
+  <p>
+    Proyek ini bersifat non-profit dan open-source. Siapa pun dapat ikut memeriksa, memperbarui data, atau melaporkan perubahan nomor melalui repositori GitHub atau tombol Lapor Nomor Salah di tiap halaman layanan.
+  </p>
+</InfoPageLayout>

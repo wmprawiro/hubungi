@@ -1,0 +1,32 @@
+{
+  "id": "asuransi-mag",
+  "name": "MAG (Asuransi Multi Artha Guna)",
+  "aliases": [
+    "mag",
+    "asuransi mag",
+    "multi artha guna"
+  ],
+  "category": "keuangan",
+  "channels": {
+    "phones": [
+      {
+        "number": "150180",
+        "label": "Call Center MAG",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "magline@mag.co.id",
+    "web_help_url": "https://www.mag.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Petugas tidak pernah meminta PIN, OTP, password, atau kode CVV melalui telepon, chat, maupun media sosial."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.mag.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/asuransi-mag.webp"
+}

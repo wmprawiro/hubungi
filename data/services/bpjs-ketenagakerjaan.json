@@ -1,0 +1,32 @@
+{
+  "id": "bpjs-ketenagakerjaan",
+  "name": "BPJS Ketenagakerjaan",
+  "aliases": [
+    "bpjs ketenagakerjaan",
+    "bpjamsostek",
+    "jmo",
+    "jamsostek",
+    "175"
+  ],
+  "category": "publik",
+  "channels": {
+    "phones": [
+      {
+        "number": "175",
+        "label": "Call Center BPJS Ketenagakerjaan",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": null,
+    "email": "care@bpjsketenagakerjaan.go.id",
+    "web_help_url": "https://www.bpjsketenagakerjaan.go.id/kontak.html",
+    "app_help_note": "Media sosial: BPJSTKinfo (Facebook, X, YouTube) dan bpjs.ketenagakerjaan (Instagram, Threads)."
+  },
+  "scam_warnings": [],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.bpjsketenagakerjaan.go.id/kontak.html",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/bpjs-ketenagakerjaan.webp"
+}

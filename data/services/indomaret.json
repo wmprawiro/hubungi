@@ -1,0 +1,36 @@
+{
+  "id": "indomaret",
+  "name": "Indomaret",
+  "aliases": [
+    "indomaret",
+    "klik indomaret",
+    "1500280"
+  ],
+  "category": "belanja",
+  "channels": {
+    "phones": [
+      {
+        "number": "1500280",
+        "label": "Layanan Pelanggan Indomaret",
+        "cost_type": "local"
+      }
+    ],
+    "whatsapp": {
+      "number": "628111500280",
+      "label": "WhatsApp Indomaret",
+      "verified_official": true
+    },
+    "email": null,
+    "web_help_url": "https://www.indomaret.co.id/",
+    "app_help_note": null
+  },
+  "scam_warnings": [
+    "Jangan bertransaksi atau transfer di luar aplikasi atau situs milik penyedia layanan, dan jangan bagikan kode OTP kepada siapa pun yang mengaku CS."
+  ],
+  "operating_hours": "Jam layanan tidak dicantumkan di laman sumber",
+  "ivr": null,
+  "source_url": "https://www.indomaret.co.id/",
+  "last_verified": "2026-12-18",
+  "featured": false,
+  "logo": "/logos/indomaret.webp"
+}
